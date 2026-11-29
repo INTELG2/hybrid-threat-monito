@@ -43,8 +43,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .tabs button{background:none;border:0;border-bottom:2px solid transparent;padding:8px 12px 9px;font-family:var(--f-display);font-weight:600;font-size:17px;letter-spacing:.03em;color:var(--muted)}
 .tabs button[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--accent)}
 .grid{display:grid;gap:12px;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr)}
-#view-hybrid{grid-template-areas:"brief brief brief" "filters filters filters" "europe globe balkans" "nafrica globe caucasus" "summary summary summary" "trend trend trend"}
-.midcol{grid-area:globe;display:flex;flex-direction:column;gap:12px;min-width:0}
+#view-hybrid{grid-template-areas:"brief brief brief" "filters filters filters" "europe globe balkans" "nafrica mideast caucasus" "summary summary summary" "trend trend trend"}
+.midcol{display:contents}
 #view-ukraine{grid-template-areas:"brief brief brief" "rudrones globe rumissiles" "uastrikes globe ruclaims" "trendua trendua trendua"}
 @media (max-width:1100px){
   .grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
