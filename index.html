@@ -223,7 +223,7 @@ body.v-hs #layer,body.v-hs #tf-globe,body.v-hs #jump,body.v-hs .bwrap,body.v-hs 
   <nav class="tabs" role="tablist">
     <button role="tab" id="tab-hybrid" aria-selected="true" data-view="hybrid" type="button">Hybrid activity</button>
     <button role="tab" id="tab-ukraine" aria-selected="false" data-view="ukraine" type="button">Ukraine war · deep strikes</button>
-    <button role="tab" id="tab-hs" aria-selected="false" data-view="hs" type="button" hidden>HS Assessment</button>
+    <button role="tab" id="tab-hs" aria-selected="false" data-view="hs" type="button" hidden>Horizon Scanning</button>
   </nav>
 
   <section class="grid" id="view-hybrid">
@@ -934,7 +934,7 @@ function drawHS(center,c,r){var as=hsAreas().slice().reverse();
 function hsList(items){var ul=el("ul");items.forEach(function(t){ul.appendChild(el("li",{text:t}));});return ul;}
 function renderHS(){var R=hsReg();var head=document.getElementById("hs-head"),lst=document.getElementById("hs-list"),det=document.getElementById("hs-detail");head.textContent="";lst.textContent="";det.textContent="";if(!R)return;
   var as=hsAreas();if(!HS.sel||!as.some(function(a){return a.area_id===HS.sel;}))HS.sel=as.length?as[0].area_id:null;
-  var hl=el("div",{cls:"box-h"},[el("div",null,[el("h2",{text:"HS Assessment · "+R.cycle_id}),el("div",{cls:"sub",text:"Horizon Scanning register: crisis areas ranked by priority, with likelihood and confidence"})])]);
+  var hl=el("div",{cls:"box-h"},[el("div",null,[el("h2",{text:R.cycle_id}),el("div",{cls:"sub",text:"Horizon Scanning register: crisis areas ranked by priority, with likelihood and confidence"})])]);
   if(HS.index.length>=2){var sel=el("select",{cls:"hs-sel","aria-label":"Cycle"});HS.index.forEach(function(x){var o=el("option",{value:x.file,text:x.cycle_id+" · as of "+hsDate(x.as_of)});if(x.file===HS.cur)o.selected=true;sel.appendChild(o);});sel.addEventListener("change",function(){HS.cur=sel.value;HS.sel=null;renderHS();});hl.appendChild(el("label",{cls:"hs-meta"},["Cycle ",sel]));}
   head.appendChild(hl);
   head.appendChild(el("div",{cls:"hs-meta"},[el("span",null,["Reference window ",el("b",{text:hsDate(R.baseline_reference)+" – "+hsDate(R.as_of)})]),el("span",null,["Approved ",el("b",{text:hsDate(R.approved_on)})]),R.edition_codes&&R.edition_codes.register?el("span",null,["Register ",el("b",{text:R.edition_codes.register})]):null,el("span",null,[el("b",{text:String(as.length)})," areas"])]));
