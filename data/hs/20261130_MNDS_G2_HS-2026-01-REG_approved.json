@@ -1,0 +1,765 @@
+{
+  "register_type": "open_source_synthesis",
+  "cycle_id": "HS-2026-01",
+  "as_of": "2026-11-29",
+  "baseline_reference": "2026-10-30",
+  "baseline_note": "First cycle: no prior approved register exists. baseline_reference set to the start of a default 30-day research window (2026-10-30 to 2026-11-29), as no start date was specified by the analyst. All areas are therefore 'new'.",
+  "validation_status": "approved",
+  "areas": [
+    {
+      "area_id": "EF-01",
+      "area_title": "RUS-UKR War",
+      "region": "Eastern Front",
+      "area_state": "new",
+      "status": "High-intensity war of attrition; largely static front line; intensified reciprocal long-range strike campaigns; USA-brokered negotiations ongoing without breakthrough.",
+      "priority_rank": 1,
+      "change_vs_previous": "new",
+      "change_rationale": "First cycle. Window marked by the largest Ukrainian overnight drone attack on RUS since 2022 (16 NOV), strikes on the Crimean Bridge, a sustained Russian winter campaign against the Ukrainian power grid, and UKR's public offer of a ceasefire along the current line (29 NOV).",
+      "researched_this_cycle": true,
+      "why_included": "Principal conventional war in Europe; direct driver of NATO Eastern Flank posture, of spill-over into Allied airspace and of the Russian hybrid campaign in Europe.",
+      "crisis_elements": [
+        "Ukrainian long-range UAV strikes on Russian refineries, ports (Ust-Luga) and the Crimean Bridge",
+        "Russian winter campaign against Ukrainian substations and energy grid (approx. 1,960 drones in one week to 29 NOV)",
+        "Russian strikes on Kyiv Dnipro bridges and Odesa grain storage",
+        "Ukrainian deep strikes on Russian drone unit 'Rubicon' in occupied Berdiansk",
+        "USA-led negotiations (Abu Dhabi trilateral, Witkoff/Kushner) without breakthrough; Kremlin rejects temporary ceasefire",
+        "Ukrainian offer of ceasefire along current front line without recognition of occupied territory",
+        "European concern over perceived USA alignment with Moscow"
+      ],
+      "PESTM_drivers": {
+        "political": "Trilateral USA-UKR-RUS track resumed (Abu Dhabi); RUS refuses to widen talks to European delegations; Kyiv offers ceasefire on current line; Moscow seeks a 'lasting' settlement on its terms rather than a truce.",
+        "economic": "EU adopted further sanctions (113 new listings reported 16 NOV); Ukrainian strikes target Russian oil-refining and export capacity; Russian strikes target Ukrainian energy and grain export infrastructure.",
+        "social": "Winter grid degradation increases civilian hardship; Kyiv restricted media coverage of infrastructure damage by decree (28 NOV).",
+        "technological": "Mass drone use on both sides; electronic warfare diverting UAVs into third-country (Baltic) airspace; Russian specialised drone units (Rubicon) targeted.",
+        "military": "Front line largely static; Ukrainian local counter-offensive gains reported (Operation Vivaldi, 277 sq km per a Ukrainian corps commander, October); escalating long-range strike exchange."
+      },
+      "confirmed_facts": [
+        {
+          "fact": "USA, Ukrainian and Russian officials met together in Abu Dhabi for the first time in nine months; agreed a prisoner exchange, no breakthrough on ending the war.",
+          "who": "USA, Ukrainian and Russian delegations",
+          "when": "2026-11-11",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/17/ukraine-holds-peace-talks-with-us-europe-as-conflict-escalates",
+          "source_tier": 2
+        },
+        {
+          "fact": "UKR held online talks with USA envoys Witkoff and Kushner and representatives of FRA, DEU, GBR, ITA and POL; follow-on meeting with the Coalition of the Willing agreed for Berlin.",
+          "who": "President Zelenskyy; Witkoff; Kushner",
+          "when": "2026-11-16",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/17/ukraine-holds-peace-talks-with-us-europe-as-conflict-escalates",
+          "source_tier": 2
+        },
+        {
+          "fact": "Kremlin aide Ushakov stated RUS had not agreed to expand talks beyond RUS/UKR/USA delegations; spokesman Peskov said RUS seeks a lasting peace, not a temporary ceasefire.",
+          "who": "Yuri Ushakov; Dmitry Peskov",
+          "when": "2026-11-17",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/17/ukraine-holds-peace-talks-with-us-europe-as-conflict-escalates",
+          "source_tier": 2
+        },
+        {
+          "fact": "Largest overnight Ukrainian drone attack on RUS since 2022, hitting oil refineries and a key bridge; Crimean Bridge struck; nearly 200 drones reportedly intercepted near Moscow (Russian MoD data via Reuters).",
+          "who": "Ukrainian forces; Russian MoD",
+          "when": "2026-11-16",
+          "source": "Al Jazeera citing Reuters",
+          "url": "https://www.aljazeera.com/news/2026/11/17/ukraine-holds-peace-talks-with-us-europe-as-conflict-escalates",
+          "source_tier": 2
+        },
+        {
+          "fact": "Russian strikes hit the North and South Dnipro bridges in Kyiv.",
+          "who": "Russian forces; reported by Kyiv Mayor Klitschko",
+          "when": "2026-11-16",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/17/ukraine-holds-peace-talks-with-us-europe-as-conflict-escalates",
+          "source_tier": 2
+        },
+        {
+          "fact": "Ukrainian strikes on 17 and 19 NOV destroyed a section of the Crimean Bridge; Putin subsequently rejected a ceasefire covering energy facilities and Black Sea shipping.",
+          "who": "Ukrainian forces; President Putin",
+          "when": "2026-11-19",
+          "source": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
+          "source_tier": 3
+        },
+        {
+          "fact": "Ukrainian Southern Forces struck a Rubicon drone-unit deployment point in Berdiansk (occupied Zaporizhzhia Oblast), approx. 107 km behind the line; preliminary unverified reports of 30+ killed.",
+          "who": "Ukrainian Southern Defence Forces",
+          "when": "2026-11-28",
+          "source": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
+          "source_tier": 3
+        },
+        {
+          "fact": "Zelenskyy stated RUS launched 1,960 drones in the past week and struck substations in Vinnytsia, Kirovohrad, Rivne, Kharkiv and Odesa oblasts; Odesa Oblast grain storage hit on 28 NOV.",
+          "who": "President Zelenskyy",
+          "when": "2026-11-29",
+          "source": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
+          "source_tier": 3
+        },
+        {
+          "fact": "Zelenskyy said UKR is ready for a ceasefire along the current front line to enable talks, but will never recognise occupied land as Russian and will not accept a deal that makes UKR pay the sole price.",
+          "who": "President Zelenskyy",
+          "when": "2026-11-29",
+          "source": "UNITED24 Media (Al Jazeera interview)",
+          "url": "https://united24media.com/war-in-ukraine/ukraine-ready-for-ceasefire-along-current-front-line-and-peace-talks-zelenskyy-says-24811",
+          "source_tier": 3
+        }
+      ],
+      "analytic_inference": "Both parties are using long-range strikes to build negotiating leverage ahead of any settlement. Moscow's refusal of a temporary or sectoral ceasefire, combined with Kyiv's conditional offer, indicates that the gap on territorial and security terms remains wide. The USA track appears to be progressing procedurally (trilateral format, prisoner exchange) without convergence on substance.",
+      "likelihood": {
+        "term": "Highly likely",
+        "statement": "No comprehensive ceasefire will be in force within the horizon; the reciprocal strike campaign against energy and transport infrastructure will continue through the winter.",
+        "horizon_days": 90
+      },
+      "confidence": "Moderate",
+      "NATO_relevance": "Core driver of Eastern Flank deterrence posture; spill-over of UAVs into Allied airspace (see EF-02); European Allies (FRA, DEU, GBR, ITA, POL) engaged in the negotiation track and Coalition of the Willing.",
+      "mission_status": {
+        "physical_presence": "No NATO mission in UKR; Allied support delivered nationally and via NSATU (not reviewed this cycle).",
+        "legal_political_continuity": "Not observed in the reviewed reporting.",
+        "wider_relevance": "Any post-ceasefire reassurance force (Coalition of the Willing) would have direct implications for Allied force generation."
+      },
+      "escalation_pathways": [
+        "Further strikes on the Crimean Bridge or Russian energy export hubs prompting Russian retaliation against Kyiv government districts",
+        "Collapse of the USA mediation track, followed by renewed Russian offensive in spring 2027",
+        "Increase in stray UAVs entering NATO airspace as EW use intensifies"
+      ],
+      "what_to_monitor": [
+        "Outcome of the Berlin Coalition of the Willing meeting and any next trilateral round",
+        "Trump-Putin-Xi contacts announced by President Trump (17 NOV)",
+        "Status of Ukrainian grid and scale of power outages",
+        "Russian response to the Crimean Bridge damage"
+      ],
+      "intelligence_gaps": [
+        "Dated front-line movements in the window: no reliable reporting located in the reviewed source set",
+        "Independent verification of casualty figures from the Berdiansk strike",
+        "Content of the USA draft framework under discussion"
+      ]
+    },
+    {
+      "area_id": "MENA-01",
+      "area_title": "IRN-USA/ISR Confrontation and Gulf-YEM Theatre",
+      "region": "Southern Front",
+      "area_state": "new",
+      "status": "Armed tension between IRN and the USA with direct attacks on USA/Allied positions in the Gulf; active Saudi-Houthi hostilities; indirect USA-IRN mediation via QAT and PAK.",
+      "priority_rank": 2,
+      "change_vs_previous": "new",
+      "change_rationale": "First cycle. Window includes an IRGC-claimed attack on USA positions in BHR (21 NOV), the death of two Italian air-defence technicians in KWT attributed to IRN (26 NOV), and a resumed Saudi-Houthi exchange including a Houthi drone strike on Riyadh (24 NOV).",
+      "researched_this_cycle": true,
+      "why_included": "Direct casualties among personnel of a NATO Ally (ITA); attacks on USA forces in the Gulf; risk to Gulf energy infrastructure and Red Sea shipping.",
+      "crisis_elements": [
+        "IRGC-claimed targeting of USA military positions in BHR (21 NOV)",
+        "Two Italian air-defence technicians killed in KWT by debris from intercepted drones; KWT and ITA blame IRN (26 NOV)",
+        "Israeli pressure on Washington to renew strikes on IRN",
+        "USA-IRN indirect mediation via QAT and PAK",
+        "Electricity rationing and subsidy cuts in IRN under USA economic pressure",
+        "Saudi strikes on Hodeidah (17 killed per Houthi claim) and Houthi drone/missile attacks on Riyadh, Jeddah and the Jazan refinery"
+      ],
+      "PESTM_drivers": {
+        "political": "Mediation channel via QAT and PAK remains open; Netanyahu urging renewed USA strikes; Iranian denial of the KWT attack.",
+        "economic": "USA economic pressure forcing Iranian electricity rationing and cuts to bread and fuel subsidies; Houthi attacks on Saudi energy and financial infrastructure (PIF HQ, Jazan refinery).",
+        "social": "Subsidy cuts raise the risk of domestic unrest in IRN (not observed in the reviewed reporting).",
+        "technological": "Drone and missile strikes against Gulf targets; Gulf air-defence systems operated with Allied technical support.",
+        "military": "Direct IRGC action against USA positions; Saudi-Houthi kinetic exchange resumed."
+      },
+      "confirmed_facts": [
+        {
+          "fact": "The Revolutionary Guard said it targeted USA military positions in BHR.",
+          "who": "IRGC",
+          "when": "2026-11-21",
+          "source": "Arab American News (roundup citing AFP/Reuters)",
+          "url": "https://arabamericannews.com/2026/11/27/middle-east-roundup-israeli-strikes-on-lebanon-and-gaza-saudi-houthi-fighting-and-u-s-iran-tensions/",
+          "source_tier": 3
+        },
+        {
+          "fact": "KWT said debris from intercepted drones killed two Italian air-defence technicians and injured two others; KWT and ITA blamed IRN, which denied involvement.",
+          "who": "Government of KWT; Government of ITA; IRN",
+          "when": "2026-11-26",
+          "source": "Arab American News (roundup citing AFP/Reuters)",
+          "url": "https://arabamericannews.com/2026/11/27/middle-east-roundup-israeli-strikes-on-lebanon-and-gaza-saudi-houthi-fighting-and-u-s-iran-tensions/",
+          "source_tier": 3
+        },
+        {
+          "fact": "Netanyahu pressed President Trump to renew strikes on IRN (per Washington Post).",
+          "who": "PM Netanyahu",
+          "when": "2026-11-25",
+          "source": "Arab American News citing Washington Post",
+          "url": "https://arabamericannews.com/2026/11/27/middle-east-roundup-israeli-strikes-on-lebanon-and-gaza-saudi-houthi-fighting-and-u-s-iran-tensions/",
+          "source_tier": 3
+        },
+        {
+          "fact": "FM Araghchi said QAT and PAK were still relaying proposals between Tehran and Washington.",
+          "who": "Iranian FM Abbas Araghchi",
+          "when": "2026-11-26",
+          "source": "Arab American News",
+          "url": "https://arabamericannews.com/2026/11/27/middle-east-roundup-israeli-strikes-on-lebanon-and-gaza-saudi-houthi-fighting-and-u-s-iran-tensions/",
+          "source_tier": 3
+        },
+        {
+          "fact": "Houthi authorities said a Saudi attack killed 17 people in Hodeidah (unverified by AFP); next day a Houthi drone hit the Riyadh HQ of the Saudi sovereign wealth fund, injuring 11.",
+          "who": "Houthi authorities; Saudi civil defence",
+          "when": "2026-11-24",
+          "source": "Arab American News citing AFP",
+          "url": "https://arabamericannews.com/2026/11/27/middle-east-roundup-israeli-strikes-on-lebanon-and-gaza-saudi-houthi-fighting-and-u-s-iran-tensions/",
+          "source_tier": 3
+        },
+        {
+          "fact": "Saudi Energy Ministry said an attack on the Jazan refinery killed a Nepalese worker; Houthis claimed attacks on Jeddah and Jazan ports.",
+          "who": "Saudi Ministry of Energy; Houthis",
+          "when": "2026-11-26",
+          "source": "Arab American News",
+          "url": "https://arabamericannews.com/2026/11/27/middle-east-roundup-israeli-strikes-on-lebanon-and-gaza-saudi-houthi-fighting-and-u-s-iran-tensions/",
+          "source_tier": 3
+        }
+      ],
+      "analytic_inference": "IRN appears to be applying calibrated pressure on USA and partner forces in the Gulf while keeping the mediation channel open, seeking relief from economic pressure without triggering a full resumption of hostilities. The Saudi-Houthi exchange adds a second, partly autonomous escalation dynamic. The Israeli push for renewed strikes is the principal accelerant.",
+      "likelihood": {
+        "term": "Possible",
+        "statement": "Renewed USA and/or Israeli strikes on Iranian territory within the horizon.",
+        "horizon_days": 90
+      },
+      "confidence": "Low",
+      "confidence_note": "LOW CONFIDENCE: all confirmed facts derive from a single tier-3 news roundup (Arab American News, 27 NOV 2026) relaying AFP, Reuters, Axios and Washington Post reporting; no tier-1/2 primary source was read directly. Iranian denial of the KWT attack is unresolved. Facts should be read as reported, not corroborated; likelihood judgements carry correspondingly wider uncertainty.",
+      "NATO_relevance": "Fatalities among Italian personnel deployed in KWT; threat to Allied forces and energy security in the Gulf; Southern Neighbourhood stability.",
+      "mission_status": {
+        "physical_presence": "Italian air-defence technicians deployed in KWT (framework of deployment not observed in the reviewed reporting); USA forces in BHR.",
+        "legal_political_continuity": "Not observed in the reviewed reporting.",
+        "wider_relevance": "Casualties among an Ally's personnel raise the political salience of the Gulf for the Alliance irrespective of mission framework."
+      },
+      "escalation_pathways": [
+        "Mass-casualty incident among USA or Allied personnel prompting USA retaliation on IRN",
+        "Israeli unilateral strike on Iranian nuclear or missile sites",
+        "Houthi resumption of attacks on Red Sea shipping"
+      ],
+      "what_to_monitor": [
+        "Italian government response and any change to Italian deployments in the Gulf",
+        "Progress or breakdown of the QAT/PAK mediation channel",
+        "Further IRGC claims against USA bases",
+        "Houthi targeting of Saudi energy infrastructure and Red Sea traffic"
+      ],
+      "intelligence_gaps": [
+        "Facts sourced from a single tier-3 roundup; tier-1/2 corroboration required before Phase 3",
+        "Status of the 2026 IRN war ceasefire framework: no reliable reporting located in the reviewed source set",
+        "Red Sea shipping incidents in the window: not observed in the reviewed reporting"
+      ]
+    },
+    {
+      "area_id": "HY-01",
+      "area_title": "Russian Hybrid Campaign against Europe",
+      "region": "Europe-wide",
+      "area_state": "new",
+      "status": "Sustained and evolving Russian campaign of sabotage, targeted violence and intimidation against European states and the defence-industrial base supporting UKR.",
+      "priority_rank": 3,
+      "change_vs_previous": "new",
+      "change_rationale": "First cycle. Window marked by a Danish attribution of an assassination plot to Russian intelligence and expulsion of the Russian defence attaché (20 NOV), a GBR NPSA/MoD warning to defence suppliers (24 NOV) and the IISS assessment of a 16% rise in sabotage attacks (26 NOV).",
+      "researched_this_cycle": true,
+      "why_included": "Direct attacks against Allied territory, citizens and the defence industry below the Article 5 threshold.",
+      "crisis_elements": [
+        "Russian-intelligence-planned assassination attempt in DNK; expulsion of the Russian defence attaché",
+        "GBR NPSA/MoD alert that firms supplying UKR could be targeted",
+        "Targeting of executives of smaller drone and component makers (per five European intelligence agencies)",
+        "GRU-ordered sabotage attempt against Estonian drone maker Threod Systems",
+        "German BfV warning of planned violent acts against individuals",
+        "Sabotage incidents up 16% in 12 months to SEP 2026; arson and explosives use roughly doubled (IISS)"
+      ],
+      "PESTM_drivers": {
+        "political": "Growing public attribution and diplomatic expulsions by Allies; EU announced a forthcoming European security strategy.",
+        "economic": "Defence-industrial base supporting UKR is the principal target set.",
+        "social": "Use of criminal networks and semi-skilled proxies (e.g. Copenhagen gang members).",
+        "technological": "Improvised explosive devices with timed and remote detonators; drone overflights of critical sites.",
+        "military": "GRU direction of operations; military-industrial and transport targets make up over half of recorded incidents (IISS)."
+      },
+      "confirmed_facts": [
+        {
+          "fact": "Danish PET assessed that an assassination attempt against a Ukrainian-American citizen in DNK was planned by Russian intelligence services; DNK expelled the Russian defence attaché.",
+          "who": "PET chief Rasmus Kieffer-Kristensen; Government of DNK",
+          "when": "2026-11-20",
+          "source": "ClearanceJobs",
+          "url": "https://news.clearancejobs.com/2026/11/27/kremlins-appetite-for-sabotage-and-wet-operations-is-on-full-display/",
+          "source_tier": 3
+        },
+        {
+          "fact": "GBR National Protective Security Authority and MoD issued a joint alert warning that firms supplying UKR's armed forces could be a target.",
+          "who": "NPSA (MI5); GBR MoD",
+          "when": "2026-11-24",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/27/russias-hybrid-war-on-europe-evolving-but-failing-iiss",
+          "source_tier": 2
+        },
+        {
+          "fact": "IISS reported sabotage attacks on European infrastructure rose 16% in the 12 months to SEP 2026, arson and explosives use roughly doubled, DEU and POL most affected; it judged the campaign has failed in its strategic purpose.",
+          "who": "IISS",
+          "when": "2026-11-26",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/27/russias-hybrid-war-on-europe-evolving-but-failing-iiss",
+          "source_tier": 2
+        },
+        {
+          "fact": "EST attributed a sabotage attempt against drone maker Threod Systems to a GRU-ordered operation (exact date not given).",
+          "who": "Estonian authorities",
+          "when": "2026-11",
+          "source": "ClearanceJobs citing Breaking Defense",
+          "url": "https://news.clearancejobs.com/2026/11/27/kremlins-appetite-for-sabotage-and-wet-operations-is-on-full-display/",
+          "source_tier": 3
+        },
+        {
+          "fact": "German BfV publicly warned of deliberate planning of violent acts against individuals and advised defence companies to consider close protection (exact date not given).",
+          "who": "BfV",
+          "when": "2026-11",
+          "source": "ClearanceJobs",
+          "url": "https://news.clearancejobs.com/2026/11/27/kremlins-appetite-for-sabotage-and-wet-operations-is-on-full-display/",
+          "source_tier": 3
+        }
+      ],
+      "analytic_inference": "The campaign is shifting from infrastructure sabotage towards targeted violence and intimidation against individuals linked to support for UKR, particularly in the drone sector. Increasing public attribution indicates Allied willingness to impose diplomatic costs, but has not yet produced a deterrent effect.",
+      "likelihood": {
+        "term": "Highly likely",
+        "statement": "At least one further publicly attributed Russian sabotage or targeted-violence plot against a European Ally within the horizon.",
+        "horizon_days": 90
+      },
+      "confidence": "Moderate",
+      "NATO_relevance": "Sub-threshold attacks on Allied territory; protection of the defence-industrial base; resilience and counter-hybrid support.",
+      "mission_status": {
+        "physical_presence": "Not applicable.",
+        "legal_political_continuity": "Not applicable.",
+        "wider_relevance": "Allied counter-hybrid cooperation and critical infrastructure protection."
+      },
+      "escalation_pathways": [
+        "Successful assassination of a defence-industry figure on Allied soil",
+        "Mass-casualty sabotage against transport infrastructure",
+        "Allied retaliatory expulsions leading to diplomatic escalation"
+      ],
+      "what_to_monitor": [
+        "EU 'European security strategy' proposal",
+        "Further attributions by DEU and POL",
+        "Incidents against drone and munitions producers",
+        "Drone overflights of airports and military bases"
+      ],
+      "intelligence_gaps": [
+        "GBR House of Commons Library briefing CBP-12272 (4 NOV 2026) could not be accessed",
+        "Cyber and GPS-jamming incidents in the window: not observed in the reviewed reporting",
+        "Russian drone entering Polish airspace on 24 NOV reported only as a headline; not verified"
+      ]
+    },
+    {
+      "area_id": "EF-02",
+      "area_title": "Baltic States and FIN: Airspace and Maritime Spill-over",
+      "region": "Eastern Front",
+      "area_state": "new",
+      "status": "Recurrent incursions of stray UAVs into Baltic airspace during the UKR-RUS strike exchange; NATO Baltic Air Policing scrambles; maritime incidents in the Gulf of Finland.",
+      "priority_rank": 4,
+      "change_vs_previous": "new",
+      "change_rationale": "First cycle. At least four drones entered Baltic airspace on 10-11 NOV (two failed shoot-down attempts over LTU); further incursion over LVA on 26-27 NOV.",
+      "researched_this_cycle": true,
+      "why_included": "Recurring violations of Allied airspace on the Eastern Flank; demonstrated gaps in counter-UAS capability.",
+      "crisis_elements": [
+        "At least four drones strayed into Baltic airspace during Ukrainian strikes on NW RUS (10-11 NOV); shelter alerts in LTU, LVA, EST",
+        "Two failed attempts to shoot down a drone over LTU",
+        "Drone overflight of LVA near the Russian border, NATO jets scrambled (26-27 NOV)",
+        "Temporary Finnish air and maritime restrictions in the eastern Gulf of Finland (11 NOV)",
+        "Ukrainian strikes on Ust-Luga port; RUS accuses Kyiv of using NATO airspace as cover"
+      ],
+      "PESTM_drivers": {
+        "political": "RUS frames incursions as Ukrainian use of NATO airspace; domestic political pressure in Baltic governments (Latvian government collapse in MAY 2026 linked to stray drones).",
+        "economic": "Disruption risk to Baltic ports and shipping; Ust-Luga energy port targeted.",
+        "social": "Civil-defence alerts affecting major cities (Kaunas).",
+        "technological": "Russian EW diverting UAVs; limitations of current counter-UAS systems; use of national interceptor drones in LVA.",
+        "military": "NATO Baltic Air Policing scrambles; attribution of drone origin often not determined."
+      },
+      "confirmed_facts": [
+        {
+          "fact": "NATO jets scrambled after at least four drones strayed into Baltic airspace during Ukrainian strikes on RUS; LTU, LVA and EST issued shelter alerts.",
+          "who": "NATO Baltic Air Policing; Baltic governments",
+          "when": "2026-11-11",
+          "source": "Reuters via Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/11/baltic-nations-finland-issue-overnight-drone-warnings-russia-ukraine-exchange",
+          "source_tier": 1
+        },
+        {
+          "fact": "Lithuanian Chief of Defence Giedrius Premeneckas said two attempts to shoot down a drone failed; the drone crossed into LVA; its origin was not confirmed.",
+          "who": "Gen. Giedrius Premeneckas",
+          "when": "2026-11-11",
+          "source": "Reuters via Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/11/baltic-nations-finland-issue-overnight-drone-warnings-russia-ukraine-exchange",
+          "source_tier": 1
+        },
+        {
+          "fact": "Finnish Defence Forces imposed and later withdrew temporary airspace and maritime restrictions in the eastern Gulf of Finland.",
+          "who": "Finnish Defence Forces",
+          "when": "2026-11-11",
+          "source": "Reuters via Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/11/baltic-nations-finland-issue-overnight-drone-warnings-russia-ukraine-exchange",
+          "source_tier": 1
+        },
+        {
+          "fact": "Ukrainian drones set the Ust-Luga port area on fire, injuring three.",
+          "who": "Ukrainian forces",
+          "when": "2026-11-11",
+          "source": "Reuters via Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/11/baltic-nations-finland-issue-overnight-drone-warnings-russia-ukraine-exchange",
+          "source_tier": 1
+        },
+        {
+          "fact": "Latvian army said a drone briefly flew over Latvian territory near the Russian border; NATO jets scrambled and a national interceptor drone deployed; origin not specified.",
+          "who": "Latvian National Armed Forces",
+          "when": "2026-11-27",
+          "source": "AFP via Free Malaysia Today",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/11/27/nato-jets-scrambled-after-drone-enters-latvian-airspace",
+          "source_tier": 1
+        }
+      ],
+      "analytic_inference": "Incursions are primarily a by-product of the UKR-RUS strike exchange over north-west RUS, amplified by Russian EW, rather than deliberate probing; nonetheless RUS exploits them politically. Repeated failed intercepts expose a counter-UAS gap that could be tested deliberately.",
+      "likelihood": {
+        "term": "Almost certain",
+        "statement": "Further UAV incursions into Baltic or Finnish airspace within the horizon while Ukrainian strikes on north-west RUS continue.",
+        "horizon_days": 90
+      },
+      "confidence": "Moderate",
+      "NATO_relevance": "Direct violation of Allied airspace; test of NATO air and missile defence and Eastern Sentry/Baltic Air Policing; enhanced Forward Land Forces host nations.",
+      "mission_status": {
+        "physical_presence": "NATO Baltic Air Policing active (scrambles confirmed 11 and 27 NOV).",
+        "legal_political_continuity": "Not observed in the reviewed reporting.",
+        "wider_relevance": "Credibility of Allied air defence on the Eastern Flank."
+      },
+      "escalation_pathways": [
+        "Drone causing casualties in a Baltic city",
+        "Deliberate Russian incursion masked as stray UAV",
+        "Incident with Russian shadow-fleet vessels or undersea infrastructure in the Gulf of Finland"
+      ],
+      "what_to_monitor": [
+        "Frequency of incursions and intercept success rate",
+        "Baltic counter-UAS procurement and NATO reinforcement decisions",
+        "Russian cargo-ship fire after Ukrainian strike in the Baltic (22 NOV, unverified)"
+      ],
+      "intelligence_gaps": [
+        "BLR balloon and migration pressure on LTU/LVA in the window: not observed in the reviewed reporting",
+        "Undersea cable incidents in the window: not observed in the reviewed reporting",
+        "Attribution of drone origin in the 11 and 27 NOV incidents"
+      ]
+    },
+    {
+      "area_id": "MENA-02",
+      "area_title": "ISR-Gaza-LBN",
+      "region": "Southern Front",
+      "area_state": "new",
+      "status": "Fragile ceasefires in Gaza (since OCT 2025) and LBN (since JUN 2026) with continued Israeli strikes; stalled USA plan for Gaza governance and Hamas disarmament; Hezbollah refuses disarmament.",
+      "priority_rank": 5,
+      "change_vs_previous": "new",
+      "change_rationale": "First cycle. Continued Israeli strikes in Gaza (1,679 deaths since the OCT 2025 ceasefire per UN/Gaza MoH) and in south LBN and the Bekaa; French warning of escalation risk.",
+      "researched_this_cycle": true,
+      "why_included": "Persistent risk of ceasefire collapse on two fronts; UNIFIL contributors include NATO Allies.",
+      "crisis_elements": [
+        "Continued Israeli strikes in Gaza despite the OCT 2025 ceasefire (Jabalia, killing of Hamas official Khaled Abu Nada, 26 NOV)",
+        "Stalled USA plan for Palestinian technocratic governance and Hamas disarmament",
+        "Israeli strikes on Hezbollah launchers in the Bekaa (26 NOV) and south LBN",
+        "Lebanese President Aoun's call for state monopoly on weapons; Hezbollah refusal to disarm",
+        "French warning of growing escalation risk in LBN (23 NOV)"
+      ],
+      "PESTM_drivers": {
+        "political": "USA pressure on Netanyahu over Gaza commitments; Lebanese state attempting to assert control over weapons.",
+        "economic": "Not observed in the reviewed reporting.",
+        "social": "Continued civilian casualties in Gaza; UN staff killed (23 NOV).",
+        "technological": "Not observed in the reviewed reporting.",
+        "military": "Israeli strikes continuing under ceasefire conditions; Israeli forces remain in south LBN."
+      },
+      "confirmed_facts": [
+        {
+          "fact": "UN reported 1,679 deaths and 6,100 injuries in Gaza since the October 2025 ceasefire (Gaza Health Ministry figures).",
+          "who": "UN OCHA",
+          "when": "2026-11-23",
+          "source": "Arab American News citing UN",
+          "url": "https://arabamericannews.com/2026/11/27/middle-east-roundup-israeli-strikes-on-lebanon-and-gaza-saudi-houthi-fighting-and-u-s-iran-tensions/",
+          "source_tier": 3
+        },
+        {
+          "fact": "Israeli strikes killed 10 Palestinians in Gaza; ISR said one strike killed Hamas official Khaled Abu Nada.",
+          "who": "IDF; Gaza hospital officials",
+          "when": "2026-11-26",
+          "source": "Arab American News",
+          "url": "https://arabamericannews.com/2026/11/27/middle-east-roundup-israeli-strikes-on-lebanon-and-gaza-saudi-houthi-fighting-and-u-s-iran-tensions/",
+          "source_tier": 3
+        },
+        {
+          "fact": "Kushner pressed Netanyahu on Gaza commitments; USA plan for technocratic governance and Hamas disarmament remains stalled (per Axios).",
+          "who": "Jared Kushner; PM Netanyahu",
+          "when": "2026-11-25",
+          "source": "Arab American News citing Axios",
+          "url": "https://arabamericannews.com/2026/11/27/middle-east-roundup-israeli-strikes-on-lebanon-and-gaza-saudi-houthi-fighting-and-u-s-iran-tensions/",
+          "source_tier": 3
+        },
+        {
+          "fact": "President Aoun called on ISR to withdraw and for weapons to come under state control; criticised Iranian interference.",
+          "who": "President Joseph Aoun",
+          "when": "2026-11-21",
+          "source": "Arab American News",
+          "url": "https://arabamericannews.com/2026/11/27/middle-east-roundup-israeli-strikes-on-lebanon-and-gaza-saudi-houthi-fighting-and-u-s-iran-tensions/",
+          "source_tier": 3
+        },
+        {
+          "fact": "IDF said it struck Hezbollah rockets and launchers near Ain al-Tineh, Bekaa Valley.",
+          "who": "IDF",
+          "when": "2026-11-26",
+          "source": "Arab American News",
+          "url": "https://arabamericannews.com/2026/11/27/middle-east-roundup-israeli-strikes-on-lebanon-and-gaza-saudi-houthi-fighting-and-u-s-iran-tensions/",
+          "source_tier": 3
+        }
+      ],
+      "analytic_inference": "Both ceasefires are holding in form but not in substance: ISR continues to strike at will, and the political tracks (Gaza governance, Hezbollah disarmament) are stalled. Collapse is more likely to come from linkage with an IRN-USA/ISR escalation than from local dynamics alone.",
+      "likelihood": {
+        "term": "Likely",
+        "statement": "Israeli strikes in Gaza and LBN will continue at current intensity without formal collapse of either ceasefire within the horizon.",
+        "horizon_days": 90
+      },
+      "confidence": "Low",
+      "confidence_note": "LOW CONFIDENCE: all confirmed facts derive from a single tier-3 news roundup (Arab American News, 27 NOV 2026) relaying UN OCHA, AFP, Reuters and Axios reporting; casualty figures originate from the Gaza Health Ministry via the UN. No tier-1/2 primary source was read directly; SYR and LBY not covered. Facts should be read as reported, not corroborated.",
+      "NATO_relevance": "Southern Neighbourhood stability; Allied contributors to UNIFIL; linkage to MENA-01.",
+      "mission_status": {
+        "physical_presence": "UNIFIL status in the window: not observed in the reviewed reporting.",
+        "legal_political_continuity": "Not observed in the reviewed reporting (UNIFIL mandate end-date to be verified).",
+        "wider_relevance": "Allied interest in Lebanese Armed Forces capacity-building and southern LBN stability."
+      },
+      "escalation_pathways": [
+        "Renewed ISR-IRN hostilities triggering Hezbollah involvement",
+        "Major Hezbollah rocket attack provoking a large Israeli ground operation"
+      ],
+      "what_to_monitor": [
+        "Hezbollah disarmament talks and LAF deployment south of the Litani",
+        "Progress of the USA Gaza governance plan"
+      ],
+      "intelligence_gaps": [
+        "All facts from a single tier-3 roundup; tier-1/2 corroboration required",
+        "SYR: no dated facts in the window located in the reviewed source set",
+        "LBY and wider North Africa: not researched this cycle"
+      ]
+    },
+    {
+      "area_id": "EF-03",
+      "area_title": "MDA and Transnistria",
+      "region": "Eastern Front",
+      "area_state": "new",
+      "status": "MDA consolidating EU path and energy independence from Transnistria; RUS reasserting support for Tiraspol and reportedly tabling federalisation as part of UKR settlement terms.",
+      "priority_rank": 6,
+      "change_vs_previous": "new",
+      "change_rationale": "First cycle. Putin decorated Transnistrian leader Krasnoselsky (4 NOV); MDA imposed a five-year exit ban on him (5 NOV); new 400 kV line to ROU bypassing Transnistria energised (8 NOV); reported Russian federalisation demand (12 NOV) rejected by Chisinau.",
+      "researched_this_cycle": true,
+      "why_included": "Russian forces stationed on Moldovan territory adjacent to UKR and ROU; MDA's status potentially linked to a UKR settlement.",
+      "crisis_elements": [
+        "Putin award to Transnistrian leader Krasnoselsky (4 NOV) and Moldovan five-year exit ban (5 NOV)",
+        "Reported Russian demand for a federal MDA including Transnistria and Gagauzia as part of UKR settlement conditions (12 NOV)",
+        "Energisation of the Vulcanesti-Chisinau 400 kV line bypassing Transnistria (8 NOV)",
+        "Unrecognised Transnistrian 'presidential' elections due December 2026",
+        "Approx. 1,500 Russian troops in Transnistria"
+      ],
+      "PESTM_drivers": {
+        "political": "Chisinau's EU course constitutionally anchored; RUS linking MDA's status to UKR negotiations; Transnistrian leadership transition in December.",
+        "economic": "MDA's energy decoupling from the Kuchurgan power plant reduces Russian leverage (EUR 61m line, World Bank support).",
+        "social": "Not observed in the reviewed reporting.",
+        "technological": "Not observed in the reviewed reporting.",
+        "military": "Russian contingent in Transnistria (approx. 1,500); reported offer to withdraw in exchange for Moldovan non-alignment."
+      },
+      "confirmed_facts": [
+        {
+          "fact": "Putin presented Transnistrian leader Vadim Krasnoselsky with the Order of Honour at the Kremlin.",
+          "who": "President Putin; Vadim Krasnoselsky",
+          "when": "2026-11-04",
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/11/05/moldova-hits-kremlin-backed-transnistria-leader-with-5-year-travel-ban-after-putin-award-a94183",
+          "source_tier": 2
+        },
+        {
+          "fact": "MDA's Reintegration Policies Bureau announced a five-year ban on Krasnoselsky leaving MDA through state border crossings, calling the award a Russian provocation.",
+          "who": "Moldovan Bureau for Reintegration Policies",
+          "when": "2026-11-05",
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/11/05/moldova-hits-kremlin-backed-transnistria-leader-with-5-year-travel-ban-after-putin-award-a94183",
+          "source_tier": 2
+        },
+        {
+          "fact": "MDA energised the 158 km Vulcanesti-Chisinau 400 kV line, enabling imports from ROU bypassing Transnistria, in the presence of President Sandu and Commissioner Kos.",
+          "who": "President Maia Sandu; EU Commissioner Marta Kos",
+          "when": "2026-11-08",
+          "source": "The Insider",
+          "url": "https://theins.press/en/news/299366",
+          "source_tier": 2
+        },
+        {
+          "fact": "Bild and Echo reported a Russian-linked list of conditions for ending the war demanding a federal MDA including Transnistria and Gagauzia; Speaker Igor Grosu rejected it as 'dug out of mothballs'.",
+          "who": "Bild/Echo (report); Speaker Igor Grosu",
+          "when": "2026-11-16",
+          "source": "Meduza",
+          "url": "https://meduza.io/en/news/2026/11/16/moldova-dismisses-reported-russian-demand-for-federalization-as-an-idea-dug-out-of-mothballs",
+          "source_tier": 2
+        },
+        {
+          "fact": "Krasnoselsky returned via Chisinau Airport and travelled to Tiraspol.",
+          "who": "Vadim Krasnoselsky; Moldovan government spokesperson",
+          "when": "2026-11-15",
+          "source": "Kyiv Independent",
+          "url": "https://kyivindependent.com/head-of-russian-occupied-transnistria-returns-from-moscow-as-moldova-bans-him-from-leaving-country/",
+          "source_tier": 3
+        }
+      ],
+      "analytic_inference": "Moscow is seeking to insert MDA's constitutional order into a UKR settlement, compensating for the loss of energy leverage over Chisinau. The December Transnistrian leadership transition is a window for Russian influence operations.",
+      "likelihood": {
+        "term": "Unlikely",
+        "statement": "Kinetic escalation involving Russian forces in Transnistria within the horizon.",
+        "horizon_days": 90
+      },
+      "confidence": "Moderate",
+      "NATO_relevance": "Partner adjacent to ROU and UKR; Russian forces on Moldovan soil; MDA's neutrality is constitutional but subject to Russian pressure in negotiations.",
+      "mission_status": {
+        "physical_presence": "No NATO presence; Russian contingent (approx. 1,500) in Transnistria.",
+        "legal_political_continuity": "Not observed in the reviewed reporting.",
+        "wider_relevance": "Black Sea and Eastern Flank stability; outcome linked to UKR negotiations."
+      },
+      "escalation_pathways": [
+        "Moscow-backed candidate in Transnistrian elections adopting a confrontational line",
+        "Inclusion of Moldovan federalisation in a USA-RUS framework",
+        "Hybrid destabilisation in Gagauzia"
+      ],
+      "what_to_monitor": [
+        "Transnistrian 'presidential' election (December 2026)",
+        "Any reference to MDA in USA-RUS-UKR negotiation documents",
+        "Gas and energy supply to Transnistria during winter"
+      ],
+      "intelligence_gaps": [
+        "Authenticity and origin of the reported federalisation conditions",
+        "Gagauzia developments in the window: not observed in the reviewed reporting",
+        "Status of the Operational Group of Russian Forces: no reliable reporting located in the reviewed source set"
+      ]
+    },
+    {
+      "area_id": "CA-01",
+      "area_title": "South Caucasus",
+      "region": "Caucasus",
+      "area_state": "new",
+      "status": "ARM-AZE normalisation advancing (TRIPP ratified, leader-level contacts); ARM distancing from RUS/CSTO amid domestic political tension; GEO's authoritarian drift and rupture with the EU.",
+      "priority_rank": 7,
+      "change_vs_previous": "new",
+      "change_rationale": "First cycle. ARM ratified the USA-ARM TRIPP agreement (12 NOV) and lost CSTO voting rights (12 NOV); Aliyev-Pashinyan meeting in Dublin (13 NOV); arrest of opposition leader Samvel Karapetyan (16 NOV); European Parliament resolution calling for sanctions on Georgian leadership (27 NOV).",
+      "researched_this_cycle": true,
+      "why_included": "Shift of the regional order away from RUS; USA-backed connectivity corridor (TRIPP); GEO's trajectory affecting a NATO aspirant partner.",
+      "crisis_elements": [
+        "Armenian ratification of the USA-ARM TRIPP framework agreement (12 NOV)",
+        "Aliyev-Pashinyan meeting in Dublin on grid, delimitation and TRIPP design (13 NOV)",
+        "ARM's loss of CSTO voting rights (12 NOV) and Russian import bans on Armenian goods; Pashinyan to Moscow 3 DEC",
+        "Arrest of opposition leader Samvel Karapetyan (16 NOV); draft new Armenian constitution published (23 NOV)",
+        "GEO: 10-year sentence for journalist Eliso Kiladze (18 NOV); Constitutional Court case to ban five opposition parties",
+        "European Parliament resolution calling for sanctions on Ivanishvili, Kobakhidze and others (27 NOV)"
+      ],
+      "PESTM_drivers": {
+        "political": "ARM-AZE normalisation and Armenian constitutional reform (an Azerbaijani precondition); Georgian Dream consolidating power; EU-GEO rupture.",
+        "economic": "TRIPP connectivity; 105,000 t of cargo transited AZE to ARM since NOV 2025; Russian trade pressure on ARM; EU proposal to delist the Kulevi refinery.",
+        "social": "Political prisoners and press freedom in GEO; polarisation in ARM over arrests and constitution.",
+        "technological": "Not observed in the reviewed reporting.",
+        "military": "AZE 2027 special defence budget down 11.1%; border incident (Azerbaijani serviceman on trial in ARM)."
+      },
+      "confirmed_facts": [
+        {
+          "fact": "President Khachaturyan signed the law ratifying the USA-ARM TRIPP framework agreement after parliament approved it 63-32.",
+          "who": "President Vahagn Khachaturyan; National Assembly of ARM",
+          "when": "2026-11-12",
+          "source": "JAMnews",
+          "url": "https://jam-news.net/news-in-azerbaijan-armenia-georgia-9-13-november-2026/",
+          "source_tier": 3
+        },
+        {
+          "fact": "ARM lost CSTO voting rights over unpaid fees at the Moscow summit; Pashinyan did not attend.",
+          "who": "CSTO; ARM",
+          "when": "2026-11-12",
+          "source": "JAMnews",
+          "url": "https://jam-news.net/news-in-azerbaijan-armenia-georgia-9-13-november-2026/",
+          "source_tier": 3
+        },
+        {
+          "fact": "Aliyev and Pashinyan met in Dublin on the sidelines of the European Political Community summit; discussed grid interconnection, delimitation and TRIPP design.",
+          "who": "President Aliyev; PM Pashinyan",
+          "when": "2026-11-13",
+          "source": "JAMnews",
+          "url": "https://jam-news.net/news-in-azerbaijan-armenia-georgia-9-13-november-2026/",
+          "source_tier": 3
+        },
+        {
+          "fact": "Opposition bloc leader Samvel Karapetyan arrested; prosecutors allege AMD 64.5bn damage to Electric Networks of ARM.",
+          "who": "Armenian prosecutors; Samvel Karapetyan",
+          "when": "2026-11-16",
+          "source": "JAMnews",
+          "url": "https://jam-news.net/news-in-azerbaijan-armenia-georgia-16-20-november/",
+          "source_tier": 3
+        },
+        {
+          "fact": "Pashinyan confirmed a visit to Moscow on 3 DEC to discuss Russian import bans on Armenian goods; ARM is taking the matter to the EAEU court.",
+          "who": "PM Pashinyan",
+          "when": "2026-11-27",
+          "source": "JAMnews",
+          "url": "https://jam-news.net/news-in-azerbaijan-armenia-georgia-25-27-november-2026/",
+          "source_tier": 3
+        },
+        {
+          "fact": "European Parliament adopted (441-47-86) a resolution on political prisoners in GEO calling for sanctions on Ivanishvili, Kobakhidze, Papuashvili and Kaladze.",
+          "who": "European Parliament",
+          "when": "2026-11-27",
+          "source": "JAMnews",
+          "url": "https://jam-news.net/news-in-azerbaijan-armenia-georgia-25-27-november-2026/",
+          "source_tier": 3
+        },
+        {
+          "fact": "Georgian journalist Eliso Kiladze sentenced to 10 years in the 'call centre' case.",
+          "who": "Georgian court; Eliso Kiladze",
+          "when": "2026-11-18",
+          "source": "JAMnews",
+          "url": "https://jam-news.net/news-in-azerbaijan-armenia-georgia-16-20-november/",
+          "source_tier": 3
+        },
+        {
+          "fact": "AZE draft 2027 state budget allocates AZN 4bn to special defence projects, 11.1% less than the AZN 4.5bn for 2026.",
+          "who": "Government of AZE (draft state budget)",
+          "when": "2026-11-14",
+          "source": "Caucasus Watch (weekly brief 2-9 NOV 2026)",
+          "url": "https://caucasuswatch.de/news/13718",
+          "source_tier": 3
+        }
+      ],
+      "analytic_inference": "ARM-AZE normalisation is now institutionalised and USA-anchored, and RUS is responding with economic coercion against Yerevan rather than military means. GEO is moving further from the Euro-Atlantic path; the 30 NOV Constitutional Court hearing on banning opposition parties is a key marker.",
+      "likelihood": {
+        "term": "Highly unlikely",
+        "statement": "Resumption of large-scale ARM-AZE hostilities within the horizon.",
+        "horizon_days": 90
+      },
+      "confidence": "Moderate",
+      "NATO_relevance": "Partners ARM, AZE and GEO; erosion of Russian influence; GEO's Euro-Atlantic aspiration under strain; Black Sea connectivity.",
+      "mission_status": {
+        "physical_presence": "EU Mission in Armenia (EUMA) status in the window: not observed in the reviewed reporting.",
+        "legal_political_continuity": "Not observed in the reviewed reporting.",
+        "wider_relevance": "USA-led TRIPP creates a Western-anchored connectivity corridor bypassing RUS and IRN."
+      },
+      "escalation_pathways": [
+        "Russian economic escalation against ARM after the 3 DEC Pashinyan-Putin meeting",
+        "Ban of Georgian opposition parties triggering mass protests and crackdown",
+        "Border incident derailing delimitation"
+      ],
+      "what_to_monitor": [
+        "Georgian Constitutional Court ruling on banning opposition parties (hearing 30 NOV)",
+        "Pashinyan visit to Moscow (3 DEC) and EAEU court case",
+        "Armenian Security Council Secretary visit to AZE (early December)",
+        "Armenian constitutional referendum timeline"
+      ],
+      "intelligence_gaps": [
+        "All facts from tier-3 regional media; tier-1/2 corroboration advisable",
+        "Armenian church-government dispute in the window: not observed in the reviewed reporting",
+        "GEO-RUS direct talks in Minsk (approx. 19 NOV) not verified"
+      ]
+    }
+  ],
+  "confirmed_on": "2026-11-30",
+  "analyst_amendments": "Analyst confirmed the register on 2026-11-30. MENA information retained with explicit low-confidence caveat (confidence_note added to MENA-01 and MENA-02). Project language set to English. QC correction (2026-11-30, HS-2026-01-QC): added sourced confirmed_fact for the AZE 2027 defence budget statement already in CA-01 PESTM_drivers.military; no change to judgements. QC (HS-2026-01-QC) final: PASS. Analyst waived the Mode 1 one-page limit on 2026-11-30 (1,000-word cap retained). Register approved as baseline for HS-2026-02.",
+  "edition_codes": {
+    "register": "HS-2026-01-REG",
+    "leadership_brief": "HS-2026-01-M1",
+    "full_report": "HS-2026-01-M2",
+    "quality_check": "HS-2026-01-QC"
+  },
+  "house_style": "Country names as ISO 3166-1 alpha-3 codes (adjectives unchanged); abbreviated months in capitals (20 NOV), full month names unchanged. Applied 2026-11-30.",
+  "approved_on": "2026-11-30"
+}
