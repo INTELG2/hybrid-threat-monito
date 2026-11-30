@@ -212,7 +212,7 @@ body.v-hs #layer,body.v-hs #tf-globe,body.v-hs #jump,body.v-hs .bwrap,body.v-hs 
     </div>
     <div class="status">
       <span>Last collection <b id="last">—</b></span>
-      <span id="sched"><span class="dot"></span>Scheduled updates 06:00 and 12:00 Rome</span>
+      <span id="sched"><span class="dot"></span>Updates workdays 06:30 (Rome)</span>
       <button class="btn" id="refresh" type="button" title="Reload the latest collected data">
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9"/><path d="M13.5 2.5v3h-3"/></svg>Refresh
       </button>
@@ -312,7 +312,13 @@ function nowEnd(){var d=new Date();return Date.UTC(d.getUTCFullYear(),d.getUTCMo
 function win(days){var e=nowEnd();return [e-days*DAY+1,e];}
 function overlaps(r,w){return r[0]<=w[1]&&r[1]>=w[0];}
 function romeTime(iso){try{return new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Rome",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}).format(new Date(iso));}catch(e){return iso;}}
-function nextSlot(){var now=new Date();var best=null;for(var add=0;add<3;add++){[6,12].forEach(function(h){var d=new Date(now.getTime()+add*DAY);var parts=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Rome",year:"numeric",month:"2-digit",day:"2-digit"}).format(d);var guess=new Date(parts+"T"+String(h).padStart(2,"0")+":00:00Z");var off=new Date(guess.toLocaleString("en-US",{timeZone:"Europe/Rome"})).getTime()-new Date(guess.toLocaleString("en-US",{timeZone:"UTC"})).getTime();var t=new Date(guess.getTime()-off);if(t>now&&(!best||t<best))best=t;});}return best;}
+function itHoliday(y,m,d){var f=["01-01","01-06","04-25","05-01","06-02","08-15","11-01","12-08","12-25","12-26"];var k=String(m).padStart(2,"0")+"-"+String(d).padStart(2,"0");if(f.indexOf(k)>=0)return true;
+  var a=y%19,b=Math.floor(y/100),c=y%100,dd=Math.floor(b/4),e=b%4,g=Math.floor((8*b+13)/25),h=(19*a+b-dd-g+15)%30,i2=Math.floor(c/4),k2=c%4,l=(32+2*e+2*i2-h-k2)%7,mm=Math.floor((a+11*h+19*l)/433),em=Math.floor((h+l-7*mm+90)/25),ed=(h+l-7*mm+33*em+19)%32;
+  var mon=new Date(Date.UTC(y,em-1,ed+1));return mon.getUTCMonth()+1===m&&mon.getUTCDate()===d;}
+/* next workday run: 06:30 Rome, Monday to Friday, Italian public holidays skipped */
+function nextSlot(){var now=new Date();for(var add=0;add<12;add++){var d=new Date(now.getTime()+add*DAY);var parts=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Rome",year:"numeric",month:"2-digit",day:"2-digit"}).format(d);var ymd=parts.split("-").map(Number);var wd=new Date(Date.UTC(ymd[0],ymd[1]-1,ymd[2])).getUTCDay();if(wd===0||wd===6||itHoliday(ymd[0],ymd[1],ymd[2]))continue;
+  var guess=new Date(parts+"T06:30:00Z");var off=new Date(guess.toLocaleString("en-US",{timeZone:"Europe/Rome"})).getTime()-new Date(guess.toLocaleString("en-US",{timeZone:"UTC"})).getTime();var t=new Date(guess.getTime()-off);if(t>now)return t;}return null;}
+function romeDay(t){try{return new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Rome",weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}).format(t);}catch(e){return "";}}
 
 /* ---------- tooltip ---------- */
 var tip=document.getElementById("tip");
@@ -973,7 +979,7 @@ document.querySelectorAll(".tabs button").forEach(function(b){b.addEventListener
 window.addEventListener("hashchange",function(){var h=location.hash.slice(1);if(h==="hybrid"||h==="ukraine"||(h==="hs"&&HS.cur))setView(h,true);});
 var rt=0;window.addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(function(){setupGlobe();renderAll();},150);});
 
-function renderStatus(){var m=state.meta;document.getElementById("last").textContent=m&&m.lastRefresh?romeTime(m.lastRefresh)+" (Rome)":"—";var sc=document.getElementById("sched");sc.textContent="";var on=m&&m.schedule==="active";var dot=el("span",{cls:"dot"+(on?" on":"")});sc.appendChild(dot);var nx=nextSlot();sc.appendChild(document.createTextNode(on?"Next update "+(nx?romeTime(nx.toISOString()):"06:00")+" (Rome)":(m&&m.schedule==="on_request"?"Data updated on request":"Scheduled updates not active")));
+function renderStatus(){var m=state.meta;document.getElementById("last").textContent=m&&m.lastRefresh?romeTime(m.lastRefresh)+" (Rome)":"—";var sc=document.getElementById("sched");sc.textContent="";var on=m&&(m.schedule==="active"||m.schedule==="workdays_0630");var dot=el("span",{cls:"dot"+(on?" on":"")});sc.appendChild(dot);var nx=nextSlot();sc.appendChild(document.createTextNode(on?"Next update "+(nx?romeDay(nx):"06:30")+" (Rome) · workdays":(m&&m.schedule==="on_request"?"Data updated on request":"Scheduled updates not active")));
   var cv=document.getElementById("coverage");cv.textContent=m&&m.coverage?"Coverage: "+m.coverage+". "+(m.method||""):"";}
 function toast(msg){var t=document.getElementById("toast");t.textContent=msg;t.hidden=false;clearTimeout(toast._t);toast._t=setTimeout(function(){t.hidden=true;},3200);}
 
