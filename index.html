@@ -212,6 +212,14 @@ body.v-terror #layer,body.v-terror #jump,body.v-terror .bwrap{display:none!impor
 .tchips{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 4px}.tchips button{background:var(--panel2);border:1px solid var(--line2);color:var(--muted);border-radius:12px;padding:2px 9px;font-size:11.5px;cursor:pointer}.tchips button[aria-pressed="true"]{color:#0a0e13;background:var(--accent);border-color:var(--accent)}
 .tkpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.tkpi div{background:var(--panel2);border-radius:6px;padding:8px}.tkpi b{display:block;font-family:var(--f-display);font-size:26px;line-height:1}.tkpi span{font-size:11.5px;color:var(--muted)}
 .tlink{font-family:var(--f-mono);font-size:10px;color:#c58cff;border:1px solid #c58cff;border-radius:3px;padding:0 4px}
+#view-method{grid-template-columns:minmax(0,1fr)}
+body.v-method #globe,body.v-method .bwrap{display:none!important}
+.mth-toc{display:flex;flex-wrap:wrap;gap:6px}.mth-toc a{font-size:12px;color:var(--muted);text-decoration:none;border:1px solid var(--line2);border-radius:12px;padding:2px 9px}.mth-toc a:hover{color:var(--fg);border-color:var(--accent)}
+.mth-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px 22px}
+.mth section{scroll-margin-top:12px}.mth h3{font-family:var(--f-display);font-size:16px;font-weight:600;margin:6px 0 4px;color:var(--accent)}
+.mth p,.mth li{font-size:13px;line-height:1.5;color:var(--fg);margin:0 0 6px}.mth ul{margin:0 0 6px;padding-left:18px}
+.mth-t{border-collapse:collapse;font-size:12.5px}.mth-t td{padding:4px 6px;border-bottom:1px solid var(--line);vertical-align:top}.mth-t td:first-child{white-space:nowrap;text-align:center;font-family:var(--f-mono)}
+.mk-hatch,.mk-dash{display:inline-block;width:18px;height:12px;border-radius:2px}.mk-hatch{background:repeating-linear-gradient(45deg,var(--accent) 0 3px,transparent 3px 5px)}.mk-dash{border:1.5px dashed var(--ru)}
 </style>
 
 <div class="wrap">
@@ -235,6 +243,7 @@ body.v-terror #layer,body.v-terror #jump,body.v-terror .bwrap{display:none!impor
     <button role="tab" id="tab-ukraine" aria-selected="false" data-view="ukraine" type="button">Ukraine war · deep strikes</button>
     <button role="tab" id="tab-terror" aria-selected="false" data-view="terror" type="button">Terrorism · Europe</button>
     <button role="tab" id="tab-hs" aria-selected="false" data-view="hs" type="button" hidden>Horizon Scanning</button>
+    <button role="tab" id="tab-method" aria-selected="false" data-view="method" type="button">Method</button>
   </nav>
 
   <section class="grid" id="view-hybrid">
@@ -254,6 +263,51 @@ body.v-terror #layer,body.v-terror #jump,body.v-terror .bwrap{display:none!impor
     <article class="box" style="grid-area:tsum" id="box-tsum"></article>
     <article class="box" style="grid-area:tlist" id="box-tlist"></article>
     <article class="box" style="grid-area:ttrend" id="box-ttrend"></article>
+  </section>
+
+  <section class="grid" id="view-method" hidden>
+    <article class="box mth">
+      <div class="box-h"><div><h2>Method and reading guide</h2><div class="sub">How the data is collected, graded and drawn, and what every mark on the dashboard means</div></div></div>
+      <nav class="mth-toc" aria-label="Sections"><a href="#m-scope">Scope</a><a href="#m-update">Updates</a><a href="#m-sources">Sources and grades</a><a href="#m-status">Attribution</a><a href="#m-ukr">Ukraine figures</a><a href="#m-marks">Marks and symbols</a><a href="#m-trend">Trends</a><a href="#m-kd">Key developments</a><a href="#m-terror">Terrorism</a><a href="#m-hs">Horizon Scanning</a><a href="#m-brief">Briefings</a><a href="#m-limits">Limits</a></nav>
+      <div class="mth-grid">
+        <section id="m-scope"><h3>Scope</h3>
+          <p><b>Hybrid activity</b>: possible and confirmed Russian or Russia-proxy hybrid activity in Europe, the Western Balkans, North Africa, the Caucasus and the Middle East (sabotage, drones and airspace violations, espionage, cyber, disinformation, influence and election interference, energy and economic leverage, proxies, military presence, arms transfers).</p>
+          <p><b>Ukraine war · deep strikes</b>: long-range missile and drone strikes by Russia on Ukraine and by Ukraine on Russia and occupied areas, plus Russian claims of drones downed.</p>
+          <p><b>Terrorism · Europe</b>: attacks, foiled plots and arrests, charges and convictions in the EU, UK, Switzerland, Norway, the Western Balkans and Moldova (Ukraine, Russia and Turkey excluded).</p>
+          <p><b>Horizon Scanning</b>: approved analytical registers of crisis areas, shown as delivered.</p></section>
+        <section id="m-update"><h3>Updates</h3>
+          <p>Data is collected by Claude from open sources (web search and reading the source pages) and checked before it is stored. An update runs every working day, Monday to Friday, ready by 06:30 Rome time, and skips Italian public holidays. The header shows the last collection and the next scheduled update. <b>Refresh</b> reloads the stored data; it does not start a new collection.</p>
+          <p>New features appear first on the private dashboard and reach this public site only after review. Data updates reach it automatically.</p></section>
+        <section id="m-sources"><h3>Sources and grades</h3>
+          <p>Every item links to its source. The pill shows the <b>source type</b> (Official, Think tank, Media, Secondary) and a <b>reliability letter</b> on the NATO A–F scale:</p>
+          <ul><li><span class="sq rB">B</span> usually reliable: governments, prosecutors, police, Europol, established think tanks and agencies.</li><li><span class="sq rC">C</span> fairly reliable: established media and single-source reports.</li><li><span class="sq rD">D</span> not usually reliable: aggregators, partisan outlets, unverified claims (including Russian MoD claims).</li></ul>
+          <p>The letter rates the <b>source</b>, not the event. Whether an event is attributed to Russia is shown separately by its status.</p></section>
+        <section id="m-status"><h3>Attribution</h3>
+          <ul><li><span class="sw c"></span><b>Confirmed</b>: a government formally attributes it to Russia, or people are charged with acting for Russia.</li><li><span class="sw s"></span><b>Suspected</b>: officials or credible analysts point to Russia without formal attribution.</li><li><span class="sw u"></span><b>Not attributed</b>: reported incident with no attribution yet, kept because it fits the pattern.</li></ul>
+          <p>Ukrainian strikes carry their own status: confirmed by Ukraine, acknowledged by Russian officials, or OSINT and imagery only.</p></section>
+        <section id="m-ukr"><h3>Ukraine figures</h3>
+          <p><b>Per night</b>: the Ukrainian Air Force publishes one report each morning, usually covering about 18:00 to 08:00. A night is that morning's report; daytime attacks are sometimes left out, so nightly figures may slightly undercount.</p>
+          <p><b>Monthly totals</b> (June to October 2026) are counts by ISIS (Institute for Science and International Security) of every Air Force report, day and night; they include decoys. A month without a published total is built from the nightly reports collected and marked <b>°</b>; it is replaced by the full total when published (usually early the following month).</p>
+          <p>Ukraine stopped regular missile counts on 11 August 2026, so missile totals since then are rounded statements. Russian claims of drones downed cannot be verified and mix shoot-downs with electronic suppression; their windows differ (overnight, 12 h, 24 h).</p></section>
+        <section id="m-marks"><h3>Marks and symbols</h3>
+          <table class="mth-t"><tr><td><b>*</b></td><td>Current month, still partial. In the trend it enters the comparison only after its first 10 days.</td></tr><tr><td><b>°</b></td><td>Past month without a monthly total yet: sum of the nightly reports collected (e.g. 20 of 30 nights).</td></tr><tr><td><b>n/c</b></td><td>Not collected: no figure for that month.</td></tr><tr><td><span class="mk-hatch"></span></td><td>Hatched bar: partial month or events known only to the month.</td></tr><tr><td><span class="mk-dash"></span></td><td>Dashed outline: sum of the nights collected, not an official total.</td></tr><tr><td>⟷</td><td>Range line: sources disagree; the bar is the lower figure, the line reaches the higher one.</td></tr><tr><td>•—</td><td>On the strike timeline: a dot is an exact date, a dot with whiskers an approximate date (±3 days).</td></tr><tr><td><span class="nochg">NO CHANGE</span></td><td>Key developments checked in the last update, nothing genuinely new: the previous items are kept.</td></tr></table></section>
+        <section id="m-trend"><h3>Trends</h3>
+          <p><b>Direction</b> compares the average of the last 3 months (coloured dashed line) with the average of the 3 months before (grey dashed line). The "3 mo avg" column shows both numbers, so the arrow can always be checked.</p>
+          <p><b>Steady</b> = a change under 30% (or under one event); for shares, under 3 percentage points. <b>%</b> is a relative change for counts; <b>pt</b> is the difference in percentage points for shares (83% against 89% = −6 pt).</p>
+          <p>Trend colours are separate from status colours: <b style="color:var(--t-up)">magenta</b> = more activity or a worse outcome, <b style="color:var(--t-down)">teal</b> = less, <b style="color:var(--t-flat)">sand</b> = steady.</p></section>
+        <section id="m-kd"><h3>Key developments</h3>
+          <p>Short analytical summaries per tab, each linked to its sources, rewritten in every update when something genuinely new happens. When nothing new is found they are not padded: the previous items stay with a red <span class="nochg">NO CHANGE</span> label and the time of the check.</p></section>
+        <section id="m-terror"><h3>Terrorism</h3>
+          <p>Types follow Europol's TE-SAT categories: jihadist, right-wing, left-wing and anarchist, ethno-nationalist and separatist, unclear or other. Stages: attack, foiled plot or arrest, charge, conviction. A <span class="tlink">state link</span> is shown when officials or courts tie a case to a state; cases linked to Russia also count in the hybrid view.</p>
+          <p>Suspects are never named; age and nationality are given as reported. Arrested and charged people are presumed innocent until convicted. The history starts in June 2026 and is thinner in August and September.</p></section>
+        <section id="m-hs"><h3>Horizon Scanning</h3>
+          <p>Only approved registers are shown, newest first. On the globe, colour shows the change against the previous register and fill strength shows confidence; low-confidence areas are faint with a dashed edge and carry a LOW CONFIDENCE label. Internal working fields are not published.</p></section>
+        <section id="m-brief"><h3>Briefings</h3>
+          <p>The <b>Briefing</b> button builds a PowerPoint and a Word report of the tab you are on, for the last 7 or 30 days, from the same data and with the same marks and trend rules as the dashboard. A weekly briefing for the previous Monday to Sunday is also produced every Monday.</p></section>
+        <section id="m-limits"><h3>Limits</h3>
+          <p>Collection is not equally deep in every month or region: June to October were back-filled from think-tank and media reviews, and some regions were expanded later. Counts are what was collected, not all incidents. With small numbers, a change of one or two events is noise. Locations are approximate, at city level.</p></section>
+      </div>
+    </article>
   </section>
 
   <section class="grid" id="view-hs" hidden>
@@ -919,7 +973,7 @@ document.getElementById("brief-btn").addEventListener("click",function(e){e.stop
 document.addEventListener("click",function(e){var p=document.getElementById("bpanel");if(!p.hidden&&!p.contains(e.target))p.hidden=true;});
 document.addEventListener("keydown",function(e){if(e.key==="Escape")document.getElementById("bpanel").hidden=true;});
 
-function renderAll(){renderBrief();renderJump();if(state.view==="hs"){renderHS();}else if(state.view==="terror"){renderTerror();}else if(state.view==="hybrid"){renderFilters();document.querySelectorAll("#view-hybrid [data-region]").forEach(renderRegion);renderSummary(document.getElementById("box-summary"));renderTrend(document.getElementById("box-trend"));}else{renderRuDrones(document.getElementById("box-rudrones"));renderRuMissiles(document.getElementById("box-rumissiles"));renderUaStrikes(document.getElementById("box-uastrikes"));renderRuClaims(document.getElementById("box-ruclaims"));renderTrendUa(document.getElementById("box-trendua"));}renderGlobeHead();renderStatus();}
+function renderAll(){renderBrief();renderJump();if(state.view==="method"){}else if(state.view==="hs"){renderHS();}else if(state.view==="terror"){renderTerror();}else if(state.view==="hybrid"){renderFilters();document.querySelectorAll("#view-hybrid [data-region]").forEach(renderRegion);renderSummary(document.getElementById("box-summary"));renderTrend(document.getElementById("box-trend"));}else{renderRuDrones(document.getElementById("box-rudrones"));renderRuMissiles(document.getElementById("box-rumissiles"));renderUaStrikes(document.getElementById("box-uastrikes"));renderRuClaims(document.getElementById("box-ruclaims"));renderTrendUa(document.getElementById("box-trendua"));}renderGlobeHead();renderStatus();}
 
 
 
@@ -1031,9 +1085,9 @@ function renderHS(){var R=hsReg();var head=document.getElementById("hs-head"),ls
     var w=el("div",{style:"overflow-x:auto"});w.appendChild(t);sec("Confirmed facts ("+F.length+")",w);det.appendChild(el("div",{cls:"note",text:"Source tier: 1 = best, 3 = weakest."}));}
   if(state.view==="hs"&&proj)draw();}
 function placeGlobe(){var g=document.getElementById("globe");if(state.view==="hs"){var hh=document.getElementById("view-hs");if(g.parentNode!==hh)hh.appendChild(g);}else if(state.view==="terror"){var th=document.getElementById("view-terror");if(g.parentNode!==th)th.appendChild(g);}else if(state.view==="hybrid"){var mc=document.getElementById("midcol");if(mc.firstChild!==g)mc.insertBefore(g,mc.firstChild);}else{var host=document.getElementById("view-ukraine");if(g.parentNode!==host)host.appendChild(g);}}
-function setView(v,fromHash){if(v==="hs"&&!HS.cur)v="hybrid";state.view=v;document.getElementById("view-hybrid").hidden=v!=="hybrid";document.getElementById("view-ukraine").hidden=v!=="ukraine";document.getElementById("view-hs").hidden=v!=="hs";document.getElementById("view-terror").hidden=v!=="terror";document.body.classList.toggle("v-hs",v==="hs");document.body.classList.toggle("v-terror",v==="terror");document.querySelectorAll(".tabs button").forEach(function(b){b.setAttribute("aria-selected",String(b.getAttribute("data-view")===v));});state.layer=v==="hybrid"?"hybrid":v==="hs"?"hs":v==="terror"?"terror":"war";document.getElementById("globe-sub").textContent=v==="hs"?"HS areas: colour = change against the previous register, fill strength = confidence. Click an area.":v==="terror"?"Heat = terrorism incidents nearby (attacks weigh more than arrests)":v==="hybrid"?"Heat = number of dated hybrid events nearby":"Heat = strikes and attack volume (Russian strikes weighted by drones launched)";document.getElementById("globe-title").textContent=v==="hs"?"HS crisis areas":"Where activity concentrates";placeGlobe();if(!fromHash){try{history.replaceState(null,"","#"+v);}catch(e){location.hash=v;}}renderAll();setTimeout(function(){if(setupGlobe())draw();},0);}
+function setView(v,fromHash){if(v==="hs"&&!HS.cur)v="hybrid";state.view=v;document.getElementById("view-hybrid").hidden=v!=="hybrid";document.getElementById("view-ukraine").hidden=v!=="ukraine";document.getElementById("view-hs").hidden=v!=="hs";document.getElementById("view-terror").hidden=v!=="terror";document.getElementById("view-method").hidden=v!=="method";document.body.classList.toggle("v-method",v==="method");document.body.classList.toggle("v-hs",v==="hs");document.body.classList.toggle("v-terror",v==="terror");document.querySelectorAll(".tabs button").forEach(function(b){b.setAttribute("aria-selected",String(b.getAttribute("data-view")===v));});state.layer=v==="hybrid"?"hybrid":v==="hs"?"hs":v==="terror"?"terror":"war";document.getElementById("globe-sub").textContent=v==="hs"?"HS areas: colour = change against the previous register, fill strength = confidence. Click an area.":v==="terror"?"Heat = terrorism incidents nearby (attacks weigh more than arrests)":v==="hybrid"?"Heat = number of dated hybrid events nearby":"Heat = strikes and attack volume (Russian strikes weighted by drones launched)";document.getElementById("globe-title").textContent=v==="hs"?"HS crisis areas":"Where activity concentrates";placeGlobe();if(!fromHash){try{history.replaceState(null,"","#"+v);}catch(e){location.hash=v;}}renderAll();setTimeout(function(){if(setupGlobe())draw();},0);}
 document.querySelectorAll(".tabs button").forEach(function(b){b.addEventListener("click",function(){setView(b.getAttribute("data-view"));});});
-window.addEventListener("hashchange",function(){var h=location.hash.slice(1);if(h==="hybrid"||h==="ukraine"||h==="terror"||(h==="hs"&&HS.cur))setView(h,true);});
+window.addEventListener("hashchange",function(){var h=location.hash.slice(1);if(h==="hybrid"||h==="ukraine"||h==="terror"||h==="method"||(h==="hs"&&HS.cur))setView(h,true);});
 var rt=0;window.addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(function(){setupGlobe();renderAll();},150);});
 
 function renderStatus(){var m=state.meta;document.getElementById("last").textContent=m&&m.lastRefresh?romeTime(m.lastRefresh)+" (Rome)":"—";var sc=document.getElementById("sched");sc.textContent="";var on=m&&(m.schedule==="active"||m.schedule==="workdays_0630");var dot=el("span",{cls:"dot"+(on?" on":"")});sc.appendChild(dot);var nx=nextSlot();sc.appendChild(document.createTextNode(on?"Next update "+(nx?romeDay(nx):"06:30")+" (Rome) · workdays":(m&&m.schedule==="on_request"?"Data updated on request":"Scheduled updates not active")));
@@ -1047,7 +1101,7 @@ function readAll(){if(!db)return Promise.reject(new Error("no db"));return Promi
 var refreshBtn=document.getElementById("refresh");
 refreshBtn.addEventListener("click",function(){if(!db){refreshBtn.classList.add("spin");loadStatic(true).finally(function(){refreshBtn.classList.remove("spin");});return;}refreshBtn.classList.add("spin");refreshBtn.disabled=true;readAll().then(function(){toast("Reloaded "+state.events.length+" events and "+state.strikes.length+" strike records.");}).catch(function(){toast("Could not reach the data store. Try again in a moment.");}).finally(function(){refreshBtn.classList.remove("spin");refreshBtn.disabled=false;});});
 
-loadHS();var h0=location.hash.slice(1);setView(h0==="ukraine"?"ukraine":h0==="terror"?"terror":h0==="hs"&&HS.cur?"hs":"hybrid",true);initGlobe();
+loadHS();var h0=location.hash.slice(1);setView(h0==="ukraine"?"ukraine":h0==="terror"?"terror":h0==="method"?"method":h0==="hs"&&HS.cur?"hs":"hybrid",true);initGlobe();
 if(window.claude&&window.claude.use){window.claude.use("downloads").then(function(d){dl=d;}).catch(function(){});}
 if(window.__PREVIEW__){var P=window.__PREVIEW__;ingest(P.events,P.strikes,P.meta);}
 else if(window.claude&&window.claude.use){var timer=setTimeout(function(){if(!state.loaded)showLoadError();},10000);
