@@ -196,6 +196,18 @@ body.v-hs #layer,body.v-hs #tf-globe,body.v-hs #jump,body.v-hs .globe-legend,bod
 .sq.fres{max-height:55vh}.sq.fres li{overflow-wrap:break-word}
 .fwarn{font-size:12px;line-height:1.4;color:#D4A72C}
 .fwarn ul{margin:4px 0 0;padding-left:16px}
+.wn-back{position:fixed;inset:0;z-index:60;background:rgba(5,8,12,.72);display:flex;align-items:center;justify-content:center;padding:16px}
+.wn{background:var(--panel2);border:1px solid var(--line2);border-radius:10px;max-width:480px;width:100%;max-height:calc(100vh - 32px);overflow:auto;padding:18px 18px 14px;box-shadow:0 20px 50px rgba(0,0,0,.55);font-family:var(--f-body);color:var(--fg)}
+.wn h2{font-family:var(--f-display);font-size:20px;margin:0 0 2px}
+.wn .wn-d{font-size:12px;color:var(--muted);margin-bottom:12px}
+.wn ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.wn li{font-size:13.5px;line-height:1.45}
+.wn li b{display:block;color:var(--fg)}
+.wn li span{color:var(--muted)}
+.wn-f{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;flex-wrap:wrap}
+.wn-f label{font-size:13px;color:var(--muted);display:flex;gap:8px;align-items:center;cursor:pointer}
+.wn-x{position:sticky;top:0;float:right;background:none;border:0;color:var(--muted);font-size:22px;line-height:1;cursor:pointer;padding:0 2px}
+.wn-link{font-size:12px}
 .spanel{width:360px}
 .spanel input,.spanel select,.spanel textarea{width:100%;box-sizing:border-box;background:var(--panel);color:var(--fg);border:1px solid var(--line2);border-radius:6px;padding:7px 8px;font:inherit;font-size:13px}
 .spanel textarea{min-height:56px;resize:vertical}
@@ -248,6 +260,7 @@ body.v-method #globe{display:none!important}
     <div class="status">
       <span>Last collection <b id="last">—</b></span>
       <span id="sched"><span class="dot"></span>Updates workdays 06:30 (Rome)</span>
+      <button type="button" class="linkbtn wn-link" id="wn-open">What's new</button>
       <span class="bwrap"><button class="btn" id="find-btn" type="button" title="Check whether an event is already in the dashboard" aria-haspopup="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5l3.5 3.5"/></svg>Search</button><div class="bpanel spanel fpanel" id="fpanel" hidden></div></span>
       <button class="btn" id="refresh" type="button" title="Reload the latest collected data">
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9"/><path d="M13.5 2.5v3h-3"/></svg>Refresh
@@ -324,6 +337,7 @@ body.v-method #globe{display:none!important}
           <p>Only approved registers are shown, newest first. On the globe, colour shows the change against the previous register and fill strength shows confidence; low-confidence areas are faint with a dashed edge and carry a LOW CONFIDENCE label. Internal working fields are not published.</p></section>
         <section id="m-brief"><h3>Briefings</h3>
           <p>The <b>Briefing</b> button builds a PowerPoint and a Word report, for the last 7 or 30 days, either of the tab you are on or of all areas at once (<b>All areas</b>: hybrid activity, Ukraine deep strikes, terrorism in Europe and the current Horizon Scanning register, with its human-in-the-loop note), and with a short trend analysis and 30-day outlook in the executive summary and at the end of each section (the trend is computed from the data; the outlook is written from qualified sources or, where there are none, inferred from the data and the historical trend, and is reviewed every week), from the same data and with the same marks and trend rules as the dashboard.</p>
+          <p><b>What's new</b>: a short window lists the new features after each release; tick "Don't show this again" to hide it (remembered in your browser only). Reopen it from "What's new" in the header.</p>
           <p><b>Search</b>: checks whether an event is already in, across all tabs and dates, by words, place, source or a pasted link (same link, or enough of its words in a record). The Submit link panel runs the same check while you paste a link.</p>
           <p><b>Submit link</b> (claude.ai version only, for the owner): paste a link to an event or to a source worth following, with an area and an optional note. Each workday run reads the queue, checks the item against other sources, grades it A–F like any other source and adds it if it fits the scope; the link is then marked Added, Already in or Not added, with a one-line reason. A reliable new source is added to the sources searched in the daily runs.</p>
           <p>Maps place hybrid events, Ukrainian strikes in Russia and terrorism incidents at city level, coloured by type of target (or stage, for terrorism), with numbers that match the table rows; Russian strikes on Ukraine are not mapped, because nightly reports give regions, not points. A weekly briefing for the previous Monday to Sunday is also produced every Monday.</p></section>
@@ -1178,6 +1192,25 @@ function openBriefPanel(){var p=document.getElementById("bpanel");if(!p.hidden){
   if(typeof makeDoc==="function"){var bd=el("button",{type:"button",cls:"btn",text:"Text (.docx)"});bd.addEventListener("click",function(){bd.disabled=true;bd.textContent="Building…";makeDoc(per,sc).catch(function(){toast("Could not build the document. Check the connection and try again.");}).finally(function(){bd.disabled=false;bd.textContent="Text (.docx)";});});row.appendChild(bd);}
   p.appendChild(row);p.hidden=false;var r=document.getElementById("brief-btn").getBoundingClientRect();if(r.right<330){p.style.left="0";p.style.right="auto";}else{p.style.left="";p.style.right="";}var pr=p.getBoundingClientRect(),bw=p.parentNode.getBoundingClientRect(),vw=document.documentElement.clientWidth;if(pr.right>vw-8||pr.left<8){p.style.right="auto";p.style.left=Math.max(8,Math.min(vw-8-pr.width,pr.left))-bw.left+"px";}}
 document.getElementById("brief-btn").addEventListener("click",function(e){e.stopPropagation();openBriefPanel();});
+/* "What's new": shown once per release; the viewer can tick "Don't show again" (kept in this browser only) */
+var WHATSNEW={id:"2026-12-03",date:"3 December 2026",items:[
+ ["Search: is it already in?","The Search button looks through every tab and date by words, place, source or a pasted link."],
+ ["Iran and China","Hybrid events now name the state actor (Russia, Iran or China). Use the Actor filter; Iranian and Chinese cases carry a badge."],
+ ["Maps in the briefings","The PowerPoint and Word briefings map hybrid events, Ukrainian strikes and terrorism incidents; numbers match the table rows."],
+ ["Analysis and 30-day outlook","Each briefing opens with an analytic summary and closes every section with the trend and what to expect next."],
+ ["Terrorism by country","The Terrorism tab can be filtered by country, and the briefing shows the countries involved."],
+ ["Quality check","Every update is checked for wrong places, names, duplicates and figures before it is published."]]};
+function wnSeen(){try{return localStorage.getItem("htm-wn")===WHATSNEW.id;}catch(e){return false;}}
+function showWhatsNew(){if(document.getElementById("wn-back"))return;var back=el("div",{cls:"wn-back",id:"wn-back",role:"dialog","aria-modal":"true","aria-labelledby":"wn-h"});var box=el("div",{cls:"wn"});
+  var x=el("button",{type:"button",cls:"wn-x","aria-label":"Close",text:"×"});box.appendChild(x);box.appendChild(el("h2",{id:"wn-h",text:"What's new"}));box.appendChild(el("div",{cls:"wn-d",text:"Update of "+WHATSNEW.date}));
+  var ul=el("ul");WHATSNEW.items.forEach(function(it){ul.appendChild(el("li",null,[el("b",{text:it[0]}),el("span",{text:it[1]})]));});box.appendChild(ul);
+  var cb=el("input",{type:"checkbox",id:"wn-cb"});if(wnSeen())cb.checked=true;var lab=el("label",{"for":"wn-cb"},[cb,"Don't show this again"]);var ok=el("button",{type:"button",cls:"btn",text:"Got it"});
+  var f=el("div",{cls:"wn-f"},[lab,ok]);box.appendChild(f);back.appendChild(box);document.body.appendChild(back);
+  function close(){try{if(cb.checked)localStorage.setItem("htm-wn",WHATSNEW.id);else localStorage.removeItem("htm-wn");}catch(e){}back.remove();document.removeEventListener("keydown",esc);}
+  function esc(e){if(e.key==="Escape")close();}
+  x.addEventListener("click",close);ok.addEventListener("click",close);back.addEventListener("click",function(e){if(e.target===back)close();});document.addEventListener("keydown",esc);setTimeout(function(){ok.focus();},30);}
+document.getElementById("wn-open").addEventListener("click",function(e){e.stopPropagation();showWhatsNew();});
+(function(){var force=/[?&]wn=1/.test(location.search);if(force||(!navigator.webdriver&&!wnSeen()))setTimeout(showWhatsNew,900);})();
 /* search across everything collected, to check whether an event is already in */
 function normT(t){return String(t||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");}
 function normU(u){return normT(u).replace(/^https?:\/\/(www\.|amp\.|m\.)?/,"").replace(/[?#].*$/,"").replace(/\/(amp|index\.amp|index)\/?$/,"").replace(/\/$/,"");}
