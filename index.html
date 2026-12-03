@@ -190,6 +190,22 @@ body.v-hs #layer,body.v-hs #tf-globe,body.v-hs #jump,body.v-hs .globe-legend,bod
 .fbar .sp{flex:1 1 auto}
 .fbar .exp{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap}
 .bwrap{position:relative;display:inline-block}
+.fpanel{width:420px}
+.fres .tab{display:inline-block;font-size:10.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);border:1px solid var(--line2);border-radius:9px;padding:1px 6px;margin-right:6px;background:none;cursor:pointer;font-family:inherit}
+.fres .tab:hover{color:var(--fg)}
+.sq.fres{max-height:55vh}.sq.fres li{overflow-wrap:break-word}
+.fwarn{font-size:12px;line-height:1.4;color:#D4A72C}
+.fwarn ul{margin:4px 0 0;padding-left:16px}
+.spanel{width:360px}
+.spanel input,.spanel select,.spanel textarea{width:100%;box-sizing:border-box;background:var(--panel);color:var(--fg);border:1px solid var(--line2);border-radius:6px;padding:7px 8px;font:inherit;font-size:13px}
+.spanel textarea{min-height:56px;resize:vertical}
+.sq{display:grid;overflow-x:hidden;gap:6px;max-height:230px;overflow:auto;margin:0;padding:0;list-style:none}
+.sq li{white-space:normal;overflow-wrap:anywhere;min-width:0;border-top:1px solid var(--line2);padding-top:6px;font-size:12px;line-height:1.35;color:var(--fg)}
+.sq a{color:var(--fg);word-break:break-all}
+.sq .st{display:inline-block;font-size:10.5px;text-transform:uppercase;letter-spacing:.05em;padding:1px 6px;border-radius:9px;border:1px solid currentColor;margin-right:6px}
+.sq .st.queued{color:var(--muted)}.sq .st.added{color:#3FB27F}.sq .st.rejected{color:#E5534B}.sq .st.duplicate{color:#D4A72C}
+.sq .rp{color:var(--muted);margin-top:2px}
+.act{display:inline-block;font-size:10.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:1px 6px;border-radius:9px;border:1px solid currentColor}.act-iran{color:#2BB3A3}.act-china{color:#E0B341}
 .bp-l{font-size:11px;color:var(--muted);margin:10px 0 4px;text-transform:uppercase;letter-spacing:.06em}
 .bpanel{position:absolute;right:0;top:calc(100% + 6px);z-index:25;width:300px;max-width:calc(100vw - 32px);background:var(--panel2);border:1px solid var(--line2);border-radius:8px;padding:12px;display:grid;gap:10px;box-shadow:0 10px 30px rgba(0,0,0,.5);font-family:var(--f-body)}
 .bpanel .bp-h{font-family:var(--f-display);font-weight:600;font-size:17px;color:var(--fg)}
@@ -227,15 +243,17 @@ body.v-method #globe{display:none!important}
   <header class="top">
     <div class="brand">
       <h1>Hybrid Threat Monitor</h1>
-      <p>Possible and confirmed Russian or Russia-proxy hybrid activity, long-range strikes in the Russia–Ukraine war, and terrorism in Europe</p>
+      <p>Possible and confirmed Russian or Russia-proxy hybrid activity (plus Iran and China), long-range strikes in the Russia–Ukraine war, and terrorism in Europe</p>
     </div>
     <div class="status">
       <span>Last collection <b id="last">—</b></span>
       <span id="sched"><span class="dot"></span>Updates workdays 06:30 (Rome)</span>
+      <span class="bwrap"><button class="btn" id="find-btn" type="button" title="Check whether an event is already in the dashboard" aria-haspopup="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5l3.5 3.5"/></svg>Search</button><div class="bpanel spanel fpanel" id="fpanel" hidden></div></span>
       <button class="btn" id="refresh" type="button" title="Reload the latest collected data">
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9"/><path d="M13.5 2.5v3h-3"/></svg>Refresh
       </button>
       <span class="bwrap"><button class="btn" id="brief-btn" type="button" title="Download a briefing built from the collected data" aria-haspopup="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2.5" y="2" width="11" height="12" rx="1.5"/><path d="M5 5.5h6M5 8h6M5 10.5h4"/></svg>Briefing</button><div class="bpanel" id="bpanel" hidden></div></span>
+      <span class="bwrap" id="sub-wrap" hidden><button class="btn" id="sub-btn" type="button" title="Send Claude a link to an event or a new source" aria-haspopup="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6.5 9.5l3-3"/><path d="M7.5 4.5l1-1a2.5 2.5 0 0 1 3.5 3.5l-1 1"/><path d="M8.5 11.5l-1 1a2.5 2.5 0 0 1-3.5-3.5l1-1"/></svg>Submit link</button><div class="bpanel spanel" id="spanel" hidden></div></span>
     </div>
   </header>
 
@@ -272,7 +290,7 @@ body.v-method #globe{display:none!important}
       <nav class="mth-toc" aria-label="Sections"><a href="#m-scope">Scope</a><a href="#m-update">Updates</a><a href="#m-sources">Sources and grades</a><a href="#m-status">Attribution</a><a href="#m-ukr">Ukraine figures</a><a href="#m-marks">Marks and symbols</a><a href="#m-trend">Trends</a><a href="#m-kd">Key developments</a><a href="#m-terror">Terrorism</a><a href="#m-hs">Horizon Scanning</a><a href="#m-brief">Briefings</a><a href="#m-limits">Limits</a></nav>
       <div class="mth-grid">
         <section id="m-scope"><h3>Scope</h3>
-          <p><b>Hybrid activity</b>: possible and confirmed Russian or Russia-proxy hybrid activity in Europe, the Western Balkans, North Africa, the Caucasus and the Middle East (sabotage, drones and airspace violations, espionage, cyber, disinformation, influence and election interference, energy and economic leverage, proxies, military presence, arms transfers).</p>
+          <p><b>Hybrid activity</b>: possible and confirmed hybrid activity by Russia or its proxies and, from December 2026, by Iran and China (each event carries its state actor, shown as a badge and filterable; Iranian or Chinese state-linked terrorism cases are mirrored from the Terrorism tab) in Europe, the Western Balkans, North Africa, the Caucasus and the Middle East (sabotage, drones and airspace violations, espionage, cyber, disinformation, influence and election interference, energy and economic leverage, proxies, military presence, arms transfers).</p>
           <p><b>Ukraine war · deep strikes</b>: long-range missile and drone strikes by Russia on Ukraine and by Ukraine on Russia and occupied areas, plus Russian claims of drones downed.</p>
           <p><b>Terrorism · Europe</b>: attacks, foiled plots and arrests, charges and convictions in the EU, UK, Switzerland, Norway, the Western Balkans and Moldova (Ukraine, Russia and Turkey excluded).</p>
           <p><b>Horizon Scanning</b>: approved analytical registers of crisis areas, shown as delivered.</p></section>
@@ -305,7 +323,10 @@ body.v-method #globe{display:none!important}
         <section id="m-hs"><h3>Horizon Scanning</h3>
           <p>Only approved registers are shown, newest first. On the globe, colour shows the change against the previous register and fill strength shows confidence; low-confidence areas are faint with a dashed edge and carry a LOW CONFIDENCE label. Internal working fields are not published.</p></section>
         <section id="m-brief"><h3>Briefings</h3>
-          <p>The <b>Briefing</b> button builds a PowerPoint and a Word report, for the last 7 or 30 days, either of the tab you are on or of all areas at once (<b>All areas</b>: hybrid activity, Ukraine deep strikes, terrorism in Europe and the current Horizon Scanning register, with its human-in-the-loop note), and with a short trend analysis and 30-day outlook in the executive summary and at the end of each section (the trend is computed from the data; the outlook is written from qualified sources or, where there are none, inferred from the data and the historical trend, and is reviewed every week), from the same data and with the same marks and trend rules as the dashboard. Maps place hybrid events, Ukrainian strikes in Russia and terrorism incidents at city level, coloured by type of target (or stage, for terrorism), with numbers that match the table rows; Russian strikes on Ukraine are not mapped, because nightly reports give regions, not points. A weekly briefing for the previous Monday to Sunday is also produced every Monday.</p></section>
+          <p>The <b>Briefing</b> button builds a PowerPoint and a Word report, for the last 7 or 30 days, either of the tab you are on or of all areas at once (<b>All areas</b>: hybrid activity, Ukraine deep strikes, terrorism in Europe and the current Horizon Scanning register, with its human-in-the-loop note), and with a short trend analysis and 30-day outlook in the executive summary and at the end of each section (the trend is computed from the data; the outlook is written from qualified sources or, where there are none, inferred from the data and the historical trend, and is reviewed every week), from the same data and with the same marks and trend rules as the dashboard.</p>
+          <p><b>Search</b>: checks whether an event is already in, across all tabs and dates, by words, place, source or a pasted link (same link, or enough of its words in a record). The Submit link panel runs the same check while you paste a link.</p>
+          <p><b>Submit link</b> (claude.ai version only, for the owner): paste a link to an event or to a source worth following, with an area and an optional note. Each workday run reads the queue, checks the item against other sources, grades it A–F like any other source and adds it if it fits the scope; the link is then marked Added, Already in or Not added, with a one-line reason. A reliable new source is added to the sources searched in the daily runs.</p>
+          <p>Maps place hybrid events, Ukrainian strikes in Russia and terrorism incidents at city level, coloured by type of target (or stage, for terrorism), with numbers that match the table rows; Russian strikes on Ukraine are not mapped, because nightly reports give regions, not points. A weekly briefing for the previous Monday to Sunday is also produced every Monday.</p></section>
         <section id="m-limits"><h3>Limits</h3>
           <p>Collection is not equally deep in every month or region: June to October were back-filled from think-tank and media reviews, and some regions were expanded later. Counts are what was collected, not all incidents. With small numbers, a change of one or two events is noise. Locations are approximate, at city level.</p></section>
       </div>
@@ -425,12 +446,17 @@ function linkOrText(text,url){var u=safeUrl(url);return u?el("a",{href:u,target:
 /* ---------- hybrid region box ---------- */
 function regionItems(region,days){var w=win(days);return state.events.filter(function(e){return (!region||e.region===region)&&overlaps(e._r,w)&&passF(e);});}
 var expanded={};
-state.f={country:"",cat:""};try{var sf=JSON.parse(localStorage.getItem("htm-f")||"{}");if(sf&&typeof sf==="object")state.f={country:String(sf.country||""),cat:String(sf.cat||"")};}catch(e){}
+state.f={country:"",cat:"",actor:""};try{var sf=JSON.parse(localStorage.getItem("htm-f")||"{}");if(sf&&typeof sf==="object")state.f={country:String(sf.country||""),cat:String(sf.cat||""),actor:ACTORS.indexOf(sf.actor)>=0?sf.actor:""};}catch(e){}
 state.sep=";";try{var ss=localStorage.getItem("htm-sep");if(ss===","||ss===";")state.sep=ss;}catch(e){}
-function fActive(){return !!(state.f.country||state.f.cat);}
-function passF(e){return (!state.f.country||e.country===state.f.country)&&(!state.f.cat||e.cat===state.f.cat);}
+function fActive(){return !!(state.f.country||state.f.cat||state.f.actor);}
+function passF(e){return (!state.f.country||e.country===state.f.country)&&(!state.f.cat||e.cat===state.f.cat)&&(!state.f.actor||actOf(e)===state.f.actor);}
 function setF(k,v){state.f[k]=v;try{localStorage.setItem("htm-f",JSON.stringify(state.f));}catch(e){}heatKey="";renderAll();}
-function fLabel(){var p=[];if(state.f.cat)p.push(CAT[state.f.cat]||state.f.cat);if(state.f.country)p.push("in "+state.f.country);return p.join(" ");}
+/* state actor behind a hybrid event (Russia by default; Iran and China added 3 Dec 2026) */
+var ACTORS=["Russia","Iran","China"];var ACTC={Russia:"#C9D1D9",Iran:"#2BB3A3",China:"#E0B341"};var ACTS={Russia:"RU",Iran:"IR",China:"CN"};
+function actOf(e){return e&&ACTORS.indexOf(e.actor)>=0?e.actor:"Russia";}
+function actTag(e){var a=actOf(e);return a==="Russia"?null:el("span",{cls:"act act-"+a.toLowerCase(),title:"State actor: "+a,text:a});}
+function actPre(e){var a=actOf(e);return a==="Russia"?"":a+": ";}
+function fLabel(){var p=[];if(state.f.cat)p.push(CAT[state.f.cat]||state.f.cat);if(state.f.country)p.push("in "+state.f.country);if(state.f.actor)p.unshift(state.f.actor);return p.join(" ");}
 var STL={confirmed:"Confirmed by a government",suspected:"Suspected",unattributed:"Not attributed"};
 /* source type and reliability (Admiralty-style A-F, letter for the source only) */
 var STYPE={official:"Official",thinktank:"Think tank",media:"Media",secondary:"Secondary"};
@@ -503,7 +529,7 @@ function renderRegion(box){var region=box.getAttribute("data-region");var id="r-
   if(items.length){var bins=binsFor(days);var und=placeEvents(bins,items);if(und.length){var xb={label:"Date?",full:"Exact date unknown",extra:true,seg:{confirmed:0,suspected:0,unattributed:0},hz:{confirmed:0,suspected:0,unattributed:0},items:und};und.forEach(function(e){xb.hz[e.status in xb.hz?e.status:"unattributed"]++;});bins.push(xb);}colChart(ch,bins);if(und.length)box.appendChild(el("div",{cls:"note",text:"The last column (\u201cDate?\u201d) holds "+und.length+" event"+(und.length>1?"s":"")+" known only to the month, so it may fall inside this period or just before it."}));
     var cb=el("div",{cls:"catbars"});var cmax=cats[catK[0]];catK.slice(0,5).forEach(function(k){var bar=el("i");bar.style.width=(cats[k]/cmax*100)+"%";cb.appendChild(el("div",{cls:"cb"},[el("span",{text:CAT[k]||k}),el("span",{cls:"track"},[bar]),el("b",{text:String(cats[k])})]));});box.appendChild(cb);
     var sorted=items.slice().sort(function(a,b){return b._r[0]-a._r[0];});var show=expanded[region]?sorted:sorted.slice(0,3);
-    box.appendChild(sourceList(show,function(it){return el("li",null,[el("span",{cls:"d",text:fmtDate(it)}),el("div",null,[linkOrText(it.title,it.url),el("div",{cls:"meta"},[el("span",{cls:"pill "+it.status,text:it.status==="unattributed"?"not attributed":it.status}),sq(it),el("span",{text:it.country}),el("span",{text:it.source||""}),it.note?el("span",{text:"· "+it.note}):null])])]);}));
+    box.appendChild(sourceList(show,function(it){return el("li",null,[el("span",{cls:"d",text:fmtDate(it)}),el("div",null,[linkOrText(it.title,it.url),el("div",{cls:"meta"},[actTag(it),el("span",{cls:"pill "+it.status,text:it.status==="unattributed"?"not attributed":it.status}),sq(it),el("span",{text:it.country}),el("span",{text:it.source||""}),it.note?el("span",{text:"· "+it.note}):null])])]);}));
     if(sorted.length>3){var more=el("button",{type:"button",cls:"more",text:expanded[region]?"Show fewer":"Show all "+sorted.length+" events"});more.addEventListener("click",function(){expanded[region]=!expanded[region];renderRegion(box);});box.appendChild(more);}}
 }
 function renderSummary(box){var id="sum";var rer=function(){renderSummary(box);};head(box,"All regions",fActive()?"Filtered: "+fLabel():"Events by status in the selected timeframe",id,"6m",rer);var days=TFD[tfOf(id,"6m")];var all=regionItems(null,days);var max=1;var rows=Object.keys(REG).map(function(r){var it=all.filter(function(e){return e.region===r;});max=Math.max(max,it.length);return [r,it];});
@@ -719,19 +745,21 @@ function renderFilters(){var bar=document.getElementById("fbar");bar.textContent
   function sel(lab,key,all,opts){var s=el("select",{"aria-label":lab});s.appendChild(el("option",{value:"",text:all}));opts.forEach(function(o){var op=el("option",{value:o[0],text:o[1]+" ("+o[2]+")"});if(o[0]===state.f[key])op.selected=true;s.appendChild(op);});if(state.f[key])s.className="on";s.addEventListener("change",function(){setF(key,s.value);});return el("label",null,[lab,s]);}
   var byR={};Object.keys(cc).forEach(function(c){var ev=state.events.find(function(e){return e.country===c;});var r=ev?ev.region:"";(byR[r]=byR[r]||[]).push(c);});
   var cs=el("select",{"aria-label":"Country"});cs.appendChild(el("option",{value:"",text:"All countries"}));Object.keys(REG).forEach(function(r){if(!byR[r])return;var g=el("optgroup",{label:REG[r][0]});byR[r].sort().forEach(function(c){var op=el("option",{value:c,text:c+" ("+cc[c]+")"});if(c===state.f.country)op.selected=true;g.appendChild(op);});cs.appendChild(g);});if(state.f.country)cs.className="on";cs.addEventListener("change",function(){setF("country",cs.value);});
+  var ac={};state.events.forEach(function(e){var a=actOf(e);ac[a]=(ac[a]||0)+1;});
+  bar.appendChild(sel("Actor","actor","All actors",ACTORS.map(function(a){return [a,a,ac[a]||0];})));
   bar.appendChild(el("label",null,["Country",cs]));
   bar.appendChild(sel("Category","cat","All categories",Object.keys(kc).sort(function(a,b){return (CAT[a]||a)<(CAT[b]||b)?-1:1;}).map(function(k){return [k,CAT[k]||k,kc[k]];})));
   var nAll=state.events.length,nF=state.events.filter(passF).length;
   bar.appendChild(el("span",{cls:"fcount"},fActive()?[el("b",{text:String(nF)})," of "+nAll+" events match (all dates)"]:[el("b",{text:String(nAll)})," events collected"]));
-  if(fActive()){var clr=el("button",{type:"button",cls:"linkbtn",text:"Clear filters"});clr.addEventListener("click",function(){state.f={country:"",cat:""};setF("cat","");});bar.appendChild(clr);}
+  if(fActive()){var clr=el("button",{type:"button",cls:"linkbtn",text:"Clear filters"});clr.addEventListener("click",function(){state.f={country:"",cat:"",actor:""};setF("cat","");});bar.appendChild(clr);}
   bar.appendChild(el("span",{cls:"sp"}));
   var sepSel=el("select",{"aria-label":"CSV separator",title:"Separator: use semicolon for Excel with Italian or other European settings"});[[";","Excel (;)"],[",","Standard (,)"]].forEach(function(o){var op=el("option",{value:o[0],text:o[1]});if(o[0]===state.sep)op.selected=true;sepSel.appendChild(op);});sepSel.addEventListener("change",function(){state.sep=sepSel.value;try{localStorage.setItem("htm-sep",state.sep);}catch(e){}});
   var ex=el("button",{type:"button",cls:"btn",title:"Download the events shown by the filter, with their sources"});ex.innerHTML='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 2v8"/><path d="M4.5 6.5 8 10l3.5-3.5"/><path d="M2.5 11v2.5h11V11"/></svg>';ex.appendChild(document.createTextNode(fActive()?"Export "+nF+" to CSV":"Export CSV"));ex.addEventListener("click",function(){exportCsv(ex);});
   bar.appendChild(el("span",{cls:"exp"},[el("label",null,["Format",sepSel]),ex]));}
 function csvCell(v){var s=v==null?"":String(v);if(/^[=+\-@\t\r]/.test(s))s="'"+s;return /[",;\r\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s;}
 function exportCsv(btn){var rows=state.events.filter(passF).slice().sort(function(a,b){return b._r[0]-a._r[0];});if(!rows.length){toast("No events match the filter.");return;}
-  var sep=state.sep;var head=["date","date_precision","region","country","category","status","title","source","source_type","source_reliability","url","note"];
-  var lines=[head.join(sep)];rows.forEach(function(e){var prec=e.prec==="month"||(e.date||"").length===7?"month":e.prec==="approx"?"approx (\u00b13 days)":"day";lines.push([e.date,prec,REG[e.region]?REG[e.region][0]:e.region,e.country,CAT[e.cat]||e.cat,e.status==="unattributed"?"not attributed":e.status,e.title,e.source,STYPE[e.stype]||e.stype||"",e.rel?e.rel+" ("+RELT[e.rel]+")":"",safeUrl(e.url)||"",e.note].map(csvCell).join(sep));});
+  var sep=state.sep;var head=["date","date_precision","region","country","actor","category","status","title","source","source_type","source_reliability","url","note"];
+  var lines=[head.join(sep)];rows.forEach(function(e){var prec=e.prec==="month"||(e.date||"").length===7?"month":e.prec==="approx"?"approx (\u00b13 days)":"day";lines.push([e.date,prec,REG[e.region]?REG[e.region][0]:e.region,e.country,actOf(e),CAT[e.cat]||e.cat,e.status==="unattributed"?"not attributed":e.status,e.title,e.source,STYPE[e.stype]||e.stype||"",e.rel?e.rel+" ("+RELT[e.rel]+")":"",safeUrl(e.url)||"",e.note].map(csvCell).join(sep));});
   var data="\ufeff"+lines.join("\r\n")+"\r\n";var d=new Date();var stamp=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
   var slug=function(t){return String(t).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");};var name="hybrid-events-"+stamp+(state.f.country?"-"+slug(state.f.country):"")+(state.f.cat?"-"+slug(state.f.cat):"")+".csv";
   if(!dl){try{var u=URL.createObjectURL(new Blob([data],{type:"text/csv;charset=utf-8"}));var a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},4000);toast("Saved "+name+" ("+rows.length+" events).");}catch(e){toast("Export failed in this browser.");}return;}
@@ -776,7 +804,7 @@ function makeDoc(days,scope){return loadLib(JSZIP_URL).then(function(){var D=bri
   body+='<w:p><w:pPr><w:pStyle w:val="Title"/></w:pPr>'+R(BT[1])+'</w:p>';
   body+='<w:p><w:pPr><w:pStyle w:val="Subtitle"/></w:pPr>'+R("Period "+D.period+(D.filter?" · filter: "+D.filter:""))+'</w:p>';
   var latest=D.ev.length?fmtDate(D.ev[0]):null;
-  body+=T([2300,7338],null,[[cellB("Subject"),[R([HY?"Possible and confirmed Russian or Russia-proxy hybrid activity in Europe, the Western Balkans, North Africa, the Caucasus and the Middle East":"",UK?"Long-range missile and drone strikes by Russia on Ukraine and by Ukraine on Russia and occupied areas":"",TE?"Terrorist attacks, foiled plots and prosecutions in Europe (EU, UK, Switzerland, Norway, Western Balkans and Moldova)":"",HSX?"The current Horizon Scanning register ("+D.hs.cycle_id+")":""].filter(Boolean).join("; "),{sz:18})]],
+  body+=T([2300,7338],null,[[cellB("Subject"),[R([HY?"Possible and confirmed hybrid activity by Russia or its proxies, and by Iran and China, in Europe, the Western Balkans, North Africa, the Caucasus and the Middle East":"",UK?"Long-range missile and drone strikes by Russia on Ukraine and by Ukraine on Russia and occupied areas":"",TE?"Terrorist attacks, foiled plots and prosecutions in Europe (EU, UK, Switzerland, Norway, Western Balkans and Moldova)":"",HSX?"The current Horizon Scanning register ("+D.hs.cycle_id+")":""].filter(Boolean).join("; "),{sz:18})]],
     [cellB("Date of information"),[R("Data collected up to "+D.asof+(latest?"; the latest hybrid event in the period is dated "+latest:""),{sz:18})]],
     [cellB("Basis of assessment"),[R("Open-source information only: government statements, think tanks (ISW, IISS and others), "+(TE?"police, prosecutors, Europol, ":"")+"the Ukrainian Air Force and established media, each linked in the text. Collected by the Hybrid Threat Monitor",{sz:18})]],
     [cellB("Overall confidence"),[R("Moderate for the pattern and geography of activity; low for totals, because counts cover only what was collected, and for incidents marked suspected or not attributed",{sz:18})]]],true);
@@ -836,7 +864,7 @@ function makeDoc(days,scope){return loadLib(JSZIP_URL).then(function(){var D=bri
   var rk=Object.keys(REG);body+=T([2000,1000,1150,1150,1300,3038],["Region","Events","Confirmed","Suspected","Not attributed","Main activity"],rk.map(function(r){var it=D.ev.filter(function(e){return e.region===r;});var k={};it.forEach(function(e){k[e.cat]=(k[e.cat]||0)+1;});var m=Object.keys(k).sort(function(a,b){return k[b]-k[a];}).slice(0,2).map(function(x){return CAT[x]||x;}).join(", ");return [cellB(REG[r][0]),[R(String(it.length),{sz:18})],[R(String(it.filter(function(e){return e.status==="confirmed";}).length),{sz:18})],[R(String(it.filter(function(e){return e.status==="suspected";}).length),{sz:18})],[R(String(it.filter(function(e){return e.status==="unattributed";}).length),{sz:18})],[R(m||"—",{sz:18})]];}));
   body+=mapDoc("hybrid",D.ev,"Map 1. Hybrid events in the period. Colour = type of activity; filled = confirmed, ring = suspected, diamond = not attributed. Numbers match the tables below.","");
   var sec=2;rk.forEach(function(r){var it=D.ev.filter(function(e){return e.region===r;});if(!it.length)return;sec++;body+=H2(SN+"."+(sec-1)+" "+REG[r][0]);
-    body+=T([900,1100,4238,1400,2000],["Date","Country","Event","Status","Source"],it.map(function(e){return [[R((D.ev.indexOf(e)+1)+"  ",{sz:17,b:true,color:"1B2F5C"}),R(fmtDate(e),{sz:18})],[R(e.country,{sz:18})],[R(e.title+(e.note?" ("+e.note+")":""),{sz:18})],cellS(e.status),cellG(e.source||"link",e.url,e)];}));});
+    body+=T([900,1100,4238,1400,2000],["Date","Country","Event","Status","Source"],it.map(function(e){return [[R((D.ev.indexOf(e)+1)+"  ",{sz:17,b:true,color:"1B2F5C"}),R(fmtDate(e),{sz:18})],[R(e.country,{sz:18})],[R(actPre(e)+e.title+(e.note?" ("+e.note+")":""),{sz:18})],cellS(e.status),cellG(e.source||"link",e.url,e)];}));});
   var none=rk.filter(function(r){return !D.ev.some(function(e){return e.region===r;});});if(none.length)body+=P([R("No events were collected in the period for: "+none.map(function(r){return REG[r][0];}).join(", ")+". This is an absence of collected reports, not evidence of no activity.",{i:true,sz:18,color:"595959"})]);
   var TR=D.trend;if(TR){body+=H2(SN+"."+sec+" Long-term trend");var nm=TR.ms.length;var wR=1900,wD=1500,wMn=1150,wM=Math.floor((9638-wR-wD-wMn)/nm);var okM=function(i){return TR.fr[i]>=1;};var mnC=function(a,b){var W=winAvg(a,TR.fr);var t=W?fmtMean(W.b)+" → "+fmtMean(W.a):"—";return b?{r:cellB(t),fill:"E9EDF3"}:[R(t,{sz:17})];};
     body+=T([wR].concat(TR.ms.map(function(){return wM;})).concat([wMn,wD]),["Region"].concat(TR.ms.map(function(m,i){return mLabel(m)+(TR.fr[i]<1?"*":"");})).concat(["3-mo avg","Direction"]),
@@ -932,7 +960,7 @@ var MAPG={hybrid:{sab:["Sabotage, arson, assassination plots","#D32F2F",["sabota
   terror:{attack:["Attack","#D32F2F",["attack"]],plot:["Foiled plot or arrest","#F57C00",["plot"]],charge:["Charge","#1F6FB2",["charge"]],conviction:["Conviction","#5F6B7A",["conviction"]]}};
 function mapGroup(kind,key){var G=MAPG[kind];for(var g in G)if(G[g][2].indexOf(key)>=0)return g;return null;}
 function mapPNG(kind,items,o){o=o||{};if(!window.d3||!world)return null;var W=1600,H=o.h||1000,dark=!!o.dark;
-  var pts=items.map(function(x,i){return {n:i+1,lat:+x.lat,lon:+x.lon,g:mapGroup(kind,kind==="terror"?x.stage:x.cat),st:x.status,link:x.link,country:x.country};}).filter(function(p){return isFinite(p.lat)&&isFinite(p.lon)&&p.g;});if(!pts.length)return null;
+  var pts=items.map(function(x,i){return {n:i+1,lat:+x.lat,lon:+x.lon,g:mapGroup(kind,kind==="terror"?x.stage:x.cat),st:x.status,link:x.link,country:x.country,act:kind==="hybrid"?actOf(x):"Russia"};}).filter(function(p){return isFinite(p.lat)&&isFinite(p.lon)&&p.g;});if(!pts.length)return null;
   var la=pts.map(function(p){return p.lat;}),lo=pts.map(function(p){return p.lon;});var y0=Math.min.apply(null,la),y1=Math.max.apply(null,la),x0=Math.min.apply(null,lo),x1=Math.max.apply(null,lo);
   var cx=(x0+x1)/2,cy=(y0+y1)/2,sx=Math.max(x1-x0,12)*0.62+2,sy=Math.max(y1-y0,8)*0.62+1.5;x0=cx-sx;x1=cx+sx;y0=cy-sy;y1=cy+sy;
   var LW=o.legendW||430;var proj=d3.geoConicConformal().parallels([Math.max(5,y0+2),Math.min(75,y1-2)]).rotate([-cx,0]);
@@ -951,7 +979,8 @@ function mapPNG(kind,items,o){o=o||{};if(!window.d3||!world)return null;var W=16
     c.beginPath();if(dia){c.moveTo(x,y-R*1.15);c.lineTo(x+R*1.15,y);c.lineTo(x,y+R*1.15);c.lineTo(x-R*1.15,y);c.closePath();}else c.arc(x,y,R,0,7);
     c.fillStyle=hollow?(dark?"#0A0E13":"#FFFFFF"):col;c.fill();c.lineWidth=hollow?4:2;c.strokeStyle=hollow?col:(dark?"#0A0E13":"#FFFFFF");c.stroke();
     if(kind==="terror"&&p.link){c.beginPath();c.arc(x,y,R+6,0,7);c.lineWidth=3;c.strokeStyle=dark?"#E6EDF3":"#1B2F5C";c.stroke();}
-    c.font="bold "+(p.n>99?15:18)+"px Arial";c.textAlign="center";c.textBaseline="middle";c.fillStyle=hollow?col:"#FFFFFF";c.fillText(String(p.n),x,y+1);placed.push([x,y]);});
+    c.font="bold "+(p.n>99?15:18)+"px Arial";c.textAlign="center";c.textBaseline="middle";c.fillStyle=hollow?col:"#FFFFFF";c.fillText(String(p.n),x,y+1);placed.push([x,y]);
+    if(p.act!=="Russia"){var bx=x+R*0.95,by=y-R*0.95;c.beginPath();c.arc(bx,by,11,0,7);c.fillStyle=ACTC[p.act];c.fill();c.lineWidth=1.5;c.strokeStyle=dark?"#0A0E13":"#FFFFFF";c.stroke();c.font="bold 11px Arial";c.fillStyle="#0A0E13";c.fillText(ACTS[p.act],bx,by+0.5);}});
   /* country labels after markers, placed where they do not cover a marker */
   c.font="600 20px Arial";c.textAlign="center";c.textBaseline="middle";c.fillStyle=dark?"#8193A6":"#6B7A8C";var lbox=[];
   Object.keys(byC).forEach(function(k){if(!k||k==="Region")return;var a=byC[k];var m=proj([a.reduce(function(s,p){return s+p.lon;},0)/a.length,a.reduce(function(s,p){return s+p.lat;},0)/a.length]);if(!m)return;var t=k.toUpperCase(),tw=c.measureText(t).width/2+4;
@@ -967,8 +996,9 @@ function mapPNG(kind,items,o){o=o||{};if(!window.d3||!world)return null;var W=16
   y+=14;c.font="bold 21px Arial";c.fillStyle=dark?"#F0A33A":"#1B2F5C";
   if(kind==="hybrid"){c.fillText("Attribution",lx+20,y);y+=38;[["Confirmed","fill"],["Suspected","ring"],["Not attributed","dia"]].forEach(function(a){c.beginPath();if(a[1]==="dia"){c.moveTo(lx+36,y-15);c.lineTo(lx+51,y);c.lineTo(lx+36,y+15);c.lineTo(lx+21,y);c.closePath();}else c.arc(lx+36,y,13,0,7);c.fillStyle=a[1]==="ring"?(dark?"#0A0E13":"#FFFFFF"):(dark?"#8193A6":"#5F6B7A");c.fill();c.lineWidth=a[1]==="ring"?4:1;c.strokeStyle=dark?"#8193A6":"#5F6B7A";c.stroke();c.font="21px Arial";c.fillStyle=dark?"#D9E2EC":"#1F2933";c.fillText(a[0],lx+62,y);y+=38;});}
   if(kind==="terror"&&pts.some(function(p){return p.link;})){c.beginPath();c.arc(lx+36,y,13,0,7);c.fillStyle=dark?"#8193A6":"#5F6B7A";c.fill();c.beginPath();c.arc(lx+36,y,19,0,7);c.lineWidth=3;c.strokeStyle=dark?"#E6EDF3":"#1B2F5C";c.stroke();c.font="21px Arial";c.fillStyle=dark?"#D9E2EC":"#1F2933";c.fillText("Reported state link",lx+62,y);y+=44;}
+  if(kind==="hybrid"&&pts.some(function(p){return p.act!=="Russia";})){y+=4;c.font="bold 21px Arial";c.fillStyle=dark?"#F0A33A":"#1B2F5C";c.textAlign="left";c.fillText("State actor",lx+20,y);y+=36;["Iran","China"].forEach(function(a){if(!pts.some(function(p){return p.act===a;}))return;c.beginPath();c.arc(lx+36,y,12,0,7);c.fillStyle=ACTC[a];c.fill();c.font="bold 11px Arial";c.textAlign="center";c.fillStyle="#0A0E13";c.fillText(ACTS[a],lx+36,y+0.5);c.textAlign="left";c.font="21px Arial";c.fillStyle=dark?"#D9E2EC":"#1F2933";c.fillText(a,lx+62,y);y+=34;});c.font="18px Arial";c.fillStyle=dark?"#8193A6":"#6B7A8C";c.fillText("No badge = Russia or its proxies",lx+20,y);y+=30;}
   c.font="18px Arial";c.fillStyle=dark?"#8193A6":"#6B7A8C";var foot=(o.note||"")+" Numbers match the rows of the tables (newest first). Locations approximate, city level; markers that share a spot are fanned out.";
-  var ly=H-26*Math.ceil(c.measureText(foot).width/(LW-50))-24;wrapT(c,foot,lx+20,ly,LW-50,24);
+  var ly=Math.max(y+16,H-26*Math.ceil(c.measureText(foot).width/(LW-50))-24);wrapT(c,foot,lx+20,ly,LW-50,24);
   return cv.toDataURL("image/png");}
 function wrapT(c,t,x,y,w,lh){var ws=String(t).split(" "),line="",out=[];ws.forEach(function(wd){var tt=line?line+" "+wd:wd;if(c.measureText(tt).width>w&&line){out.push(line);line=wd;}else line=tt;});if(line)out.push(line);out.forEach(function(l,i){c.fillText(l,x,y+i*lh);});return out;}
 /* trend analysis and 30-day outlook: the trend text is computed from the data, the outlook is the analyst's (meta/brief.outlook) */
@@ -1083,7 +1113,7 @@ function makeDeck(days,scope){return loadLib(PPTX_URL).then(function(){var D=bri
   mapSlide("hybrid",D.ev,"Where: hybrid events in the period",D.ev.length+" events · colour = type of activity, shape = attribution","");
   /* 4 latest events */
   var s4=slide("Latest hybrid events",D.ev.length>12?"12 most recent of "+D.ev.length+" · the rest are in the dashboard":"All events in the period, newest first");
-  var rows4=[[hdr("Date"),hdr("Country"),hdr("Event"),hdr("Status"),hdr("Grade"),hdr("Source")]];D.ev.slice(0,12).forEach(function(e){rows4.push([cell((D.ev.indexOf(e)+1)+"  "+fmtDate(e)),cell(e.country),cell(e.title),cell(STW[e.status]||e.status,{color:e.status==="confirmed"?RED:e.status==="suspected"?ACC:GREY,bold:true}),gcell(e),src(e.source,e.url)]);});
+  var rows4=[[hdr("Date"),hdr("Country"),hdr("Event"),hdr("Status"),hdr("Grade"),hdr("Source")]];D.ev.slice(0,12).forEach(function(e){rows4.push([cell((D.ev.indexOf(e)+1)+"  "+fmtDate(e)),cell(e.country),cell(actPre(e)+e.title),cell(STW[e.status]||e.status,{color:e.status==="confirmed"?RED:e.status==="suspected"?ACC:GREY,bold:true}),gcell(e),src(e.source,e.url)]);});
   if(rows4.length===1)rows4.push([cell("—"),cell(""),cell("No hybrid events collected in this period."),cell(""),cell(""),cell("")]);
   s4.addTable(rows4,{x:0.5,y:1.4,w:12.3,colW:[0.9,1.3,5.5,1.2,1.1,2.3],border:{type:"solid",pt:0.5,color:LINE},fill:{color:BG},autoPage:false,fontSize:9.5,rowH:0.38,margin:0.05});
   trendSlide(D.trend,null);outlookSlide("hybrid");
@@ -1137,7 +1167,7 @@ function makeDeck(days,scope){return loadLib(PPTX_URL).then(function(){var D=bri
   s8.addText((HY?[{text:"Confirmed",options:{bold:true,color:RED,breakLine:false}},{text:": a government formally attributes the event to Russia, or people are charged with acting for Russia.",options:{color:FG,breakLine:true}},{text:"Suspected",options:{bold:true,color:ACC}},{text:": officials or credible analysts point to Russia without formal attribution.",options:{color:FG,breakLine:true}},{text:"Not attributed",options:{bold:true,color:GREY}},{text:": a reported incident with no attribution yet, kept because it fits the pattern.",options:{color:FG,breakLine:true}},{text:" ",options:{breakLine:true}}]:[]).concat([
     {text:"Sources: official statements, think tanks (ISW, IISS and others) and established media, each linked in the dashboard. Counts reflect what has been collected from open sources, not the full number of incidents.",options:{color:FG,breakLine:true}},{text:"Source type",options:{bold:true,color:ACC}},{text:": official (governments, armed forces), think tank, media, or secondary (aggregators, blogs, Wikipedia).",options:{color:FG,breakLine:true}},{text:"Source grade",options:{bold:true,color:ACC}},{text:" (NATO A–F): B usually reliable (officials, leading think tanks, Reuters/AP/Bloomberg/FT reporting); C fairly reliable (other national media, claims by a party to the war about itself); D not usually reliable (aggregators, Russian MoD and pro-Kremlin channels). The grade rates the source, the status rates the attribution.",options:{color:FG,breakLine:true}},{text:"Per night",options:{bold:true,color:ACC}},{text:": "+NIGHT_NOTE.replace(/^Why \"per night\": /,""),options:{color:FG,breakLine:true}},{text:"Trend",options:{bold:true,color:ACC}},{text:": the last 3 months against the 3 before, current month scaled to a full month. Collection depth differs between months, so small changes are noise.",options:{color:FG,breakLine:true}}].concat(mx8).concat([{text:(state.meta&&state.meta.coverage?"Coverage: "+state.meta.coverage+".":""),options:{color:MUTED}}])),{x:0.5,y:1.4,w:12.3,h:5.4,fontFace:F,fontSize:13,valign:"top",paraSpaceAfter:5,fit:"shrink"});
   return P.write({outputType:"blob"}).then(function(blob){return saveFile(briefName(D,"pptx"),blob,"Saved the PowerPoint briefing ("+D.period+").");});});}
-function openBriefPanel(){var p=document.getElementById("bpanel");if(!p.hidden){p.hidden=true;return;}p.textContent="";
+function openBriefPanel(){var p=document.getElementById("bpanel");if(!p.hidden){p.hidden=true;return;}document.getElementById("fpanel").hidden=true;p.textContent="";
   var v=state.view,own=v==="hybrid"||v==="ukraine"||v==="terror";var sc=own&&state.bscope!=="full"?v:"full";var VN={hybrid:"Hybrid activity",ukraine:"Ukraine war",terror:"Terrorism in Europe"};
   p.appendChild(el("div",{cls:"bp-h",text:sc==="full"?"Full briefing":VN[v]+" briefing"}));
   if(own){p.appendChild(el("div",{cls:"bp-l",text:"Content"}));var sg=el("div",{cls:"seg"});[[v,"This tab"],["full","All areas"]].forEach(function(o){var b=el("button",{type:"button","aria-pressed":String(sc===o[0]),text:o[1]});b.addEventListener("click",function(e){e.stopPropagation();state.bscope=o[0]==="full"?"full":"";p.hidden=true;openBriefPanel();});sg.appendChild(b);});p.appendChild(sg);}
@@ -1148,8 +1178,58 @@ function openBriefPanel(){var p=document.getElementById("bpanel");if(!p.hidden){
   if(typeof makeDoc==="function"){var bd=el("button",{type:"button",cls:"btn",text:"Text (.docx)"});bd.addEventListener("click",function(){bd.disabled=true;bd.textContent="Building…";makeDoc(per,sc).catch(function(){toast("Could not build the document. Check the connection and try again.");}).finally(function(){bd.disabled=false;bd.textContent="Text (.docx)";});});row.appendChild(bd);}
   p.appendChild(row);p.hidden=false;var r=document.getElementById("brief-btn").getBoundingClientRect();if(r.right<330){p.style.left="0";p.style.right="auto";}else{p.style.left="";p.style.right="";}var pr=p.getBoundingClientRect(),bw=p.parentNode.getBoundingClientRect(),vw=document.documentElement.clientWidth;if(pr.right>vw-8||pr.left<8){p.style.right="auto";p.style.left=Math.max(8,Math.min(vw-8-pr.width,pr.left))-bw.left+"px";}}
 document.getElementById("brief-btn").addEventListener("click",function(e){e.stopPropagation();openBriefPanel();});
+/* search across everything collected, to check whether an event is already in */
+function normT(t){return String(t||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");}
+function normU(u){return normT(u).replace(/^https?:\/\/(www\.|amp\.|m\.)?/,"").replace(/[?#].*$/,"").replace(/\/(amp|index\.amp|index)\/?$/,"").replace(/\/$/,"");}
+var FSTOP={the:1,and:1,for:1,with:1,from:1,news:1,html:1,www:1,https:1,http:1,com:1,article:1,articles:1,world:1,europe:1,over:1,after:1,into:1,amp:1,index:1,aus:1,von:1,der:1,die:1,das:1,und:1,mit:1,den:1,auf:1};
+function searchAll(){var out=[];
+  state.events.forEach(function(e){if(e.domain==="terror-link")return;out.push({tab:"hybrid",lab:"Hybrid",d:e.date,o:e,title:e.title,url:e.url,place:e.country,src:e.source,hay:[e.title,e.note,e.country,e.city,e.source,CAT[e.cat],e.actor,e.date].join(" ")});});
+  (state.terror||[]).forEach(function(e){out.push({tab:"terror",lab:"Terrorism",d:e.date,o:e,title:e.title,url:e.url,place:(e.city?e.city+", ":"")+e.country,src:e.source,hay:[e.title,e.note,e.country,e.city,e.source,e.link,e.date].join(" ")});});
+  (state.strikes||[]).forEach(function(x){var t=x.kind==="ua_strike"?(x.target+" — "+x.place):x.kind==="ru_night"?"Russian night attack on Ukraine: "+(x.droneL||"?")+" drones"+(x.targets?" ("+x.targets+")":""):x.kind==="ru_claim"?"Russian MoD claims "+x.claimed+" Ukrainian drones downed":"Russian drones launched, "+(x.kind==="ru_month"?"monthly total":"period total");out.push({tab:"ukraine",lab:"Ukraine",d:x.date,o:x,title:t,url:x.url,place:x.place||"",src:x.source,hay:[t,x.note,x.place,x.target,x.targets,x.source,x.date].join(" ")});});
+  out.forEach(function(r){r.h=normT(r.hay);r.u=normU(r.url);});return out;}
+function findItems(q,lim){var all=searchAll();q=String(q||"").trim();if(!q)return [];var res=[];
+  if(/^https?:\/\//i.test(q)){var nu=normU(q);var words=nu.split(/[^a-z0-9]+/).filter(function(w){return w.length>3&&!FSTOP[w]&&!/^\d+$/.test(w);});
+    all.forEach(function(r){var sc=0;if(r.u&&r.u===nu)sc=100;else{var m=words.filter(function(w){return r.h.indexOf(w)>=0;}).length;if(m>=3||(words.length&&m/words.length>=0.5&&m>=2))sc=m;}if(sc)res.push([sc,r]);});}
+  else{var terms=normT(q).split(/\s+/).filter(Boolean);all.forEach(function(r){var hay=r.h+" "+r.u;if(terms.every(function(t){return hay.indexOf(t)>=0;}))res.push([terms.length,r]);});}
+  res.sort(function(a,b){return b[0]-a[0]||(String(b[1].d)<String(a[1].d)?-1:1);});return res.slice(0,lim||30);}
+function fDay(d){d=String(d||"");var p=d.split("-").map(Number);return (p[2]?p[2]+" ":"")+MON[p[1]-1]+" "+p[0];}
+function findRow(r,exact){var li=el("li");var tb=el("button",{type:"button",cls:"tab",text:r.lab,title:"Open the "+r.lab+" tab"});tb.addEventListener("click",function(e){e.stopPropagation();document.getElementById("fpanel").hidden=true;document.getElementById("spanel").hidden=true;setView(r.tab);});li.appendChild(tb);
+  var at=r.tab==="hybrid"?actTag(r.o):null;if(at){li.appendChild(at);li.appendChild(document.createTextNode(" "));}
+  if(exact)li.appendChild(el("span",{cls:"st added",text:"same link"}));li.appendChild(document.createTextNode(fDay(r.d)+(r.place?" · "+r.place:"")));
+  var t=el("div");if(/^https:\/\//.test(String(r.url||"")))t.appendChild(el("a",{href:r.url,target:"_blank",rel:"noopener",text:r.title}));else t.textContent=r.title;li.appendChild(t);
+  if(r.src)li.appendChild(el("div",{cls:"rp",text:r.src}));return li;}
+function openFindPanel(){var p=document.getElementById("fpanel");if(!p.hidden){p.hidden=true;return;}document.getElementById("bpanel").hidden=true;var sp=document.getElementById("spanel");if(sp)sp.hidden=true;p.textContent="";
+  p.appendChild(el("div",{cls:"bp-h",text:"Is it already in?"}));
+  p.appendChild(el("div",{cls:"bp-s",text:"Search all tabs and all dates: words (all must match, e.g. trier christmas), a place, a source, or paste a link."}));
+  var q=el("input",{type:"search",placeholder:"e.g. Threod, Borehamwood, Kh-101, or a link","aria-label":"Search events"});var cnt=el("div",{cls:"bp-s"});var ul=el("ul",{cls:"sq fres"});
+  function run(){var v=q.value;ul.textContent="";if(!v.trim()){cnt.textContent="";return;}var r=findItems(v,30);cnt.textContent=r.length?(r.length>=30?"First 30 matches":r.length+" match"+(r.length>1?"es":"")):(/^https?:/i.test(v.trim())?"Not in the dashboard: no record has this link or enough of its words.":"No match. Try fewer or different words (English titles; places in English).");r.forEach(function(x){ul.appendChild(findRow(x[1],x[0]===100));});}
+  var tmr;q.addEventListener("input",function(){clearTimeout(tmr);tmr=setTimeout(run,150);});
+  [q,cnt,ul].forEach(function(n){p.appendChild(n);});p.hidden=false;var pr,bw=p.parentNode.getBoundingClientRect(),vw=document.documentElement.clientWidth;p.style.left="";p.style.right="";pr=p.getBoundingClientRect();if(pr.right>vw-8||pr.left<8){p.style.right="auto";p.style.left=Math.max(8,Math.min(vw-8-pr.width,pr.left))-bw.left+"px";}setTimeout(function(){q.focus();},30);}
+document.getElementById("find-btn").addEventListener("click",function(e){e.stopPropagation();openFindPanel();});
+document.addEventListener("click",function(e){var p=document.getElementById("fpanel");if(!p.hidden&&!p.contains(e.target))p.hidden=true;});
+/* event links sent to Claude: a queue in the database (submissions), read and marked by the workday runs */
+var SUBAREA={hybrid:"Hybrid activity",ukraine:"Ukraine war",terror:"Terrorism in Europe",unsure:"Not sure"};var SUBST={queued:"In queue",added:"Added",rejected:"Not added",duplicate:"Already in"};var subUnsub=null,subRows=[];
+function subList(ul){ul.textContent="";if(!subRows.length){ul.appendChild(el("li",{text:"No links sent yet."}));return;}
+  subRows.slice(0,12).forEach(function(r){var st=r.status||"queued";var li=el("li");li.appendChild(el("span",{cls:"st "+st,text:SUBST[st]||st}));li.appendChild(document.createTextNode(fmtDay(new Date(r.submitted).getTime())+" · "+(SUBAREA[r.area]||"")+" "));
+    var u=String(r.url||"");if(/^https:\/\//.test(u)){var a=el("a",{href:u,target:"_blank",rel:"noopener",text:u.replace(/^https:\/\/(www\.)?/,"").slice(0,70)});li.appendChild(a);}else li.appendChild(document.createTextNode(u.slice(0,70)));
+    if(r.note)li.appendChild(el("div",{cls:"rp",text:"Your note: "+r.note}));if(r.reply)li.appendChild(el("div",{cls:"rp",text:"Claude: "+r.reply}));ul.appendChild(li);});}
+function openSubPanel(){var p=document.getElementById("spanel");if(!p.hidden){p.hidden=true;return;}document.getElementById("bpanel").hidden=true;document.getElementById("fpanel").hidden=true;p.textContent="";
+  p.appendChild(el("div",{cls:"bp-h",text:"Send Claude a link"}));
+  p.appendChild(el("div",{cls:"bp-s",text:"An article about an event, or a source worth following. The next workday run (06:12 Rome) reads it, checks it against other sources, grades it and adds it to the dashboard if it fits; the answer shows below."}));
+  var u=el("input",{type:"url",placeholder:"https://…","aria-label":"Link",inputmode:"url"});var ar=el("select",{"aria-label":"Area"});Object.keys(SUBAREA).forEach(function(k){var o=el("option",{value:k,text:SUBAREA[k]});if(k===(state.view==="ukraine"||state.view==="terror"?state.view:"hybrid"))o.selected=true;ar.appendChild(o);});
+  var nt=el("textarea",{placeholder:"Note (optional): what to look at, why it matters","aria-label":"Note",maxlength:"600"});var fw=el("div",{cls:"fwarn"});u.addEventListener("input",function(){fw.textContent="";var v=u.value.trim();if(!/^https?:\/\/\S+\.\S+/.test(v))return;var r=findItems(v,3);if(!r.length)return;fw.appendChild(document.createTextNode(r[0][0]===100?"This link is already in the dashboard:":"Possibly already in (similar words):"));var l=el("ul");r.forEach(function(x){l.appendChild(el("li",{text:fDay(x[1].d)+" · "+x[1].lab+" · "+x[1].title}));});fw.appendChild(l);fw.appendChild(el("div",{text:"You can still send it if it adds something new."}));});var msg=el("div",{cls:"bp-s"});var go=el("button",{cls:"btn",type:"button",text:"Send"});
+  go.addEventListener("click",function(){var v=u.value.trim();if(!/^https:\/\/[^\s]+\.[^\s]+/.test(v)){msg.textContent="Paste a full link starting with https://";u.focus();return;}
+    if(subRows.some(function(r){return r.url===v;})){msg.textContent="This link is already in the list.";return;}
+    go.disabled=true;msg.textContent="Sending…";var id="s-"+new Date().toISOString().replace(/[-:.TZ]/g,"").slice(0,14)+"-"+Math.random().toString(36).slice(2,6);
+    db.doc("submissions/"+id).set({url:v,area:ar.value,note:nt.value.trim().slice(0,600),submitted:new Date().toISOString(),status:"queued"}).then(function(){u.value="";nt.value="";msg.textContent="Sent. It will be read at the next workday run.";}).catch(function(){msg.textContent="Could not send it. Only the dashboard owner can send links; check the connection and try again.";}).finally(function(){go.disabled=false;});});
+  [el("div",{cls:"bp-l",text:"Link"}),u,fw,el("div",{cls:"bp-l",text:"Area"}),ar,el("div",{cls:"bp-l",text:"Note"}),nt].forEach(function(n){p.appendChild(n);});var row=el("div",{cls:"bp-r"});row.appendChild(go);p.appendChild(row);p.appendChild(msg);
+  p.appendChild(el("div",{cls:"bp-l",text:"Sent links"}));var ul=el("ul",{cls:"sq"});p.appendChild(ul);subList(ul);
+  if(!subUnsub){try{subUnsub=db.collection("submissions").orderBy("submitted","desc").limit(50).onSnapshot(function(sn){subRows=sn.docs.map(function(d){return d.data();});var l=document.querySelector("#spanel .sq");if(l)subList(l);},function(){subUnsub=null;});}catch(e){}}
+  p.hidden=false;var pr=p.getBoundingClientRect(),bw=p.parentNode.getBoundingClientRect(),vw=document.documentElement.clientWidth;p.style.left="";p.style.right="";pr=p.getBoundingClientRect();if(pr.right>vw-8||pr.left<8){p.style.right="auto";p.style.left=Math.max(8,Math.min(vw-8-pr.width,pr.left))-bw.left+"px";}setTimeout(function(){u.focus();},30);}
+document.getElementById("sub-btn").addEventListener("click",function(e){e.stopPropagation();openSubPanel();});
+document.addEventListener("click",function(e){var p=document.getElementById("spanel");if(!p.hidden&&!p.contains(e.target))p.hidden=true;});
 document.addEventListener("click",function(e){var p=document.getElementById("bpanel");if(!p.hidden&&!p.contains(e.target))p.hidden=true;});
-document.addEventListener("keydown",function(e){if(e.key==="Escape")document.getElementById("bpanel").hidden=true;});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){document.getElementById("bpanel").hidden=true;document.getElementById("spanel").hidden=true;document.getElementById("fpanel").hidden=true;}});
 
 function renderAll(){renderBrief();renderJump();if(state.view==="method"){}else if(state.view==="hs"){renderHS();}else if(state.view==="terror"){renderTerror();}else if(state.view==="hybrid"){renderFilters();document.querySelectorAll("#view-hybrid [data-region]").forEach(renderRegion);renderSummary(document.getElementById("box-summary"));renderTrend(document.getElementById("box-trend"));}else{renderRuDrones(document.getElementById("box-rudrones"));renderRuMissiles(document.getElementById("box-rumissiles"));renderUaStrikes(document.getElementById("box-uastrikes"));renderRuClaims(document.getElementById("box-ruclaims"));renderTrendUa(document.getElementById("box-trendua"));}renderGlobeHead();renderStatus();}
 
@@ -1276,7 +1356,7 @@ function renderStatus(){var m=state.meta;document.getElementById("last").textCon
 function toast(msg){var t=document.getElementById("toast");t.textContent=msg;t.hidden=false;clearTimeout(toast._t);toast._t=setTimeout(function(){t.hidden=true;},3200);}
 
 /* ---------- data ---------- */
-function ingest(evs,sts,meta){var all=evs.map(function(e){e=Object.assign({},e);e._r=range(e);return e;});state.terror=all.filter(function(e){return e.domain==="terror";});state.events=all.filter(function(e){return e.domain!=="terror";}).concat(state.terror.filter(function(e){return e.link==="Russia";}).map(function(e){return Object.assign({},e,{region:BALK[e.country]?"balkans":"europe",cat:"proxy",status:e.stage==="conviction"?"confirmed":"suspected",title:e.title+" (terrorism case)",domain:"terror-link"});}));state.strikes=sts.map(function(s){return Object.assign({},s);});if(meta)state.meta=meta;state.loaded=true;heatKey="";renderAll();}
+function ingest(evs,sts,meta){var all=evs.map(function(e){e=Object.assign({},e);e._r=range(e);return e;});state.terror=all.filter(function(e){return e.domain==="terror";});state.events=all.filter(function(e){return e.domain!=="terror";}).concat(state.terror.filter(function(e){return ACTORS.indexOf(e.link)>=0;}).map(function(e){return Object.assign({},e,{actor:e.link,region:BALK[e.country]?"balkans":"europe",cat:"proxy",status:e.stage==="conviction"?"confirmed":"suspected",title:e.title+" (terrorism case)",domain:"terror-link"});}));state.strikes=sts.map(function(s){return Object.assign({},s);});if(meta)state.meta=meta;state.loaded=true;heatKey="";renderAll();}
 var db=null;
 function readAll(){if(!db)return Promise.reject(new Error("no db"));return Promise.all([db.collection("events").limit(1000).get(),db.collection("strikes").limit(1000).get(),db.doc("meta/status").get(),db.doc("meta/brief").get()]).then(function(r){state.brief=r[3].exists?r[3].data():null;ingest(r[0].docs.map(function(d){return d.data();}),r[1].docs.map(function(d){return d.data();}),r[2].exists?r[2].data():null);});}
 var refreshBtn=document.getElementById("refresh");
@@ -1286,7 +1366,7 @@ loadHS();var h0=location.hash.slice(1);setView(h0==="ukraine"?"ukraine":h0==="te
 if(window.claude&&window.claude.use){window.claude.use("downloads").then(function(d){dl=d;}).catch(function(){});}
 if(window.__PREVIEW__){var P=window.__PREVIEW__;ingest(P.events,P.strikes,P.meta);}
 else if(window.claude&&window.claude.use){var timer=setTimeout(function(){if(!state.loaded)showLoadError();},10000);
-  window.claude.use("db").then(function(d){db=d;if(!db){clearTimeout(timer);showLoadError();return;}
+  window.claude.use("db").then(function(d){db=d;if(db)document.getElementById("sub-wrap").hidden=false;if(!db){clearTimeout(timer);showLoadError();return;}
     var got={e:null,s:null,m:undefined};function maybe(){if(got.e&&got.s&&got.m!==undefined){clearTimeout(timer);ingest(got.e,got.s,got.m);}}
     db.collection("events").onSnapshot(function(s){got.e=s.docs.map(function(d){return d.data();});maybe();},function(){showLoadError();});
     db.collection("strikes").onSnapshot(function(s){got.s=s.docs.map(function(d){return d.data();});maybe();},function(){showLoadError();});
