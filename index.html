@@ -1231,7 +1231,8 @@ function openBriefPanel(){var p=document.getElementById("bpanel");if(!p.hidden){
   p.appendChild(row);p.hidden=false;var r=document.getElementById("brief-btn").getBoundingClientRect();if(r.right<330){p.style.left="0";p.style.right="auto";}else{p.style.left="";p.style.right="";}var pr=p.getBoundingClientRect(),bw=p.parentNode.getBoundingClientRect(),vw=document.documentElement.clientWidth;if(pr.right>vw-8||pr.left<8){p.style.right="auto";p.style.left=Math.max(8,Math.min(vw-8-pr.width,pr.left))-bw.left+"px";}}
 document.getElementById("brief-btn").addEventListener("click",function(e){e.stopPropagation();openBriefPanel();});
 /* "What's new": shown once per release; the viewer can tick "Don't show again" (kept in this browser only) */
-var WHATSNEW={id:"2026-12-07",date:"7 December 2026",items:[
+var WHATSNEW={id:"2026-12-07b",date:"7 December 2026",items:[
+ ["Horizon Scanning HS-2026-02","The new Horizon Scanning cycle (as of 7 December) is in the Horizon Scanning tab; use the Cycle selector to compare it with HS-2026-01."],
  ["NO CHANGE on each point","In Key developments every point that did not change in the last update carries a red NO CHANGE label, so new points are easy to spot. Briefings do the same."],
  ["Short timeframes on weekends","2D, 1W and the other timeframes now end on the day of the last update, not today, and an empty box says which dates it covers and when the latest item was."],
  ["Briefings cover Iran and China","Briefings split hybrid events by state actor and add an Iran and China slide and section, with events, monthly counts and a 30-day outlook."],
@@ -1360,14 +1361,14 @@ var HSA={High:0.62,Moderate:0.38,Low:0.16};
 var MONU=["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
 function hsDate(d){if(!d)return "—";var p=String(d).split("-");if(p.length===3)return (+p[2])+" "+MONU[+p[1]-1]+" "+p[0];if(p.length===2)return MONU[+p[1]-1]+" "+p[0];return String(d);}
 function hsRgb(h){var n=parseInt(h.slice(1),16);return [(n>>16)&255,(n>>8)&255,n&255].join(",");}
-function hsAccept(r){return !!r&&r.validation_status==="approved"&&Array.isArray(r.areas);}
+function hsAccept(r,draft){return !!r&&(r.validation_status==="approved"||(draft&&r.validation_status==="draft"))&&Array.isArray(r.areas);}
 function hsReg(){return HS.cur?HS.regs[HS.cur]:null;}
 function hsAreas(){var r=hsReg();return r?r.areas.slice().sort(function(a,b){return (a.priority_rank||99)-(b.priority_rank||99);}):[];}
 function hsPrevReg(){var i=HS.index.findIndex(function(x){return x.file===HS.cur;});var nx=HS.index[i+1];return nx?HS.regs[nx.file]:null;}
 function hsReady(list){HS.index=(list||[]).filter(function(x){return HS.regs[x.file];}).map(function(x){var r=HS.regs[x.file];return {cycle_id:x.cycle_id||r.cycle_id,as_of:String(r.as_of||x.as_of||""),file:x.file};}).sort(function(a,b){return a.as_of<b.as_of?1:a.as_of>b.as_of?-1:String(b.cycle_id).localeCompare(String(a.cycle_id));});if(!HS.index.length)return;HS.cur=HS.index[0].file;document.getElementById("tab-hs").hidden=false;
   HS.unmapped=hsAreas().filter(function(a){return !HSMAP[a.area_id];}).map(function(a){return a.area_id;});}
 function loadHS(){var emb=null;try{var t=document.getElementById("hs-embed");emb=t&&t.textContent.trim()?JSON.parse(t.textContent):null;}catch(e){}
-  if(emb&&emb.index){emb.index.forEach(function(x){var r=emb.registers&&emb.registers[x.file];if(hsAccept(r))HS.regs[x.file]=r;});hsReady(emb.index);return;}
+  if(emb&&emb.index){emb.index.forEach(function(x){var r=emb.registers&&emb.registers[x.file];if(hsAccept(r,true))HS.regs[x.file]=r;});hsReady(emb.index);return;}
   if(!window.fetch||location.protocol.indexOf("http")!==0)return;
   fetch("data/hs/index.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():null;}).then(function(ix){if(!ix)return;var list=Array.isArray(ix)?ix:(ix.registers||[]);
     return Promise.all(list.map(function(x){return fetch("data/hs/"+x.file,{cache:"no-store"}).then(function(r){return r.ok?r.json():null;}).then(function(r){if(hsAccept(r))HS.regs[x.file]=r;}).catch(function(){});})).then(function(){hsReady(list);if(location.hash==="#hs"&&HS.cur)setView("hs",true);});}).catch(function(){});}
@@ -1389,10 +1390,10 @@ function renderHS(){var R=hsReg();var head=document.getElementById("hs-head"),ls
   var hl=el("div",{cls:"box-h"},[el("div",null,[el("h2",{text:R.cycle_id}),el("div",{cls:"sub",text:"Horizon Scanning register: crisis areas ranked by priority, with likelihood and confidence"})])]);
   if(HS.index.length>=2){var sel=el("select",{cls:"hs-sel","aria-label":"Cycle"});HS.index.forEach(function(x){var o=el("option",{value:x.file,text:x.cycle_id+" · as of "+hsDate(x.as_of)});if(x.file===HS.cur)o.selected=true;sel.appendChild(o);});sel.addEventListener("change",function(){HS.cur=sel.value;HS.sel=null;renderHS();});hl.appendChild(el("label",{cls:"hs-meta"},["Cycle ",sel]));}
   head.appendChild(hl);
-  head.appendChild(el("div",{cls:"hs-meta"},[el("span",null,["Reference window ",el("b",{text:hsDate(R.baseline_reference)+" – "+hsDate(R.as_of)})]),el("span",null,["Approved ",el("b",{text:hsDate(R.approved_on)})]),R.edition_codes&&R.edition_codes.register?el("span",null,["Register ",el("b",{text:R.edition_codes.register})]):null,el("span",null,[el("b",{text:String(as.length)})," areas"])]));
+  head.appendChild(el("div",{cls:"hs-meta"},[el("span",null,["Reference window ",el("b",{text:hsDate(R.baseline_reference)+" – "+hsDate(R.as_of)})]),(R.validation_status==="approved"?el("span",null,["Approved ",el("b",{text:hsDate(R.approved_on)})]):el("span",{cls:"nochg",text:"DRAFT · NOT YET APPROVED"})),R.edition_codes&&R.edition_codes.register?el("span",null,["Register ",el("b",{text:R.edition_codes.register})]):null,el("span",null,[el("b",{text:String(as.length)})," areas"])]));
   var key=el("div",{cls:"hs-key"},[el("span",{text:"Change vs previous register:"})]);["new","escalating","stable","de-escalating","closed"].forEach(function(k){var i=el("i");i.style.background=HSC[k];if(k==="closed"){i.style.background="transparent";i.style.border="1px dashed "+HSC[k];}key.appendChild(el("span",null,[i,k]));});
   key.appendChild(el("span",{text:"· Fill strength: High full, Moderate medium, Low faint with dashed edge"}));head.appendChild(key);
-  head.appendChild(el("div",{cls:"hs-disc",text:"This product was generated with the support of artificial intelligence under the direction and supervision of MNDS-G2 intelligence staff. All content has been reviewed and validated by a human analyst (human-in-the-loop) prior to release."}));
+  if(R.validation_status!=="approved")head.appendChild(el("div",{cls:"hs-disc",text:"Draft register under analyst review: not yet validated by MNDS-G2 and not released. Shown here only for preview."}));else head.appendChild(el("div",{cls:"hs-disc",text:"This product was generated with the support of artificial intelligence under the direction and supervision of MNDS-G2 intelligence staff. All content has been reviewed and validated by a human analyst (human-in-the-loop) prior to release."}));
   if(HS.unmapped&&HS.unmapped.length)head.appendChild(el("div",{cls:"note",text:"Not placed on the globe (no country mapping yet): "+HS.unmapped.join(", ")+"."}));
   /* list */
   lst.appendChild(el("div",{cls:"box-h"},[el("div",null,[el("h2",{text:"Areas by priority"}),el("div",{cls:"sub",text:"Click an area, here or on the globe, for the detail"})])]));
