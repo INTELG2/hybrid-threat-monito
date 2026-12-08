@@ -58,9 +58,9 @@ button{font:inherit;color:inherit;cursor:pointer}
   #view-hybrid{grid-template-areas:"brief" "filters" "globe" "europe" "balkans" "nafrica" "caucasus" "mideast" "summary" "trend"}
   #view-ukraine{grid-template-areas:"brief" "globe" "rudrones" "rumissiles" "uastrikes" "ruclaims" "trendua"}
 }
-#view-hs{grid-template-areas:"hshead" "globe" "hslist" "hsdetail";grid-template-columns:minmax(0,1fr)}
-@media (min-width:721px){#view-hs{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"hshead hshead" "globe globe" "hslist hsdetail"}}
-@media (min-width:1101px){#view-hs{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1.1fr);grid-template-areas:"hshead hshead hshead" "hslist globe hsdetail"}#view-hs .globe{align-self:start}}
+#view-hs{grid-template-areas:"hshead" "globe" "hslist" "hsdetail" "hscal";grid-template-columns:minmax(0,1fr)}
+@media (min-width:721px){#view-hs{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"hshead hshead" "globe globe" "hslist hsdetail" "hscal hscal"}}
+@media (min-width:1101px){#view-hs{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1.1fr);grid-template-areas:"hshead hshead hshead" "hslist globe hsdetail" "hscal hscal hscal"}#view-hs .globe{align-self:start}}
 body.v-hs #layer,body.v-hs #tf-globe,body.v-hs #jump,body.v-hs .globe-legend,body.v-hs #globe>.note:not(.hs-only),body.v-hs .foot{display:none!important}
 .hs-only{display:none}body.v-hs .hs-only{display:block}
 .hs-head{grid-area:hshead}.hs-list{grid-area:hslist}.hs-detail{grid-area:hsdetail}
@@ -81,6 +81,48 @@ body.v-hs #layer,body.v-hs #tf-globe,body.v-hs #jump,body.v-hs .globe-legend,bod
 .hs-facts{width:100%;border-collapse:collapse;font-size:12.5px}.hs-facts th{font-family:var(--f-mono);font-weight:500;font-size:10.5px;color:var(--muted);text-transform:uppercase;border-bottom:1px solid var(--line2);padding:4px 6px;text-align:left}.hs-facts td{border-bottom:1px solid var(--line);padding:5px 6px;vertical-align:top;line-height:1.4}.hs-facts .c{text-align:center;white-space:nowrap}
 .hs-prev{font-size:12px;color:var(--muted);border:1px dashed var(--line2);border-radius:6px;padding:6px 8px}
 .hs-sel{background:var(--panel2);color:var(--fg);border:1px solid var(--line2);border-radius:6px;padding:3px 6px;font-family:var(--f-mono);font-size:12px}
+.hs-cal{grid-area:hscal}
+.hsc-key{margin-top:-2px}.hsc-key i.hsc-ev.k,.hsc-key i.hsc-chip.k{margin-right:6px}
+.hsc-ev{position:absolute;width:12px;height:12px;border-radius:50%;border:2px solid var(--accent);background:transparent;padding:0;cursor:pointer;z-index:2}
+.hsc-ev.scheduled{background:var(--accent)}.hsc-ev.possible{border-style:dashed;border-color:rgba(240,163,58,.85)}
+.hsc-ev.bar{height:12px;border-radius:6px}.hsc-ev.bar.scheduled{background:rgba(240,163,58,.85)}
+.hsc-ev.fz{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%,#000 78%,transparent);mask-image:linear-gradient(90deg,transparent 0,#000 22%,#000 78%,transparent);background:rgba(240,163,58,.28)}.hsc-ev.fz.scheduled{background:rgba(240,163,58,.6)}
+.hsc-ev[aria-pressed="true"]{box-shadow:0 0 0 3px rgba(255,255,255,.85);z-index:3}
+.hsc-ev:focus-visible,.hsc-chip:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.hsc-ev.k{position:relative;display:inline-block;vertical-align:-2px;cursor:default;flex:0 0 auto}.hsc-ev.k.bar{width:26px}.hsc-ev.k.fz{width:26px;border-radius:6px}
+.hsc-tl{display:flex;flex-direction:column}
+.hsc-row{display:grid;grid-template-columns:170px minmax(0,1fr);border-top:1px solid var(--line);min-height:30px}
+.hsc-row.on{background:rgba(240,163,58,.06)}.hsc-row.cand{border-top:2px dashed var(--line2);margin-top:8px;padding-top:4px;background:rgba(179,157,219,.05)}
+.hsc-ln{display:flex;flex-direction:column;justify-content:center;gap:1px;padding:4px 8px 4px 2px;background:none;border:0;text-align:left;color:inherit;font:inherit;min-width:0}
+button.hsc-ln:hover b{color:var(--accent)}
+.hsc-ln b{font-family:var(--f-mono);font-size:11.5px;font-weight:500;color:var(--fg)}.hsc-ln span{font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.25}
+.hsc-tr{position:relative;min-height:30px}
+.hsc-axis{border-top:0;min-height:20px}.hsc-axis .hsc-tr{min-height:20px}
+.hsc-tk{position:absolute;top:2px;font-family:var(--f-mono);font-size:10.5px;color:var(--muted);transform:translateX(-1px);white-space:nowrap;padding-left:3px;border-left:1px solid var(--line2)}.hsc-tk.m{color:var(--fg)}
+.hsc-g{position:absolute;top:0;bottom:0;width:0;border-left:1px dotted rgba(255,255,255,.06)}.hsc-g.m{border-left:1px solid rgba(255,255,255,.14)}
+.hsc-today{position:absolute;top:0;bottom:0;width:0;border-left:1px dashed rgba(78,163,255,.7)}
+.hsc-lab{position:absolute;margin-left:9px;font-size:11.5px;line-height:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--fg);pointer-events:none}
+.hsc-none{position:absolute;left:6px;top:7px;font-size:11px;color:var(--muted);font-style:italic;opacity:.7}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hsc-chip{position:absolute;display:inline-flex;align-items:center;gap:5px;height:20px;padding:0 8px;border-radius:10px;border:1px solid #b39ddb;background:rgba(179,157,219,.18);color:#e4dcf5;font-family:var(--f-mono);font-size:11px;cursor:pointer;white-space:nowrap;z-index:2}
+.hsc-chip span{color:#b39ddb;font-size:10px;text-transform:uppercase;letter-spacing:.04em}.hsc-chip.nd{border-style:dashed}
+.hsc-chip[aria-pressed="true"]{box-shadow:0 0 0 2px rgba(255,255,255,.85)}
+.hsc-chip.k{position:relative;display:inline-block;width:26px;height:12px;padding:0;vertical-align:-2px;cursor:default;flex:0 0 auto}
+.hsc-chipst{font-family:var(--f-mono);font-size:10.5px;color:#b39ddb;border:1px solid rgba(179,157,219,.6);border-radius:3px;padding:0 5px;text-transform:uppercase;white-space:nowrap}
+.hsc-st{font-family:var(--f-mono);font-size:10.5px;text-transform:uppercase;border:1px solid var(--accent);color:var(--accent);border-radius:3px;padding:0 5px;white-space:nowrap}.hsc-st.scheduled{background:var(--accent);color:#0a0e13}.hsc-st.possible{border-style:dashed}
+.hsc-dw{border-top:1px solid var(--line);margin-top:6px;padding-top:8px}
+.hsc-det{border-left:3px solid var(--accent);padding:2px 0 2px 10px;font-size:13px;line-height:1.45}.hsc-det.cand{border-left-color:#b39ddb}
+.hsc-dh b{font-size:14px}.hsc-det h4{font-family:var(--f-display);font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:8px 0 2px}.hsc-det p{margin:0}.hsc-det ul{margin:0;padding-left:18px}
+.hsc-src{margin-top:8px;font-size:12px;color:var(--muted)}.hsc-src a{color:var(--fg)}
+.hsc-mut{font-size:12px;color:var(--muted);font-style:italic}
+.hsc-link{background:none;border:0;padding:0;color:var(--fg);text-align:left;font:inherit;text-decoration:underline;text-decoration-color:var(--line2);text-underline-offset:2px;margin:2px 0}.hsc-link:hover{text-decoration-color:var(--accent)}
+.hsc-list{display:none}
+.hsc-wk{font-family:var(--f-display);font-weight:600;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:10px 0 2px;border-bottom:1px solid var(--line);padding-bottom:3px}.hsc-wk.cand{color:#b39ddb;border-bottom-style:dashed}
+.hsc-li{border-bottom:1px solid var(--line)}.hsc-li summary{display:flex;align-items:center;gap:8px;padding:8px 2px;cursor:pointer;list-style:none;font-size:13px;line-height:1.3}.hsc-li summary::-webkit-details-marker{display:none}
+.hsc-li[open] summary{color:var(--accent)}.hsc-li .hsc-det{margin:0 0 10px 4px}
+.hsc-lw{font-family:var(--f-mono);font-size:11px;color:var(--muted);white-space:nowrap;margin-right:6px}.hsc-lt{flex:1 1 auto;min-width:0}
+.hsc-up{list-style:none;padding-left:0!important}.hsc-up li{display:flex;align-items:center;gap:8px;margin:4px 0}
+@media (max-width:720px){.hsc-tl{display:none}.hsc-list{display:block}}
 .box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 12px 10px;min-width:0;display:flex;flex-direction:column;gap:8px}
 .box-h{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;flex-wrap:wrap}
 .box-h h2{margin:0;font-family:var(--f-display);font-weight:600;font-size:19px;letter-spacing:.02em;line-height:1.1}
@@ -335,7 +377,8 @@ body.v-method #globe{display:none!important}
           <p>Suspects are never named; age and nationality are given as reported. Arrested and charged people are presumed innocent until convicted. The history starts in June 2026 and is thinner in August and September.</p>
           <p>Filters by type, stage and country (the Country menu, or tap a country in the By country bars) apply to the overview, the incident list, the globe and the briefing; the long-term trend always covers all of Europe.</p></section>
         <section id="m-hs"><h3>Horizon Scanning</h3>
-          <p>Only approved registers are shown, newest first. On the globe, colour shows the change against the previous register and fill strength shows confidence; low-confidence areas are faint with a dashed edge and carry a LOW CONFIDENCE label. Internal working fields are not published.</p></section>
+          <p>Only approved registers are shown, newest first. On the globe, colour shows the change against the previous register and fill strength shows confidence; low-confidence areas are faint with a dashed edge and carry a LOW CONFIDENCE label. Internal working fields are not published.</p>
+          <p><b>Forward calendar</b> (register contract v1.1, from HS-2026-03): when a register lists future events, a 90-day timeline appears under the areas. It starts on the register date and has one lane per area in priority order, plus an <b>Other</b> lane for events not linked to an area. A filled marker is <b>scheduled</b>, an outlined one <b>expected</b>, a dashed one <b>possible</b>; a bar covers several days, and a faded span means the date is known only to the week or month. <b>Candidate areas</b>, which may enter a later register, sit in a separate lane at the bottom on the dates of their trigger events. Tap an event for why it matters, the trigger for the next cycle and the source with its tier; tap a candidate for its entry criteria. Each area's detail lists its upcoming events. On a phone the timeline becomes a list grouped by week. Registers without a calendar show no timeline. Dates and events come from the Horizon Scanning register as approved; the dashboard does not change them.</p></section>
         <section id="m-brief"><h3>Briefings</h3>
           <p>The <b>Briefing</b> button builds a PowerPoint and a Word report, for the last 7 or 30 days, either of the tab you are on or of all areas at once (<b>All areas</b>: hybrid activity, Ukraine deep strikes, terrorism in Europe and the current Horizon Scanning register, with its human-in-the-loop note), and with a short trend analysis and 30-day outlook in the executive summary and at the end of each section (the trend is computed from the data; the outlook is written from qualified sources or, where there are none, inferred from the data and the historical trend, and is reviewed every week), from the same data and with the same marks and trend rules as the dashboard.</p>
           <p><b>Map numbers</b>: every numbered point on a briefing map has its row in the event table that follows (long tables continue on extra slides); the build checks that no number is missing.</p>
@@ -354,6 +397,7 @@ body.v-method #globe{display:none!important}
     <article class="box hs-head" id="hs-head"></article>
     <article class="box hs-list" id="hs-list"></article>
     <article class="box hs-detail" id="hs-detail"></article>
+    <article class="box hs-cal" id="hs-cal" style="display:none"></article>
   </section>
 
   <section class="grid" id="view-ukraine" hidden>
@@ -1231,7 +1275,8 @@ function openBriefPanel(){var p=document.getElementById("bpanel");if(!p.hidden){
   p.appendChild(row);p.hidden=false;var r=document.getElementById("brief-btn").getBoundingClientRect();if(r.right<330){p.style.left="0";p.style.right="auto";}else{p.style.left="";p.style.right="";}var pr=p.getBoundingClientRect(),bw=p.parentNode.getBoundingClientRect(),vw=document.documentElement.clientWidth;if(pr.right>vw-8||pr.left<8){p.style.right="auto";p.style.left=Math.max(8,Math.min(vw-8-pr.width,pr.left))-bw.left+"px";}}
 document.getElementById("brief-btn").addEventListener("click",function(e){e.stopPropagation();openBriefPanel();});
 /* "What's new": shown once per release; the viewer can tick "Don't show again" (kept in this browser only) */
-var WHATSNEW={id:"2026-12-07b",date:"7 December 2026",items:[
+var WHATSNEW={id:"2026-12-08",date:"8 December 2026",items:[
+ ["Horizon Scanning forward calendar","The Horizon Scanning tab can show a register's forward calendar: a 90-day timeline with one lane per area, a separate lane for candidate areas, and upcoming events in each area's detail. It appears once a register carries the calendar (expected from HS-2026-03)."],
  ["Horizon Scanning HS-2026-02","The new Horizon Scanning cycle (as of 7 December) is in the Horizon Scanning tab; use the Cycle selector to compare it with HS-2026-01."],
  ["NO CHANGE on each point","In Key developments every point that did not change in the last update carries a red NO CHANGE label, so new points are easy to spot. Briefings do the same."],
  ["Short timeframes on weekends","2D, 1W and the other timeframes now end on the day of the last update, not today, and an empty box says which dates it covers and when the latest item was."],
@@ -1384,8 +1429,83 @@ function drawHS(center,c,r){var as=hsAreas().slice().reverse();
   labelHits=[];ctx.save();ctx.font="600 11.5px "+getComputedStyle(document.body).getPropertyValue("--f-display");
   hsAreas().forEach(function(a){var an=HSANCH[a.area_id];if(!an||d3.geoDistance(an,center)>Math.PI/2-0.12)return;var xy=proj(an);if(!xy)return;var txt=a.area_id;var tw=ctx.measureText(txt).width;var pw=tw+12,h=18;var x=xy[0]-pw/2,y=xy[1]-h/2;var on=HS.sel===a.area_id||hoverLab==="hs:"+a.area_id;
     ctx.beginPath();if(ctx.roundRect)ctx.roundRect(x,y,pw,h,9);else ctx.rect(x,y,pw,h);ctx.fillStyle=on?"rgba(240,163,58,0.95)":"rgba(10,14,19,0.86)";ctx.fill();ctx.strokeStyle=HSC[a.change_vs_previous]||"#8b98a5";ctx.lineWidth=1;ctx.stroke();ctx.fillStyle=on?"#0a0e13":"#d9e2ec";ctx.textBaseline="middle";ctx.fillText(txt,x+6,y+h/2+0.5);labelHits.push(["hs:"+a.area_id,x-4,y-4,pw+8,h+8]);});ctx.restore();}
+/* ---------- HS forward calendar + candidate areas (register contract v1.1, optional fields) ---------- */
+var HSCAL={sel:null,days:90};
+function hsDay(s){var m=/(\d{4})-(\d{2})(?:-(\d{2}))?/.exec(String(s||""));if(!m)return null;return Date.UTC(+m[1],+m[2]-1,m[3]?+m[3]:1)/864e5;}
+function hsDayEnd(s){var m=/(\d{4})-(\d{2})(?:-(\d{2}))?/.exec(String(s||""));if(!m)return null;return m[3]?Date.UTC(+m[1],+m[2]-1,+m[3])/864e5:Date.UTC(+m[1],+m[2],0)/864e5;}
+function hsD2(n){var d=new Date(n*864e5);return d.getUTCDate()+" "+MONU[d.getUTCMonth()];}
+function hsSpan(e){var s=hsDay(e.date);if(s==null)return null;var p=String(e.date_precision||"").toLowerCase();var hasDay=/\d{4}-\d{2}-\d{2}/.test(String(e.date));var en=e.date_end?hsDayEnd(e.date_end):null;var fz=false,d=new Date(s*864e5);
+  if(!p)p=hasDay?"day":"month";
+  if(p==="month"||p==="quarter"){var m0=p==="quarter"?Math.floor(d.getUTCMonth()/3)*3:d.getUTCMonth();s=Date.UTC(d.getUTCFullYear(),m0,1)/864e5;if(en==null)en=Date.UTC(d.getUTCFullYear(),m0+(p==="quarter"?3:1),0)/864e5;fz=true;}
+  else if(p==="week"){if(en==null)en=s+6;fz=true;}
+  else if(p!=="day"&&p!=="exact"){fz=true;if(en==null)en=s;}
+  if(en==null||en<s)en=s;return {s:s,e:en,fz:fz,p:p};}
+function hsWhen(e){var sp=hsSpan(e);if(!sp)return String(e.date||"date open");var d=new Date(sp.s*864e5);
+  if(sp.p==="month"&&!e.date_end)return MONU[d.getUTCMonth()]+" "+d.getUTCFullYear();
+  if(sp.p==="quarter"&&!e.date_end)return "Q"+(Math.floor(d.getUTCMonth()/3)+1)+" "+d.getUTCFullYear();
+  if(sp.p==="week"&&!e.date_end)return "week of "+hsD2(sp.s);
+  var t=sp.e>sp.s?hsD2(sp.s)+" – "+hsD2(sp.e):hsD2(sp.s);return sp.fz?"about "+t:t;}
+function hsTrig(t,cal){if(t&&typeof t==="object")return t.date?t:null;var s=String(t||"");var m=cal.find(function(e){return e.event===s||(e.id&&e.id===s)||(e.event_id&&e.event_id===s);});if(m)return m;var dm=/(\d{4}-\d{2}(?:-\d{2})?)/.exec(s);return dm?{date:dm[1],event:s.replace(dm[1],"").replace(/^[\s:–-]+/,"")||s}:null;}
+function hsStatus(st){st=String(st||"").toLowerCase();return st==="scheduled"||st==="expected"||st==="possible"?st:"possible";}
+function hsCalModel(R){var cal=Array.isArray(R.forward_calendar)?R.forward_calendar:[],cand=Array.isArray(R.candidate_areas)?R.candidate_areas:[];if(!cal.length&&!cand.length)return null;
+  var t0=hsDay(R.as_of),t1=t0+HSCAL.days,as=hsAreas(),ids={};as.forEach(function(a){ids[a.area_id]=1;});
+  var evs=[],later=[],past=0,nodate=[];cal.forEach(function(e,i){var sp=hsSpan(e);var x={k:"e"+i,e:e,sp:sp,lane:ids[e.linked_area]?e.linked_area:"_other"};if(!sp){nodate.push(x);return;}if(sp.e<t0){past++;return;}if(sp.s>t1){later.push(x);return;}evs.push(x);});
+  var cands=cand.map(function(c,i){var tr=(Array.isArray(c.trigger_events)?c.trigger_events:c.trigger_events?[c.trigger_events]:[]).map(function(t){return hsTrig(t,cal);}).filter(Boolean);
+    var dates=tr.map(function(t){return {t:t,sp:hsSpan(t)};}).filter(function(o){return o.sp&&o.sp.e>=t0&&o.sp.s<=t1;});return {k:"c"+i,c:c,dates:dates,trig:c.trigger_events};});
+  return {t0:t0,t1:t1,evs:evs,later:later,past:past,nodate:nodate,cands:cands,areas:as,other:evs.some(function(x){return x.lane==="_other";})||nodate.some(function(x){return x.lane==="_other";})};}
+function hsPct(n,M){return Math.max(0,Math.min(100,(n-M.t0)/(M.t1-M.t0+1)*100));}
+function hsPack(items,lab){/* greedy rows; occupancy in days incl. label */var rows=[];items.sort(function(a,b){return a.s-b.s;}).forEach(function(it){var r=0;while(rows[r]!=null&&rows[r]>it.s-0.5)r++;rows[r]=Math.max(it.e+1,it.s+(lab||12));it.row=r;});return Math.max(1,rows.length);}
+function hsEvDetail(x,M){var e=x.e,a=M.areas.find(function(z){return z.area_id===e.linked_area;});var d=el("div",{cls:"hsc-det"});
+  d.appendChild(el("div",{cls:"hsc-dh"},[el("b",{text:e.event||"—"})]));
+  var tg=el("div",{cls:"hs-tags"},[el("span",{cls:"hsc-st "+hsStatus(e.status),text:hsStatus(e.status)}),el("span",{cls:"hsb",text:hsWhen(e)})]);if(e.type)tg.appendChild(el("span",{cls:"hsb",text:e.type}));(Array.isArray(e.countries)?e.countries:e.countries?[e.countries]:[]).forEach(function(c){tg.appendChild(el("span",{cls:"hs-iso",text:c}));});d.appendChild(tg);
+  if(a){var lb=el("button",{type:"button",cls:"hsc-link",text:"Area "+a.area_id+" · "+a.area_title});lb.addEventListener("click",function(){hsSelect(a.area_id,true);});d.appendChild(lb);}else d.appendChild(el("div",{cls:"hsc-mut",text:e.linked_area?"Linked area "+e.linked_area+" is not in this register":"Not linked to a register area"}));
+  if(e.why_it_matters){d.appendChild(el("h4",{text:"Why it matters"}));d.appendChild(el("p",{text:e.why_it_matters}));}
+  if(e.next_cycle_trigger){d.appendChild(el("h4",{text:"Trigger for the next cycle"}));d.appendChild(el("p",{text:e.next_cycle_trigger}));}
+  d.appendChild(el("div",{cls:"hsc-src"},["Source: ",/^https?:\/\//.test(e.url||"")?el("a",{href:e.url,target:"_blank",rel:"noopener",text:e.source||"link"}):(e.source||"—"),e.source_tier!=null?" · tier "+e.source_tier:""]));return d;}
+function hsCandDetail(x){var c=x.c,d=el("div",{cls:"hsc-det cand"});d.appendChild(el("div",{cls:"hsc-dh"},[el("b",{text:(c.candidate_id?c.candidate_id+" · ":"")+(c.title||"Candidate area")})]));
+  d.appendChild(el("div",{cls:"hs-tags"},[el("span",{cls:"hsc-chipst",text:"candidate · "+(c.status||"under watch")})]));
+  if(c.entry_criteria){d.appendChild(el("h4",{text:"Entry criteria"}));d.appendChild(Array.isArray(c.entry_criteria)?hsList(c.entry_criteria):el("p",{text:c.entry_criteria}));}
+  var tr=Array.isArray(x.trig)?x.trig:x.trig?[x.trig]:[];if(tr.length){d.appendChild(el("h4",{text:"Trigger events"}));d.appendChild(hsList(tr.map(function(t){if(t&&typeof t==="object")return (t.date?hsWhen(t)+": ":"")+(t.event||t.title||"");return String(t);})));}
+  d.appendChild(el("div",{cls:"hsc-mut",text:"A candidate area is not yet part of the register. It may enter a later cycle if its entry criteria are met."}));return d;}
+function hsMarker(x,M,lab){var sp=x.sp,st=hsStatus(x.e.status),bar=sp.e>sp.s;var b=el("button",{type:"button",cls:"hsc-ev "+st+(bar?" bar":"")+(sp.fz?" fz":""),"aria-pressed":String(HSCAL.sel===x.k),title:hsWhen(x.e)+" · "+(x.e.event||"")+" ("+st+")"});
+  var L=hsPct(Math.max(sp.s,M.t0),M),R=hsPct(Math.min(sp.e,M.t1)+1,M);if(bar){b.style.left=L+"%";b.style.width=Math.max(R-L,0.8)+"%";}else b.style.left="calc("+((L+R)/2)+"% - 6px)";b.style.top=(x.row*24+5)+"px";
+  if(lab){var t=el("span",{cls:"hsc-lab",text:x.e.event||""});t.style.left=(bar?R:(L+R)/2)+"%";t.style.top=(x.row*24+1)+"px";var lx=bar?R:(L+R)/2;t.style.maxWidth="calc("+Math.min(18/91*100,100-lx)+"% - 14px)";b.appendChild(el("span",{cls:"sr",text:x.e.event||""}));return [b,t];}return [b];}
+function hsRenderCal(R){var box=document.getElementById("hs-cal");if(!box)return;box.textContent="";var M=R?hsCalModel(R):null;if(!M){box.style.display="none";return;}box.style.display="";
+  var all=M.evs.concat(M.cands);if(HSCAL.sel&&!all.some(function(x){return x.k===HSCAL.sel;})&&!M.nodate.some(function(x){return x.k===HSCAL.sel;}))HSCAL.sel=null;
+  box.appendChild(el("div",{cls:"box-h"},[el("div",null,[el("h2",{text:"Forward calendar · next 90 days"}),el("div",{cls:"sub",text:hsD2(M.t0)+" – "+hsD2(M.t1)+" "+new Date(M.t1*864e5).getUTCFullYear()+" · from the register date, one lane per area in priority order. Tap an event for the detail."})])]));
+  var key=el("div",{cls:"hs-key hsc-key"});[["scheduled","Scheduled"],["expected","Expected"],["possible","Possible"]].forEach(function(k){key.appendChild(el("span",null,[el("i",{cls:"hsc-ev "+k[0]+" k"}),k[1]]));});
+  key.appendChild(el("span",null,[el("i",{cls:"hsc-ev scheduled bar k"}),"Bar = several days"]));key.appendChild(el("span",null,[el("i",{cls:"hsc-ev expected bar fz k"}),"Faded = date known only to the week or month"]));if(M.cands.length)key.appendChild(el("span",null,[el("i",{cls:"hsc-chip k"}),"Candidate area"]));box.appendChild(key);
+  /* ---- timeline (tablet and desktop) ---- */
+  var tl=el("div",{cls:"hsc-tl"});var ax=el("div",{cls:"hsc-row hsc-axis"},[el("div",{cls:"hsc-ln"}),el("div",{cls:"hsc-tr"})]);var at=ax.lastChild;
+  for(var dd=M.t0;dd<=M.t1;dd++){var dt=new Date(dd*864e5);if(dt.getUTCDate()===1||dd===M.t0){var tk=el("span",{cls:"hsc-tk"+(dt.getUTCDate()===1?" m":""),text:dt.getUTCDate()===1?MONU[dt.getUTCMonth()]+(dt.getUTCMonth()===0?" "+dt.getUTCFullYear():""):hsD2(dd)});tk.style.left=hsPct(dd,M)+"%";at.appendChild(tk);}}
+  tl.appendChild(ax);
+  function grid(tr){for(var d=M.t0;d<=M.t1;d++){var g=new Date(d*864e5);if(g.getUTCDate()===1||g.getUTCDay()===1){var v=el("i",{cls:"hsc-g"+(g.getUTCDate()===1?" m":"")});v.style.left=hsPct(d,M)+"%";tr.appendChild(v);}}
+    var td=Math.floor(Date.now()/864e5);if(td>M.t0&&td<=M.t1){var n=el("i",{cls:"hsc-today",title:"Today"});n.style.left=hsPct(td,M)+"%";tr.appendChild(n);}}
+  var lanes=M.areas.map(function(a){return {id:a.area_id,t:a.area_title,a:a};});if(M.other)lanes.push({id:"_other",t:"Not linked to a register area"});
+  lanes.forEach(function(ln){var its=M.evs.filter(function(x){return x.lane===ln.id;});its.forEach(function(x){x.s=Math.max(x.sp.s,M.t0);x.e2=Math.min(x.sp.e,M.t1);});
+    var pk=its.map(function(x){return {x:x,s:x.s,e:x.e2};});var nr=hsPack(pk,19);pk.forEach(function(p){p.x.row=p.row;});
+    var row=el("div",{cls:"hsc-row"+(ln.id===HS.sel?" on":"")});var lb=el(ln.a?"button":"div",ln.a?{type:"button",cls:"hsc-ln",title:ln.t}:{cls:"hsc-ln",title:ln.t},[el("b",{text:ln.a?ln.id:"Other"}),el("span",{text:ln.t})]);if(ln.a)lb.addEventListener("click",function(){hsSelect(ln.id,true);});row.appendChild(lb);
+    var tr=el("div",{cls:"hsc-tr"});tr.style.height=(nr*24+6)+"px";grid(tr);its.forEach(function(x){hsMarker(x,M,true).forEach(function(n,i){if(i===0)n.addEventListener("click",function(){HSCAL.sel=HSCAL.sel===x.k?null:x.k;hsRenderCal(R);});tr.appendChild(n);});});if(!its.length)tr.appendChild(el("span",{cls:"hsc-none",text:"no dated events in the next 90 days"}));row.appendChild(tr);tl.appendChild(row);});
+  if(M.cands.length){var cr=el("div",{cls:"hsc-row cand"});cr.appendChild(el("div",{cls:"hsc-ln"},[el("b",{text:"Candidates"}),el("span",{text:"Areas that may enter a later register"})]));var ct=el("div",{cls:"hsc-tr"});grid(ct);
+    var cp=[];M.cands.forEach(function(x){if(x.dates.length)x.dates.forEach(function(o){var s=Math.max(o.sp.s,M.t0);cp.push({x:x,s:s,e:s,nd:false});});else cp.push({x:x,s:M.t0,e:M.t0,nd:true});});var nr2=hsPack(cp,13);ct.style.height=(nr2*26+6)+"px";
+    cp.forEach(function(p){var x=p.x,c=x.c;var ch=el("button",{type:"button",cls:"hsc-chip"+(p.nd?" nd":""),"aria-pressed":String(HSCAL.sel===x.k),title:(c.title||"")+(p.nd?" (no trigger date)":"")},[el("b",{text:c.candidate_id||"CAND"}),el("span",{text:c.status||""})]);ch.style.left=p.nd?"0":"calc("+hsPct(p.s+0.5,M)+"% - 4px)";ch.style.top=(p.row*26+4)+"px";ch.addEventListener("click",function(){HSCAL.sel=HSCAL.sel===x.k?null:x.k;hsRenderCal(R);});ct.appendChild(ch);});
+    cr.appendChild(ct);tl.appendChild(cr);}
+  box.appendChild(tl);
+  var selX=all.concat(M.nodate).find(function(x){return x.k===HSCAL.sel;});
+  var dw=el("div",{cls:"hsc-dw"});if(selX)dw.appendChild(selX.c?hsCandDetail(selX):hsEvDetail(selX,M));else dw.appendChild(el("div",{cls:"hsc-mut",text:"Tap a marker or a candidate chip to see why it matters, what would trigger the next cycle, and the source."}));tl.appendChild(dw);
+  /* ---- list grouped by week (phone) ---- */
+  var ls=el("div",{cls:"hsc-list"});var wk={};M.evs.slice().sort(function(a,b){return Math.max(a.sp.s,M.t0)-Math.max(b.sp.s,M.t0);}).forEach(function(x){var s=Math.max(x.sp.s,M.t0);var w=s-((new Date(s*864e5).getUTCDay()+6)%7);(wk[w]=wk[w]||[]).push(x);});
+  Object.keys(wk).sort(function(a,b){return a-b;}).forEach(function(w){ls.appendChild(el("h3",{cls:"hsc-wk",text:"Week of "+hsD2(+w)}));wk[w].forEach(function(x){var st=hsStatus(x.e.status);var dt=el("details",{cls:"hsc-li"});if(HSCAL.sel===x.k)dt.open=true;
+    dt.appendChild(el("summary",null,[el("i",{cls:"hsc-ev "+st+" k"+(x.sp.fz?" fz":"")}),el("span",{cls:"hsc-lw",text:hsWhen(x.e)}),el("span",{cls:"hsc-lt",text:x.e.event||""}),el("span",{cls:"hs-iso",text:x.lane==="_other"?"Other":x.lane})]));dt.appendChild(hsEvDetail(x,M));ls.appendChild(dt);});});
+  if(!M.evs.length)ls.appendChild(el("div",{cls:"hsc-mut",text:"No dated events in the next 90 days."}));
+  if(M.cands.length){ls.appendChild(el("h3",{cls:"hsc-wk cand",text:"Candidate areas"}));M.cands.forEach(function(x){var c=x.c;var dt=el("details",{cls:"hsc-li"});dt.appendChild(el("summary",null,[el("i",{cls:"hsc-chip k"}),el("span",{cls:"hsc-lw",text:x.dates.length?x.dates.map(function(o){return hsWhen(o.t);}).join(", "):"date open"}),el("span",{cls:"hsc-lt",text:(c.candidate_id?c.candidate_id+" · ":"")+(c.title||"")}),el("span",{cls:"hsc-chipst",text:c.status||""})]));dt.appendChild(hsCandDetail(x));ls.appendChild(dt);});}
+  box.appendChild(ls);
+  var nt=[];if(M.later.length)nt.push(M.later.length+" later event"+(M.later.length>1?"s":"")+" beyond 90 days: "+M.later.map(function(x){return hsWhen(x.e)+" "+(x.e.event||"");}).join("; "));if(M.nodate.length)nt.push(M.nodate.length+" event"+(M.nodate.length>1?"s":"")+" without a usable date: "+M.nodate.map(function(x){return x.e.event||"—";}).join("; "));if(M.past)nt.push(M.past+" event"+(M.past>1?"s":"")+" before the register date not shown");
+  if(nt.length)box.appendChild(el("div",{cls:"note",text:nt.join(". ")+"."}));}
+function hsUpcoming(R,a){var M=hsCalModel(R);if(!M)return null;var its=M.evs.filter(function(x){return x.e.linked_area===a.area_id;}).sort(function(x,y){return x.sp.s-y.sp.s;});if(!its.length)return null;
+  var ul=el("ul",{cls:"hsc-up"});its.forEach(function(x){var st=hsStatus(x.e.status);var b=el("button",{type:"button",cls:"hsc-link"},[el("span",{cls:"hsc-lw",text:hsWhen(x.e)}),x.e.event||""]);b.addEventListener("click",function(){HSCAL.sel=x.k;hsRenderCal(R);var c=document.getElementById("hs-cal");if(c)c.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});});ul.appendChild(el("li",null,[el("i",{cls:"hsc-ev "+st+" k"+(x.sp.fz?" fz":"")}),b,el("span",{cls:"hsc-st "+st,text:st})]));});return ul;}
 function hsList(items){var ul=el("ul");items.forEach(function(t){ul.appendChild(el("li",{text:t}));});return ul;}
-function renderHS(){var R=hsReg();var head=document.getElementById("hs-head"),lst=document.getElementById("hs-list"),det=document.getElementById("hs-detail");head.textContent="";lst.textContent="";det.textContent="";if(!R)return;
+function renderHS(){var R=hsReg();var head=document.getElementById("hs-head"),lst=document.getElementById("hs-list"),det=document.getElementById("hs-detail");head.textContent="";lst.textContent="";det.textContent="";if(!R){hsRenderCal(null);return;}
   var as=hsAreas();if(!HS.sel||!as.some(function(a){return a.area_id===HS.sel;}))HS.sel=as.length?as[0].area_id:null;
   var hl=el("div",{cls:"box-h"},[el("div",null,[el("h2",{text:R.cycle_id}),el("div",{cls:"sub",text:"Horizon Scanning register: crisis areas ranked by priority, with likelihood and confidence"})])]);
   if(HS.index.length>=2){var sel=el("select",{cls:"hs-sel","aria-label":"Cycle"});HS.index.forEach(function(x){var o=el("option",{value:x.file,text:x.cycle_id+" · as of "+hsDate(x.as_of)});if(x.file===HS.cur)o.selected=true;sel.appendChild(o);});sel.addEventListener("change",function(){HS.cur=sel.value;HS.sel=null;renderHS();});hl.appendChild(el("label",{cls:"hs-meta"},["Cycle ",sel]));}
@@ -1401,6 +1521,7 @@ function renderHS(){var R=hsReg();var head=document.getElementById("hs-head"),ls
     b.appendChild(el("span",{cls:"hs-rank",text:String(a.priority_rank||"–")}));
     b.appendChild(el("div",null,[el("div",{cls:"hs-t",text:a.area_title}),el("div",{cls:"hs-tags"},[el("span",{cls:"hs-iso",text:a.area_id}),hsBadge(a.area_state,true),a.confidence==="Low"?el("span",{cls:"hsb fill",text:"LOW CONFIDENCE",style:"background:#ef5350"}):hsConf(a.confidence)]),el("div",{cls:"hs-lk"},[el("b",{text:(lk.term||"—")+". "}),lk.statement||""])]));
     b.addEventListener("click",function(){hsSelect(a.area_id,true);});lst.appendChild(b);});
+  hsRenderCal(R);
   /* detail */
   var a=as.find(function(x){return x.area_id===HS.sel;});if(!a)return;var lk=a.likelihood||{};
   det.appendChild(el("div",{cls:"box-h"},[el("div",null,[el("h2",{text:a.area_title}),el("div",{cls:"sub",text:a.area_id+" · "+(a.region||"")+" · priority "+(a.priority_rank||"–")})])]));
@@ -1415,6 +1536,7 @@ function renderHS(){var R=hsReg();var head=document.getElementById("hs-head"),ls
   if((a.what_to_monitor||[]).length)sec("What to monitor",hsList(a.what_to_monitor));
   if((a.escalation_pathways||[]).length)sec("Escalation pathways",hsList(a.escalation_pathways));
   if((a.intelligence_gaps||[]).length)sec("Intelligence gaps",hsList(a.intelligence_gaps));
+  var UP=hsUpcoming(R,a);if(UP)sec("Upcoming events · next 90 days",UP);
   var F=(a.confirmed_facts||[]).slice().sort(function(x,y){return String(y.when||"").localeCompare(String(x.when||""));});
   if(F.length){var t=el("table",{cls:"hs-facts"});t.appendChild(el("tr",null,[el("th",{cls:"c",text:"Date"}),el("th",{text:"Fact"}),el("th",{text:"Source"}),el("th",{cls:"c",text:"Tier"})]));
     F.forEach(function(f){t.appendChild(el("tr",null,[el("td",{cls:"c",text:hsDate(f.when)}),el("td",null,[f.fact||"",f.who?el("div",{style:"color:var(--muted);font-size:11.5px",text:f.who}):null]),el("td",null,[f.url?el("a",{href:f.url,target:"_blank",rel:"noopener",text:f.source||"link"}):(f.source||"—")]),el("td",{cls:"c",text:f.source_tier!=null?String(f.source_tier):"—"})]));});
