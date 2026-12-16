@@ -301,6 +301,48 @@ body.v-method #globe{display:none!important}
 .mth p,.mth li{font-size:13px;line-height:1.5;color:var(--fg);margin:0 0 6px}.mth ul{margin:0 0 6px;padding-left:18px}
 .mth-t{border-collapse:collapse;font-size:12.5px}.mth-t td{padding:4px 6px;border-bottom:1px solid var(--line);vertical-align:top}.mth-t td:first-child{white-space:nowrap;text-align:center;font-family:var(--f-mono)}
 .mk-hatch,.mk-dash{display:inline-block;width:18px;height:12px;border-radius:2px}.mk-hatch{background:repeating-linear-gradient(45deg,var(--accent) 0 3px,transparent 3px 5px)}.mk-dash{border:1.5px dashed var(--ru)}
+
+/* v64 Sources tab */
+#view-sources{grid-template-columns:minmax(0,1fr)}
+body.v-sources #globe{display:none!important}
+.srreg .sub b{color:var(--fg);font-weight:500}
+.sr-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.sr-kpi{border:1px solid var(--line);border-radius:7px;padding:10px 12px;background:var(--panel2);display:flex;flex-direction:column;gap:2px;min-width:0}
+.sr-kpi b{font-family:var(--f-display);font-weight:700;font-size:26px;line-height:1.05}
+.sr-kpi small{font-size:12px;color:var(--muted)}
+.sr-dist{display:flex;height:10px;border-radius:5px;overflow:hidden;margin:6px 0 2px;background:var(--line)}
+.sr-dist span,.sr-rel{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sr-dist .rA,.sr-rel.rA{background:#1b7f3b}.sr-dist .rB,.sr-rel.rB{background:#4f9a3a}.sr-dist .rC,.sr-rel.rC{background:#c99400;color:#141414}.sr-dist .rD,.sr-rel.rD{background:#d06a12}.sr-dist .rE,.sr-rel.rE{background:#c0392b}.sr-dist .rF,.sr-rel.rF{background:#6b7280}.sr-dist .rN,.sr-rel.rN{background:#4a5563}
+.sr-rel{display:inline-block;min-width:24px;text-align:center;padding:1px 6px;border-radius:4px;color:#fff;font-weight:700;font-size:11px;font-family:var(--f-mono)}
+.sr-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.sr-bar select,.sr-bar input{font:inherit;font-size:13px;color:var(--fg);background:var(--panel2);border:1px solid var(--line2);border-radius:6px;padding:6px 8px;max-width:230px}
+.sr-bar input{flex:1 1 220px;max-width:none}
+.sr-seg{display:inline-flex;border:1px solid var(--line2);border-radius:6px;overflow:hidden}
+.sr-seg button{background:none;border:0;border-left:1px solid var(--line2);padding:6px 12px;font-size:13px;font-weight:600;color:var(--muted)}
+.sr-seg button:first-child{border-left:0}
+.sr-seg button[aria-pressed="true"]{background:var(--panel2);color:var(--fg);box-shadow:inset 0 -2px 0 var(--accent)}
+.sr-legend{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:12px;color:var(--muted)}
+.sr-legend .lt{color:var(--fg);font-weight:600}
+.sr-ar{display:inline-block;font-size:10.5px;padding:1px 7px;border-radius:10px;border:1px solid;margin:1px 3px 1px 0;white-space:nowrap}
+.sr-hybrid{color:#f0a33a}.sr-ukraine{color:#4ea3ff}.sr-terror{color:#ef5350}.sr-defind{color:#c9b37e}.sr-kd{color:#c58cff}
+.sr-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:14px 0 6px;padding-bottom:4px;border-bottom:2px solid var(--line2);font-family:var(--f-display);font-weight:600;font-size:17px;letter-spacing:.02em}
+.sr-h small{font-family:var(--f-body);font-weight:400;font-size:12px;color:var(--muted);letter-spacing:0}
+.sr-wrap{overflow-x:auto}
+.sr-t{width:100%;border-collapse:collapse;font-size:13px}
+.sr-t th,.sr-t td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.sr-t th{font-size:10.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600;background:var(--panel2)}
+.sr-t .sr-num{text-align:center;font-weight:600}
+.sr-src{cursor:pointer}.sr-src:hover td,.sr-src:focus-visible td{background:var(--panel2)}.sr-src:focus-visible{outline:none}
+.sr-src td:first-child b::before{content:"▸ ";color:var(--muted)}.sr-src.open td:first-child b::before{content:"▾ "}
+.sr-det>td{background:rgba(255,255,255,.02);padding:0 8px 10px 24px}
+.sr-at{font-size:12.5px}.sr-at th{background:transparent}
+.sr-dom{color:var(--muted);font-size:11.5px;overflow-wrap:anywhere}
+.sr-nw{white-space:nowrap}
+.sr-t a{color:var(--fg);text-decoration:underline;text-decoration-color:var(--line2);text-underline-offset:2px;white-space:nowrap}
+.sr-t a:hover{text-decoration-color:var(--accent)}
+.sr-empty{padding:22px;text-align:center;color:var(--muted)}
+.sr-foot{font-size:12px;color:var(--muted);line-height:1.5;margin:6px 0 0}
+@media (max-width:720px){.sr-bar select{flex:1 1 45%;max-width:none}.sr-at td:nth-child(4),.sr-at th:nth-child(4){display:none}}
 </style>
 
 <div class="wrap">
@@ -327,6 +369,7 @@ body.v-method #globe{display:none!important}
     <button role="tab" id="tab-ukraine" aria-selected="false" data-view="ukraine" type="button">Ukraine war · deep strikes</button>
     <button role="tab" id="tab-terror" aria-selected="false" data-view="terror" type="button">Terrorism · Europe</button>
     <button role="tab" id="tab-hs" aria-selected="false" data-view="hs" type="button" hidden>Horizon Scanning</button>
+    <button role="tab" id="tab-sources" aria-selected="false" data-view="sources" type="button">Sources</button>
     <button role="tab" id="tab-method" aria-selected="false" data-view="method" type="button">Method</button>
   </nav>
 
@@ -356,6 +399,25 @@ body.v-method #globe{display:none!important}
     <article class="box" style="grid-area:dtrend" id="box-dtrend"></article>
   </section>
 
+  <section class="grid" id="view-sources" hidden>
+    <article class="box srreg" id="box-sources">
+      <div class="box-h"><div><h2>Source register</h2><div class="sub">Every outlet, website and report that feeds the dashboard: hybrid activity, Ukraine war, terrorism, defence industry and Key developments. Built from the collected data, updated <b id="sr-upd">—</b>.</div></div></div>
+      <div class="sr-kpis" id="sr-kpis"></div>
+      <div class="sr-bar">
+        <span class="sr-seg" role="group" aria-label="View"><button type="button" data-srv="F" aria-pressed="true">By source</button><button type="button" data-srv="A" aria-pressed="false">By area</button><button type="button" data-srv="L" aria-pressed="false">All articles</button></span>
+        <select id="sr-area" aria-label="Area"><option value="">All areas</option></select>
+        <select id="sr-type" aria-label="Source type"><option value="">All source types</option></select>
+        <select id="sr-rel" aria-label="Reliability"><option value="">All reliability grades</option></select>
+        <input type="search" id="sr-q" placeholder="Search outlet, domain, event, original source…" aria-label="Search sources">
+        <button type="button" class="btn" id="sr-x">Expand all</button>
+        <button type="button" class="btn" id="sr-csv">Export CSV</button>
+      </div>
+      <div class="sr-legend" id="sr-legend"></div>
+      <div id="sr-out"></div>
+      <p class="sr-foot"><b>How to read it.</b> A <b>source</b> is the outlet, website or report the dashboard links to, grouped by web domain. Click a source to see every article or page used, with the dashboard entry it supports and the grade given to it. <b>Original source</b> is who the outlet cites (for example the Ukrainian Air Force reported via h.ua, or Reuters carried by Al Jazeera). The <b>usual info type</b> and the reliability letter of a source are the ones most often recorded for its entries: an outlet that mostly relays official statements (for example h.ua for the Ukrainian Air Force) is listed under official information (NATO A–F scale, the letter rates the source, not the event); <b>n.e.</b> = not evaluated (Key developments links, which carry no grade). Social media posts are used only as pointers to the original source. Horizon Scanning registers have their own sources, kept by the HS project, and are not listed here.</p>
+    </article>
+  </section>
+
   <section class="grid" id="view-method" hidden>
     <article class="box mth">
       <div class="box-h"><div><h2>Method and reading guide</h2><div class="sub">How the data is collected, graded and drawn, and what every mark on the dashboard means</div></div></div>
@@ -365,7 +427,8 @@ body.v-method #globe{display:none!important}
           <p><b>Hybrid activity</b>: possible and confirmed hybrid activity by Russia or its proxies and, from December 2026, by Iran and China (each event carries its state actor, shown as a badge and filterable; Iranian or Chinese state-linked terrorism cases are mirrored from the Terrorism tab) in Europe, the Western Balkans, North Africa, the Caucasus and the Middle East (sabotage, drones and airspace violations, espionage, cyber, disinformation, influence and election interference, energy and economic leverage, proxies, military presence, arms transfers).</p>
           <p><b>Ukraine war · deep strikes</b>: long-range missile and drone strikes by Russia on Ukraine and by Ukraine on Russia and occupied areas, plus Russian claims of drones downed.</p>
           <p><b>Terrorism · Europe</b>: attacks, foiled plots and arrests, charges and convictions in the EU, UK, Switzerland, Norway, the Western Balkans and Moldova (Ukraine, Russia and Turkey excluded).</p>
-          <p><b>Horizon Scanning</b>: approved analytical registers of crisis areas, shown as delivered.</p></section>
+          <p><b>Horizon Scanning</b>: approved analytical registers of crisis areas, shown as delivered.</p>
+          <p><b>Globes</b> stand still. Each tab opens its globe centred and zoomed on the events it shows (and follows the timeframe and filters until you move it); drag to rotate, zoom with scroll, pinch or + and −, and ⟲ re-centres on the events.</p></section>
         <section id="m-update"><h3>Updates</h3>
           <p>Data is collected by Claude from open sources (web search and reading the source pages) and checked before it is stored. An update runs every working day, Monday to Friday, ready by 06:30 Rome time, and skips Italian public holidays. The header shows the last collection and the next scheduled update. <b>Refresh</b> reloads the stored data; it does not start a new collection.</p>
           <p><b>Timeframes</b> (2D, 1W, 1M, 3M, 6M) count back from the day of the last update, not from today, so weekends and holidays do not empty them; the empty message gives the dates covered and the latest item. Events sit on the day they happened, not the day they were reported: hybrid incidents often come out days later, so 2D is often empty for hybrid activity. Briefings still cover the 7 or 30 days up to the day they are made.</p>
@@ -373,7 +436,7 @@ body.v-method #globe{display:none!important}
         <section id="m-sources"><h3>Sources and grades</h3>
           <p>Every item links to its source. The pill shows the <b>source type</b> (Official, Think tank, Media, Secondary) and a <b>reliability letter</b> on the NATO A–F scale:</p>
           <ul><li><span class="sq rB">B</span> usually reliable: governments, prosecutors, police, Europol, established think tanks and agencies.</li><li><span class="sq rC">C</span> fairly reliable: established media and single-source reports.</li><li><span class="sq rD">D</span> not usually reliable: aggregators, partisan outlets, unverified claims (including Russian MoD claims).</li></ul>
-          <p>The letter rates the <b>source</b>, not the event. Whether an event is attributed to Russia is shown separately by its status.</p></section>
+          <p>The letter rates the <b>source</b>, not the event. Whether an event is attributed to Russia is shown separately by its status.</p><p>The <b>Sources</b> tab lists every outlet the dashboard links to, grouped by web domain, with its usual type and grade, the areas it feeds and every article used; it can be filtered, searched and exported as CSV.</p></section>
         <section id="m-status"><h3>Attribution</h3>
           <ul><li><span class="sw c"></span><b>Confirmed</b>: a government formally attributes it to Russia, or people are charged with acting for Russia.</li><li><span class="sw s"></span><b>Suspected</b>: officials or credible analysts point to Russia without formal attribution.</li><li><span class="sw u"></span><b>Not attributed</b>: reported incident with no attribution yet, kept because it fits the pattern.</li></ul>
           <p>Ukrainian strikes carry their own status: confirmed by Ukraine, acknowledged by Russian officials, or OSINT and imagery only.</p></section>
@@ -435,7 +498,7 @@ body.v-method #globe{display:none!important}
       <div><h2 id="globe-title">Where activity concentrates</h2><div class="sub" id="globe-sub">Heat = number of dated events nearby</div></div>
       <div class="tf" id="tf-globe"></div>
     </div>
-    <div class="globe-stage" id="stage"><canvas id="gl" aria-label="Rotating globe with a heatmap of events"></canvas><div class="zoom" role="group" aria-label="Zoom"><button type="button" id="zin" aria-label="Zoom in" title="Zoom in">+</button><span id="zlvl">1.0×</span><button type="button" id="zout" aria-label="Zoom out" title="Zoom out">−</button><button type="button" id="zreset" aria-label="Reset view" title="Reset view">⟲</button></div></div>
+    <div class="globe-stage" id="stage"><canvas id="gl" aria-label="Globe with a heatmap of events; drag to rotate"></canvas><div class="zoom" role="group" aria-label="Zoom"><button type="button" id="zin" aria-label="Zoom in" title="Zoom in">+</button><span id="zlvl">1.0×</span><button type="button" id="zout" aria-label="Zoom out" title="Zoom out">−</button><button type="button" id="zreset" aria-label="Re-centre on the events" title="Re-centre on the events">⟲</button></div></div>
     <div class="box-h" style="align-items:center">
       <div class="seg" id="layer">
         <button type="button" data-layer="hybrid" aria-pressed="true">Hybrid</button>
@@ -447,9 +510,9 @@ body.v-method #globe{display:none!important}
     <div class="jump" id="jump"></div>
     <div id="di-legend"></div>
     <div class="dilink" id="di-link" hidden><span>Fires, explosions and sabotage at arms, explosives and drone plants</span><button type="button" class="linkbtn" id="di-open">Defence-industry incidents globe →</button></div>
-    <div class="note">Drag to rotate. Scroll, pinch, double-click or use + and − to zoom. Events dated only to a month are placed on the globe but weigh half. Points are approximate city-level locations. In the hybrid view, tap a region label to jump to its box.</div>
-    <div class="note di-only">Drag to rotate; scroll, pinch or use + and − to zoom. Hover or tap an icon for the incident; tapping also finds its row in the list. Icons at the same place sit side by side. Points are approximate, at town level.</div>
-    <div class="note hs-only">Drag to rotate; scroll, pinch or use + and − to zoom. Click a coloured area or its label to open the detail. Estonia belongs to both EF-02 and HY-01, so the two zones overlap there.</div>
+    <div class="note">The globe stands still, centred on the events of this tab. Drag to rotate; ⟲ re-centres. Scroll, pinch, double-click or use + and − to zoom. Events dated only to a month are placed on the globe but weigh half. Points are approximate city-level locations. In the hybrid view, tap a region label to jump to its box.</div>
+    <div class="note di-only">The globe stands still, centred on the incidents shown. Drag to rotate; ⟲ re-centres; scroll, pinch or use + and − to zoom. Hover or tap an icon for the incident; tapping also finds its row in the list. Icons at the same place sit side by side. Points are approximate, at town level.</div>
+    <div class="note hs-only">The globe stands still, centred on the areas of the register. Drag to rotate; ⟲ re-centres; scroll, pinch or use + and − to zoom. Click a coloured area or its label to open the detail. Estonia belongs to both EF-02 and HY-01, so the two zones overlap there.</div>
   </article>
 
   <div class="foot">
@@ -814,21 +877,39 @@ function drawLabels(center){labelHits=[];if(state.view!=="hybrid"||state.layer==
 function hitLabel(e){var b=canvas.getBoundingClientRect();var x=(e.clientX-b.left)*size/b.width,y=(e.clientY-b.top)*size/b.height;for(var i=labelHits.length-1;i>=0;i--){var h=labelHits[i];if(x>=h[1]&&x<=h[1]+h[3]&&y>=h[2]&&y<=h[2]+h[4])return h[0];}return null;}
 function goRegion(k){if(k.indexOf("hs:")===0){hsSelect(k.slice(3),true);return;}var box=document.getElementById("box-"+k);if(!box)return;box.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});box.classList.remove("flash");void box.offsetWidth;box.classList.add("flash");setTimeout(function(){box.classList.remove("flash");},1700);}
 function renderJump(){var dl0=document.getElementById("di-link");if(dl0)dl0.hidden=state.view!=="hybrid";var j=document.getElementById("jump");j.textContent="";if(state.view!=="hybrid")return;j.appendChild(el("span",{text:"Jump to:"}));Object.keys(REG).forEach(function(k){var b=el("button",{type:"button",text:REG[k][0]});b.addEventListener("click",function(){goRegion(k);});j.appendChild(b);});}
-function loop(){if(!dragging&&!reduce&&state.view!=="defind"&&Date.now()-lastInteract>4000&&!document.hidden){rot[0]+=0.06/zoom;}draw();raf=requestAnimationFrame(loop);}
+function loop(){draw();raf=requestAnimationFrame(loop);}
+/* v62: the globe never turns by itself. Each tab opens centred and zoomed on its own events; the user drags to rotate, ⟲ re-centres. */
+var userMoved=false,fitTok=0;
+function globeFocusPts(){var v=state.view,pts=[];if(v==="method"||v==="sources")return pts;
+  if(v==="defind"){var w=win(TFD[tfOf("globe","6m")]);(state.di||[]).forEach(function(e){if(e.lat!=null&&overlaps(e._r,w)&&dPass(e))pts.push([+e.lon,+e.lat,1]);});}
+  else if(v==="hs"){hsAreas().forEach(function(a){var p=HSANCH[a.area_id];if(p)pts.push([p[0],p[1],1]);else hsCountries(a).forEach(function(c){var g=HS.geo[c];if(g)pts.push(d3.geoCentroid({type:"Feature",geometry:g}).concat([1]));else if(HSPT[c])pts.push([HSPT[c][0],HSPT[c][1],1]);});});}
+  else heatPoints().forEach(function(p){pts.push([+p[0],+p[1],+p[2]||1]);});
+  return pts.filter(function(p){return isFinite(p[0])&&isFinite(p[1]);});}
+function globeTarget(){var pts=globeFocusPts();var def=state.view==="ukraine"?[35,50,2.2]:[28,46,1.6];if(!pts.length)return def;
+  var X=0,Y=0,Z=0,W=0,rad=Math.PI/180;pts.forEach(function(p){var l=p[0]*rad,f=p[1]*rad,w=p[2];X+=w*Math.cos(f)*Math.cos(l);Y+=w*Math.cos(f)*Math.sin(l);Z+=w*Math.sin(f);W+=w;});
+  var n=Math.hypot(X,Y,Z);if(n<1e-6*W)return def;var c=[Math.atan2(Y,X)/rad,Math.asin(Z/n)/rad];
+  var d=pts.map(function(p){return d3.geoDistance(c,[p[0],p[1]]);}).sort(function(a,b){return a-b;});
+  var q=d[Math.min(d.length-1,Math.floor(d.length*0.95))],mx=d[d.length-1];var th=(mx<q*1.5?mx:q)+5*rad;th=Math.max(th,8*rad);
+  var z=th>=Math.PI/2?1:0.86/(0.94*Math.sin(th));return [c[0],Math.max(-75,Math.min(75,c[1])),Math.max(1,Math.min(6,z))];}
+function fitGlobe(animate){if(!proj||!window.d3||state.view==="method"||state.view==="sources")return;var t=globeTarget();var tok=++fitTok;
+  function apply(lon,lat,z){rot=[-lon,-lat,0];zoom=z;var zl=document.getElementById("zlvl");if(zl)zl.textContent=zoom.toFixed(1)+"×";}
+  var from=[-rot[0],-rot[1]],z0=zoom;if(!animate||reduce||(d3.geoDistance(from,[t[0],t[1]])<0.003&&Math.abs(z0-t[2])<0.02)){apply(t[0],t[1],t[2]);return;}
+  var ip=d3.geoInterpolate(from,[t[0],t[1]]),t0=performance.now(),D=700;
+  (function step(now){if(tok!==fitTok)return;var k=Math.min(1,(now-t0)/D),e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;var p=ip(e);apply(p[0],p[1],z0+(t[2]-z0)*e);if(k<1)requestAnimationFrame(step);})(t0);}
 function initGlobe(){if(!setupGlobe()){stage.appendChild(el("div",{cls:"empty",text:"The globe needs the d3 library, which did not load."}));return;}
   var ptrs={},start=null,pinch=null;
-  function setZoom(z){zoom=Math.max(1,Math.min(10,z));lastInteract=Date.now();document.getElementById("zlvl").textContent=zoom.toFixed(1)+"×";}
+  function setZoom(z){fitTok++;userMoved=true;zoom=Math.max(1,Math.min(10,z));lastInteract=Date.now();document.getElementById("zlvl").textContent=zoom.toFixed(1)+"×";}
   function ids(){return Object.keys(ptrs);}
   var tapStart=null;stage.addEventListener("pointerleave",function(){if(hoverLab){hoverLab=null;stage.style.cursor="";}});
   stage.addEventListener("pointerdown",function(e){if(e.target.closest(".zoom"))return;tapStart=ids().length?null:[e.clientX,e.clientY,hitLabel(e)];ptrs[e.pointerId]=[e.clientX,e.clientY];try{stage.setPointerCapture(e.pointerId);}catch(err){}var k=ids();if(k.length===1){dragging=true;pinch=null;start=[e.clientX,e.clientY,rot[0],rot[1]];}else if(k.length===2){var a=ptrs[k[0]],b=ptrs[k[1]];pinch=[Math.hypot(a[0]-b[0],a[1]-b[1]),zoom];dragging=false;}});
-  stage.addEventListener("pointermove",function(e){if(!ptrs[e.pointerId]&&state.view==="defind"&&e.pointerType==="mouse"){var dh=hitDI(e);stage.style.cursor=dh?"pointer":"";if(dh)showTip(e,fmtDate(dh)+" · "+(DCAUSE[dh.cause]||DCAUSE.unclear)[0],dh.title,(dh.company?dh.company+", ":"")+(dh.city?dh.city+", ":"")+dh.country);else hideTip();return;}if(!ptrs[e.pointerId]){if(e.pointerType==="mouse"){var hl=hitLabel(e);if(hl!==hoverLab){hoverLab=hl;stage.style.cursor=hl?"pointer":"";}}return;}if(tapStart&&Math.hypot(e.clientX-tapStart[0],e.clientY-tapStart[1])>6)tapStart=null;ptrs[e.pointerId]=[e.clientX,e.clientY];var k=ids();if(pinch&&k.length>=2){var a=ptrs[k[0]],b=ptrs[k[1]];setZoom(pinch[1]*Math.hypot(a[0]-b[0],a[1]-b[1])/Math.max(10,pinch[0]));return;}if(!dragging)return;var f=180/(proj.scale()*Math.PI);rot[0]=start[2]+(e.clientX-start[0])*f;rot[1]=Math.max(-80,Math.min(80,start[3]-(e.clientY-start[1])*f));lastInteract=Date.now();});
+  stage.addEventListener("pointermove",function(e){if(!ptrs[e.pointerId]&&state.view==="defind"&&e.pointerType==="mouse"){var dh=hitDI(e);stage.style.cursor=dh?"pointer":"";if(dh)showTip(e,fmtDate(dh)+" · "+(DCAUSE[dh.cause]||DCAUSE.unclear)[0],dh.title,(dh.company?dh.company+", ":"")+(dh.city?dh.city+", ":"")+dh.country);else hideTip();return;}if(!ptrs[e.pointerId]){if(e.pointerType==="mouse"){var hl=hitLabel(e);if(hl!==hoverLab){hoverLab=hl;stage.style.cursor=hl?"pointer":"";}}return;}if(tapStart&&Math.hypot(e.clientX-tapStart[0],e.clientY-tapStart[1])>6)tapStart=null;ptrs[e.pointerId]=[e.clientX,e.clientY];var k=ids();if(pinch&&k.length>=2){var a=ptrs[k[0]],b=ptrs[k[1]];setZoom(pinch[1]*Math.hypot(a[0]-b[0],a[1]-b[1])/Math.max(10,pinch[0]));return;}if(!dragging)return;fitTok++;userMoved=true;var f=180/(proj.scale()*Math.PI);rot[0]=start[2]+(e.clientX-start[0])*f;rot[1]=Math.max(-80,Math.min(80,start[3]-(e.clientY-start[1])*f));lastInteract=Date.now();});
   function up(e){if(state.view==="defind"&&e.type==="pointerup"&&tapStart&&ids().length===1){var dt=hitDI(e);if(dt){tapStart=null;delete ptrs[e.pointerId];dragging=false;diFlash(dt);return;}}var hsTap=state.view==="hs"&&e.type==="pointerup"&&tapStart&&ids().length===1&&!tapStart[2]?e:null;if(hsTap){var hb=canvas.getBoundingClientRect();var hx=(e.clientX-hb.left)*size/hb.width,hy=(e.clientY-hb.top)*size/hb.height;var ll=proj.invert([hx,hy]);if(ll&&d3.geoDistance(ll,[-rot[0],-rot[1]])<Math.PI/2){var hit=hsHitTest(ll);if(hit){tapStart=null;delete ptrs[e.pointerId];dragging=false;hsSelect(hit,false);return;}}}var wasTap=e.type==="pointerup"&&tapStart&&ids().length===1&&tapStart[2]&&hitLabel(e)===tapStart[2];var tk=wasTap?tapStart[2]:null;tapStart=null;delete ptrs[e.pointerId];if(tk){dragging=false;goRegion(tk);return;}var k=ids();if(k.length<2)pinch=null;if(!k.length)dragging=false;else if(k.length===1){dragging=true;start=[ptrs[k[0]][0],ptrs[k[0]][1],rot[0],rot[1]];}lastInteract=Date.now();}
   ["pointerup","pointercancel"].forEach(function(t){stage.addEventListener(t,up);});
   stage.addEventListener("wheel",function(e){e.preventDefault();setZoom(zoom*Math.exp(-e.deltaY*0.0015));},{passive:false});
   stage.addEventListener("dblclick",function(e){if(e.target.closest(".zoom")||hitLabel(e))return;setZoom(zoom*1.8);});
   document.getElementById("zin").addEventListener("click",function(){setZoom(zoom*1.5);});
   document.getElementById("zout").addEventListener("click",function(){setZoom(zoom/1.5);});
-  document.getElementById("zreset").addEventListener("click",function(){rot=[state.view==="ukraine"?-35:-28,state.view==="ukraine"?-50:-42,0];setZoom(1);});
+  document.getElementById("zreset").addEventListener("click",function(){userMoved=false;fitGlobe(true);});
   loop();}
 function renderGlobeHead(){var t=document.getElementById("tf-globe");var fresh=tfControl("globe","6m",function(){renderGlobeHead();heatKey="";});t.replaceWith(fresh);fresh.id="tf-globe";
   document.querySelectorAll("#layer button").forEach(function(b){b.setAttribute("aria-pressed",String(b.getAttribute("data-layer")===state.layer));});heatKey="";}
@@ -1300,7 +1381,9 @@ function openBriefPanel(){var p=document.getElementById("bpanel");if(!p.hidden){
   p.appendChild(row);p.hidden=false;var r=document.getElementById("brief-btn").getBoundingClientRect();if(r.right<330){p.style.left="0";p.style.right="auto";}else{p.style.left="";p.style.right="";}var pr=p.getBoundingClientRect(),bw=p.parentNode.getBoundingClientRect(),vw=document.documentElement.clientWidth;if(pr.right>vw-8||pr.left<8){p.style.right="auto";p.style.left=Math.max(8,Math.min(vw-8-pr.width,pr.left))-bw.left+"px";}}
 document.getElementById("brief-btn").addEventListener("click",function(e){e.stopPropagation();openBriefPanel();});
 /* "What's new": shown once per release; the viewer can tick "Don't show again" (kept in this browser only) */
-var WHATSNEW={id:"2026-12-15",date:"15 December 2026",items:[
+var WHATSNEW={id:"2026-12-16s",date:"16 December 2026",items:[
+ ["Sources tab","A new Sources tab lists every outlet, website and report the dashboard uses: key figures, views by source, by area and all articles, filters by area, source type and reliability, a search box, rows that open to show each article, and CSV export."],
+ ["Globes stand still","The globes no longer turn by themselves. Each tab opens centred and zoomed on its own events; drag to rotate, and the ⟲ button re-centres."],
  ["Defence-industry incidents globe","A new link under the Hybrid activity globe opens a globe of fires, explosions and sabotage at weapons and ammunition plants, explosives sites and drone makers since June 2026: an icon for each type of site (factory, bomb, drone), colour by cause, filters that accept several choices, the usual timeframes, source grades and a monthly count."],
  ["Western Balkans on the Horizon Scanning globe","The new Horizon Scanning area WB-01 (Western Balkans, HS-2026-03) is drawn on Serbia, with the faint dashed edge used for low confidence. Bahrain now has its own outline in MENA-01."],
  ["Horizon Scanning forward calendar","The Horizon Scanning tab can show a register's forward calendar: a 90-day timeline with one lane per area, a separate lane for candidate areas, and upcoming events in each area's detail. It appears once a register carries the calendar (expected from HS-2026-03)."],
@@ -1378,7 +1461,85 @@ document.addEventListener("click",function(e){var p=document.getElementById("spa
 document.addEventListener("click",function(e){var p=document.getElementById("bpanel");if(!p.hidden&&!p.contains(e.target))p.hidden=true;});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"){document.getElementById("bpanel").hidden=true;document.getElementById("spanel").hidden=true;document.getElementById("fpanel").hidden=true;}});
 
-function renderAll(){renderBrief();renderJump();if(state.view==="method"){}else if(state.view==="defind"){renderDI();}else if(state.view==="hs"){renderHS();}else if(state.view==="terror"){renderTerror();}else if(state.view==="hybrid"){renderFilters();document.querySelectorAll("#view-hybrid [data-region]").forEach(renderRegion);renderSummary(document.getElementById("box-summary"));renderTrend(document.getElementById("box-trend"));}else{renderRuDrones(document.getElementById("box-rudrones"));renderRuMissiles(document.getElementById("box-rumissiles"));renderUaStrikes(document.getElementById("box-uastrikes"));renderRuClaims(document.getElementById("box-ruclaims"));renderTrendUa(document.getElementById("box-trendua"));}renderGlobeHead();renderStatus();}
+
+/* ---------- v64 Sources tab (source register, MND-S model) ---------- */
+var SR={view:"F",open:{},all:false,wired:false};
+var SRAREA={hybrid:"Hybrid activity",ukraine:"Ukraine war",terror:"Terrorism · Europe",defind:"Defence industry",kd:"Key developments"};
+var SRKIND={ru_night:"Russian night attack",ru_month:"Russian monthly total",ru_period:"Russian period total",ru_claim:"Russian MoD claim",ua_strike:"Ukrainian strike"};
+function srHost(u){try{var h=new URL(u).hostname.toLowerCase();return h.replace(/^www\./,"");}catch(e){return "";}}
+function srClean(n){n=String(n||"").split(";")[0];var v=n.split(/\s+via\s+/i);n=v[v.length-1];n=n.split(/,\s*citing/i)[0].replace(/\s*\([^)]*\)\s*/g," ").trim();return n;}
+function srOrig(n){n=String(n||"");var o=[];var v=n.split(/\s+via\s+/i);if(v.length>1)o.push(v.slice(0,-1).join(" via "));var m=n.match(/\(([^)]*)\)/g);if(m)m.forEach(function(x){o.push(x.slice(1,-1));});var c=n.match(/citing\s+(.*)$/i);if(c)o.push(c[1]);return o.join("; ");}
+function srStrikeText(x){var k=SRKIND[x.kind]||x.kind;if(x.kind==="ua_strike")return k+": "+[x.target,x.place].filter(Boolean).join(", ");
+  if(x.kind==="ru_claim")return k+": "+(x.claimed!=null?x.claimed+" Ukrainian drones downed":"");
+  var l=(+x.droneL||0),m=(+x.ballL||0)+(+x.cruiseL||0)+(+x.missiles||0);if(!l&&x.droneRange)return k+": "+x.droneRange[0]+"–"+x.droneRange[1]+" drones (range)";return k+(x.period?" "+x.period:"")+": "+l+" drones"+(m?", "+m+" missiles":"")+" launched";}
+function srEntries(){var E=[];function add(a,e,txt){var u=safeUrl(e.url);if(!u)return;E.push({area:a,url:u,host:srHost(u),src:e.source||"",date:e.date||"",txt:txt||"",rel:e.rel||"",st:e.stype||"",note:e.note||""});}
+  state.events.forEach(function(e){if(e.domain==="terror-link")return;add("hybrid",e,e.title);});
+  (state.terror||[]).forEach(function(e){add("terror",e,e.title);});
+  (state.di||[]).forEach(function(e){add("defind",e,e.title);});
+  state.strikes.forEach(function(x){add("ukraine",x,srStrikeText(x));});
+  var b=state.brief;if(b&&typeof b==="object")["hybrid","ukraine","terror"].forEach(function(k){(Array.isArray(b[k])?b[k]:[]).forEach(function(it){(it.sources||[]).forEach(function(sc){var u=safeUrl(sc&&sc.url);if(!u)return;E.push({area:"kd",url:u,host:srHost(u),src:sc.name||"",date:String(it.added||"").slice(0,10),txt:(SRAREA[k]||k)+" · "+(it.title||""),rel:"",st:"",note:""});});});});
+  return E;}
+function srMode(arr){var c={},b="",n=0;arr.forEach(function(x){if(!x)return;c[x]=(c[x]||0)+1;if(c[x]>n){n=c[x];b=x;}});return b;}
+function srSources(E){var by={};E.forEach(function(e){var k=e.host||e.url;(by[k]=by[k]||[]).push(e);});var S={};
+  Object.keys(by).forEach(function(k){var r=by[k];var nm=srMode(r.filter(function(e){return e.area!=="kd";}).map(function(e){return srClean(e.src);}))||srMode(r.map(function(e){return srClean(e.src);}))||k;
+    S[k]={id:k,name:nm,host:k,rel:srMode(r.map(function(e){return e.rel;}))||"n.e.",st:srMode(r.map(function(e){return e.st;}))||"",n:r.length};});return S;}
+function srRel(r){var c=r&&r!=="n.e."?r:"n.e.";var b=el("span",{cls:"sr-rel r"+(c==="n.e."?"N":c),text:c});b.title=c==="n.e."?"not evaluated":c+": "+(RELT[c]||"");return b;}
+function srArea(a){return el("span",{cls:"sr-ar sr-"+a,text:SRAREA[a]||a});}
+function srFill(sel,opts,keep){var v=sel.value;sel.length=1;opts.forEach(function(o){var op=el("option",{text:o[1]});op.value=o[0];sel.appendChild(op);});sel.value=v;}
+function renderSources(){var box=document.getElementById("box-sources");if(!box)return;
+  var m=state.meta;document.getElementById("sr-upd").textContent=m&&m.lastRefresh?romeTime(m.lastRefresh)+" (Rome)":"—";
+  var E=srEntries(),S=srSources(E);
+  srFill(document.getElementById("sr-area"),Object.keys(SRAREA).map(function(k){return [k,SRAREA[k]];}));
+  srFill(document.getElementById("sr-type"),Object.keys(STYPE).map(function(k){return [k,STYPE[k]];}).concat([["none","Not evaluated"]]));
+  srFill(document.getElementById("sr-rel"),["A","B","C","D","E","F"].map(function(k){return [k,k+" · "+RELT[k]];}).concat([["n.e.","n.e. · not evaluated"]]));
+  if(!SR.wired){SR.wired=true;["sr-area","sr-type","sr-rel","sr-q"].forEach(function(id){document.getElementById(id).addEventListener("input",renderSources);});
+    document.querySelectorAll("[data-srv]").forEach(function(b){b.addEventListener("click",function(){SR.view=b.getAttribute("data-srv");document.querySelectorAll("[data-srv]").forEach(function(x){x.setAttribute("aria-pressed",String(x===b));});renderSources();});});
+    document.getElementById("sr-x").addEventListener("click",function(){SR.all=!SR.all;if(!SR.all)SR.open={};this.textContent=SR.all?"Collapse all":"Expand all";renderSources();});
+    document.getElementById("sr-csv").addEventListener("click",function(){srCsv(this);});
+    var lg=document.getElementById("sr-legend");lg.appendChild(el("span",{cls:"lt",text:"Reliability (NATO scale):"}));["A","B","C","D","E","F","n.e."].forEach(function(k){var w=el("span");w.appendChild(srRel(k));w.appendChild(document.createTextNode(" "+(k==="n.e."?"not evaluated":RELT[k])));lg.appendChild(w);});
+    lg.appendChild(el("span",{cls:"lt",text:"Areas:"}));Object.keys(SRAREA).forEach(function(k){lg.appendChild(srArea(k));});}
+  var fa=document.getElementById("sr-area").value,ft=document.getElementById("sr-type").value,fr=document.getElementById("sr-rel").value,q=document.getElementById("sr-q").value.trim().toLowerCase();
+  var L=E.filter(function(e){var f=S[e.host||e.url];if(fa&&e.area!==fa)return false;if(ft&&(ft==="none"?f.st:f.st!==ft))return false;if(fr&&f.rel!==fr)return false;
+    if(q&&(f.name+" "+f.host+" "+e.src+" "+e.txt+" "+e.url+" "+(SRAREA[e.area]||"")).toLowerCase().indexOf(q)<0)return false;return true;});
+  SR.list=L;SR.S=S;
+  /* key figures */
+  var K=document.getElementById("sr-kpis");K.textContent="";var ids={};L.forEach(function(e){ids[e.host||e.url]=1;});var idl=Object.keys(ids);
+  var urls={};L.forEach(function(e){urls[e.url]=1;});var ent={};L.forEach(function(e){ent[e.area+"|"+e.date+"|"+e.txt]=1;});
+  function kpi(v,l,extra){var d=el("div",{cls:"sr-kpi"});d.appendChild(el("b",{text:v}));d.appendChild(el("small",{text:l}));if(extra)d.appendChild(extra);K.appendChild(d);}
+  kpi(String(idl.length),"sources (outlets, websites, reports)");kpi(String(Object.keys(urls).length),"articles and pages cited");kpi(String(Object.keys(ent).length),"dashboard entries covered");
+  var tc={};idl.forEach(function(i){var t=S[i].st||"none";tc[t]=(tc[t]||0)+1;});
+  kpi(["official","media","thinktank","secondary"].map(function(k){return tc[k]||0;}).join(" · ")+(tc.none?" · "+tc.none:""),"official · media · think tank · secondary"+(tc.none?" · n.e.":""));
+  var rc={};idl.forEach(function(i){var r=S[i].rel;rc[r]=(rc[r]||0)+1;});var RK=["A","B","C","D","E","F","n.e."];
+  var bar=el("div",{cls:"sr-dist"});RK.forEach(function(k){if(!rc[k])return;var sp=el("span",{cls:"r"+(k==="n.e."?"N":k)});sp.style.width=(rc[k]/(idl.length||1)*100)+"%";sp.title=k+": "+rc[k];bar.appendChild(sp);});
+  var dk=el("div",{cls:"sr-kpi sr-kpi-w"});dk.appendChild(el("small",{text:"source reliability"}));dk.appendChild(bar);dk.appendChild(el("small",{text:RK.filter(function(k){return rc[k];}).map(function(k){return k+": "+rc[k];}).join(" · ")}));K.appendChild(dk);
+  /* tables */
+  var out=document.getElementById("sr-out");out.textContent="";
+  function artTable(rows,showSrc){var t=el("table",{cls:"sr-t sr-at"});var th=el("tr");(showSrc?["Source"]:[]).concat(["Area","Date","Dashboard entry","Original source","Grade","Link"]).forEach(function(h){th.appendChild(el("th",{text:h}));});t.appendChild(el("thead",null,[th]));var tb=el("tbody");
+    rows.slice().sort(function(a,b){return (b.date||"").localeCompare(a.date||"");}).forEach(function(e){var tr=el("tr");if(showSrc){var c=el("td");c.appendChild(el("b",{text:S[e.host||e.url].name}));c.appendChild(el("div",{cls:"sr-dom",text:e.host}));tr.appendChild(c);}
+      var ca=el("td");ca.appendChild(srArea(e.area));tr.appendChild(ca);tr.appendChild(el("td",{cls:"sr-nw",text:e.date||"—"}));tr.appendChild(el("td",{text:e.txt}));tr.appendChild(el("td",{cls:"sr-dom",text:srOrig(e.src)||"—"}));
+      var cg=el("td");cg.appendChild(srRel(e.rel||"n.e."));if(e.st)cg.appendChild(el("div",{cls:"sr-dom",text:STYPE[e.st]||e.st}));tr.appendChild(cg);
+      var cl=el("td");var a=el("a",{href:e.url,target:"_blank",rel:"noopener noreferrer",text:"Open ↗"});a.title=e.url;cl.appendChild(a);tr.appendChild(cl);tb.appendChild(tr);});t.appendChild(tb);return t;}
+  function srcTable(rows,key){var by={};rows.forEach(function(e){var k=e.host||e.url;(by[k]=by[k]||[]).push(e);});var ks=Object.keys(by).sort(function(x,y){return by[y].length-by[x].length||S[x].name.localeCompare(S[y].name);});
+    var w=el("div",{cls:"sr-wrap"});var t=el("table",{cls:"sr-t"});var th=el("tr");["Source","Usual info type","Reliab.","Areas","Entries"].forEach(function(h,i){th.appendChild(el("th",{cls:i===4?"sr-num":"",text:h}));});t.appendChild(el("thead",null,[th]));var tb=el("tbody");
+    ks.forEach(function(k){var f=S[k],r=by[k],ok=key+"|"+k,isO=SR.all||SR.open[ok];var tr=el("tr",{cls:"sr-src"+(isO?" open":"")});tr.tabIndex=0;tr.setAttribute("aria-expanded",String(!!isO));
+      var c=el("td");c.appendChild(el("b",{text:f.name}));c.appendChild(el("div",{cls:"sr-dom",text:f.host}));tr.appendChild(c);tr.appendChild(el("td",{text:f.st?STYPE[f.st]||f.st:"—"}));var cr=el("td");cr.appendChild(srRel(f.rel));tr.appendChild(cr);
+      var ca=el("td");var ar={};r.forEach(function(e){ar[e.area]=1;});Object.keys(SRAREA).forEach(function(a){if(ar[a])ca.appendChild(srArea(a));});tr.appendChild(ca);tr.appendChild(el("td",{cls:"sr-num",text:String(r.length)}));
+      var dt=el("tr",{cls:"sr-det"});dt.hidden=!isO;var dc=el("td");dc.setAttribute("colspan","5");dt.appendChild(dc);if(isO)dc.appendChild(artTable(r,false));
+      function tog(){SR.open[ok]=!SR.open[ok];var o=SR.all||SR.open[ok];tr.classList.toggle("open",!!o);tr.setAttribute("aria-expanded",String(!!o));dt.hidden=!o;if(o&&!dc.firstChild)dc.appendChild(artTable(r,false));}
+      tr.addEventListener("click",tog);tr.addEventListener("keydown",function(ev){if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();tog();}});tb.appendChild(tr);tb.appendChild(dt);});
+    t.appendChild(tb);w.appendChild(t);return w;}
+  function sect(title,rows,key){var h=el("h3",{cls:"sr-h"});h.appendChild(el("span",{text:title}));var n={};rows.forEach(function(e){n[e.host||e.url]=1;});h.appendChild(el("small",{text:Object.keys(n).length+" sources · "+rows.length+" entries"}));out.appendChild(h);out.appendChild(srcTable(rows,key));}
+  if(!L.length){out.appendChild(el("div",{cls:"sr-empty",text:"No source matches these filters."}));return;}
+  if(SR.view==="F"){[["official","Official information (governments, armed forces, police, courts) and the outlets carrying it"],["thinktank","Think tanks and research"],["media","Media reporting"],["secondary","Secondary sources"],["","Not evaluated (Key developments links)"]].forEach(function(g){var rows=L.filter(function(e){return (S[e.host||e.url].st||"")===g[0];});if(rows.length)sect(g[1],rows,"F"+g[0]);});}
+  else if(SR.view==="A"){Object.keys(SRAREA).forEach(function(a){var rows=L.filter(function(e){return e.area===a;});if(rows.length)sect(SRAREA[a],rows,"A"+a);});}
+  else{var h=el("h3",{cls:"sr-h"});h.appendChild(el("span",{text:"All articles and pages"}));h.appendChild(el("small",{text:L.length+" entries"}));out.appendChild(h);var w=el("div",{cls:"sr-wrap"});w.appendChild(artTable(L,true));out.appendChild(w);}}
+function srCsv(btn){var L=SR.list||[],S=SR.S||{};if(!L.length){toast("No source matches the filters.");return;}var sep=state.sep||",";
+  var lines=[["source","domain","source_type","source_reliability","area","date","dashboard_entry","original_source","entry_reliability","url"].join(sep)];
+  L.forEach(function(e){var f=S[e.host||e.url];lines.push([f.name,f.host,STYPE[f.st]||f.st||"n.e.",f.rel,SRAREA[e.area],e.date,e.txt,srOrig(e.src),e.rel||"n.e.",e.url].map(csvCell).join(sep));});
+  var data="﻿"+lines.join("\r\n")+"\r\n";var d=new Date();var name="hybrid-sources-"+d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")+".csv";
+  if(!dl){try{var u=URL.createObjectURL(new Blob([data],{type:"text/csv;charset=utf-8"}));var a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},4000);toast("Saved "+name+".");}catch(e){toast("Export failed in this browser.");}return;}
+  btn.disabled=true;dl.save({filename:name,data:new Blob([data],{type:"text/csv;charset=utf-8"})}).then(function(){toast("Saved "+name+" ("+L.length+" rows).");}).catch(function(err){var c=err&&err.code;toast(c==="declined"?"Export cancelled.":"Export is not available here.");}).finally(function(){btn.disabled=false;});}
+function renderAll(){renderBrief();renderJump();if(state.view==="method"){}else if(state.view==="sources"){renderSources();}else if(state.view==="defind"){renderDI();}else if(state.view==="hs"){renderHS();}else if(state.view==="terror"){renderTerror();}else if(state.view==="hybrid"){renderFilters();document.querySelectorAll("#view-hybrid [data-region]").forEach(renderRegion);renderSummary(document.getElementById("box-summary"));renderTrend(document.getElementById("box-trend"));}else{renderRuDrones(document.getElementById("box-rudrones"));renderRuMissiles(document.getElementById("box-rumissiles"));renderUaStrikes(document.getElementById("box-uastrikes"));renderRuClaims(document.getElementById("box-ruclaims"));renderTrendUa(document.getElementById("box-trendua"));}renderGlobeHead();renderStatus();if(!userMoved&&proj)fitGlobe(true);}
 
 
 
@@ -1484,7 +1645,7 @@ function renderDI(){var dg=document.getElementById("di-legend");if(dg){dg.textCo
   var mx=1;var data=rows.map(function(r){var a=ms.map(function(m){return state.di.filter(function(e){return (e.date||"").slice(0,7)===m&&r[1](e);}).length;});mx=Math.max.apply(null,a.concat([mx]));return a;});
   rows.forEach(function(r,ri){g.appendChild(el("span",{cls:"tl"+(ri===0?" tot":""),text:r[0]}));data[ri].forEach(function(v,i){var c=el("span",{cls:"tc"+(fr[i]<1?" part":"")+(v?"":" zero")});c.appendChild(el("span",{text:String(v)}));var b=el("i");b.style.height=Math.max(1,Math.round(v/mx*30))+"px";if(v)b.style.background=fr[i]<1?"repeating-linear-gradient(45deg,var(--accent) 0 3px,transparent 3px 5px)":"var(--accent)";c.appendChild(b);g.appendChild(c);});});
   bt.appendChild(g);bt.appendChild(el("div",{cls:"note",text:"Collected from open sources (prosecutors, police, intelligence services and ministers as reported, wire agencies, defence media and the incident lists compiled after the Barič blast in December 2026). Accidents are kept because the cause of many blasts is only established months later; a case moves to sabotage only when investigators or officials say so. Counts are what was collected, too few months for a trend direction."}));}
-document.getElementById("di-open").addEventListener("click",function(){rot=[-14,-49,0];zoom=2.4;document.getElementById("zlvl").textContent=zoom.toFixed(1)+"×";setView("defind");window.scrollTo({top:0,behavior:reduce?"auto":"smooth"});});
+document.getElementById("di-open").addEventListener("click",function(){setView("defind");window.scrollTo({top:0,behavior:reduce?"auto":"smooth"});});
 
 /* ---------- HS Assessment (Horizon Scanning registers, schema v1.0) ---------- */
 var HS={index:[],regs:{},cur:null,sel:null,geo:{}};try{HS.geo=JSON.parse(document.getElementById("hs-geo").textContent);}catch(e){}
@@ -1637,9 +1798,9 @@ function renderHS(){var R=hsReg();var head=document.getElementById("hs-head"),ls
     var w=el("div",{style:"overflow-x:auto"});w.appendChild(t);sec("Confirmed facts ("+F.length+")",w);det.appendChild(el("div",{cls:"note",text:"Source tier: 1 = best, 3 = weakest."}));}
   if(state.view==="hs"&&proj)draw();}
 function placeGlobe(){var g=document.getElementById("globe");if(state.view==="defind"){var dh=document.getElementById("view-defind");if(g.parentNode!==dh)dh.appendChild(g);}else if(state.view==="hs"){var hh=document.getElementById("view-hs");if(g.parentNode!==hh)hh.appendChild(g);}else if(state.view==="terror"){var th=document.getElementById("view-terror");if(g.parentNode!==th)th.appendChild(g);}else if(state.view==="hybrid"){var mc=document.getElementById("midcol");if(mc.firstChild!==g)mc.insertBefore(g,mc.firstChild);}else{var host=document.getElementById("view-ukraine");if(g.parentNode!==host)host.appendChild(g);}}
-function setView(v,fromHash){if(v==="hs"&&!HS.cur)v="hybrid";state.view=v;document.getElementById("view-hybrid").hidden=v!=="hybrid";document.getElementById("view-ukraine").hidden=v!=="ukraine";document.getElementById("view-hs").hidden=v!=="hs";document.getElementById("view-terror").hidden=v!=="terror";document.getElementById("view-method").hidden=v!=="method";document.getElementById("view-defind").hidden=v!=="defind";document.body.classList.toggle("v-defind",v==="defind");document.body.classList.toggle("v-method",v==="method");document.body.classList.toggle("v-hs",v==="hs");document.body.classList.toggle("v-terror",v==="terror");document.querySelectorAll(".tabs button").forEach(function(b){b.setAttribute("aria-selected",String(b.getAttribute("data-view")===(v==="defind"?"hybrid":v)));});state.layer=v==="defind"?"defind":v==="hybrid"?"hybrid":v==="hs"?"hs":v==="terror"?"terror":"war";document.getElementById("globe-sub").textContent=v==="defind"?"Icon = type of site (factory, bomb, drone), colour = cause. Hover or tap an icon.":v==="hs"?"HS areas: colour = change against the previous register, fill strength = confidence. Click an area.":v==="terror"?"Heat = terrorism incidents nearby (attacks weigh more than arrests)":v==="hybrid"?"Heat = number of dated hybrid events nearby":"Heat = strikes and attack volume (Russian strikes weighted by drones launched)";document.getElementById("globe-title").textContent=v==="defind"?"Incidents at defence-industry sites":v==="hs"?"HS crisis areas":"Where activity concentrates";placeGlobe();if(!fromHash){try{history.replaceState(null,"","#"+v);}catch(e){location.hash=v;}}renderAll();setTimeout(function(){if(setupGlobe())draw();},0);}
+function setView(v,fromHash){if(v==="hs"&&!HS.cur)v="hybrid";state.view=v;document.getElementById("view-hybrid").hidden=v!=="hybrid";document.getElementById("view-ukraine").hidden=v!=="ukraine";document.getElementById("view-hs").hidden=v!=="hs";document.getElementById("view-terror").hidden=v!=="terror";document.getElementById("view-method").hidden=v!=="method";document.getElementById("view-sources").hidden=v!=="sources";document.body.classList.toggle("v-sources",v==="sources");document.getElementById("view-defind").hidden=v!=="defind";document.body.classList.toggle("v-defind",v==="defind");document.body.classList.toggle("v-method",v==="method");document.body.classList.toggle("v-hs",v==="hs");document.body.classList.toggle("v-terror",v==="terror");document.querySelectorAll(".tabs button").forEach(function(b){b.setAttribute("aria-selected",String(b.getAttribute("data-view")===(v==="defind"?"hybrid":v)));});state.layer=v==="defind"?"defind":v==="hybrid"?"hybrid":v==="hs"?"hs":v==="terror"?"terror":"war";document.getElementById("globe-sub").textContent=v==="defind"?"Icon = type of site (factory, bomb, drone), colour = cause. Hover or tap an icon.":v==="hs"?"HS areas: colour = change against the previous register, fill strength = confidence. Click an area.":v==="terror"?"Heat = terrorism incidents nearby (attacks weigh more than arrests)":v==="hybrid"?"Heat = number of dated hybrid events nearby":"Heat = strikes and attack volume (Russian strikes weighted by drones launched)";document.getElementById("globe-title").textContent=v==="defind"?"Incidents at defence-industry sites":v==="hs"?"HS crisis areas":"Where activity concentrates";placeGlobe();if(!fromHash){try{history.replaceState(null,"","#"+v);}catch(e){location.hash=v;}}userMoved=false;renderAll();setTimeout(function(){if(setupGlobe()){fitGlobe(false);draw();}},0);}
 document.querySelectorAll(".tabs button").forEach(function(b){b.addEventListener("click",function(){setView(b.getAttribute("data-view"));});});
-window.addEventListener("hashchange",function(){var h=location.hash.slice(1);if(h==="hybrid"||h==="ukraine"||h==="terror"||h==="method"||h==="defind"||(h==="hs"&&HS.cur))setView(h,true);});
+window.addEventListener("hashchange",function(){var h=location.hash.slice(1);if(h==="hybrid"||h==="ukraine"||h==="terror"||h==="method"||h==="sources"||h==="defind"||(h==="hs"&&HS.cur))setView(h,true);});
 var rt=0;window.addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(function(){setupGlobe();renderAll();},150);});
 
 function renderStatus(){var m=state.meta;document.getElementById("last").textContent=m&&m.lastRefresh?romeTime(m.lastRefresh)+" (Rome)":"—";var sc=document.getElementById("sched");sc.textContent="";var on=m&&(m.schedule==="active"||m.schedule==="workdays_0630");var dot=el("span",{cls:"dot"+(on?" on":"")});sc.appendChild(dot);var nx=nextSlot();sc.appendChild(document.createTextNode(on?"Next update "+(nx?romeDay(nx):"06:30")+" (Rome) · workdays":(m&&m.schedule==="on_request"?"Data updated on request":"Scheduled updates not active")));
@@ -1653,7 +1814,7 @@ function readAll(){if(!db)return Promise.reject(new Error("no db"));return Promi
 var refreshBtn=document.getElementById("refresh");
 refreshBtn.addEventListener("click",function(){if(!db){refreshBtn.classList.add("spin");loadStatic(true).finally(function(){refreshBtn.classList.remove("spin");});return;}refreshBtn.classList.add("spin");refreshBtn.disabled=true;readAll().then(function(){toast("Reloaded "+state.events.length+" events and "+state.strikes.length+" strike records.");}).catch(function(){toast("Could not reach the data store. Try again in a moment.");}).finally(function(){refreshBtn.classList.remove("spin");refreshBtn.disabled=false;});});
 
-loadHS();var h0=location.hash.slice(1);setView(h0==="ukraine"?"ukraine":h0==="defind"?"defind":h0==="terror"?"terror":h0==="method"?"method":h0==="hs"&&HS.cur?"hs":"hybrid",true);initGlobe();
+loadHS();var h0=location.hash.slice(1);setView(h0==="ukraine"?"ukraine":h0==="defind"?"defind":h0==="terror"?"terror":h0==="method"?"method":h0==="sources"?"sources":h0==="hs"&&HS.cur?"hs":"hybrid",true);initGlobe();
 if(window.claude&&window.claude.use){window.claude.use("downloads").then(function(d){dl=d;}).catch(function(){});}
 if(window.__PREVIEW__){var P=window.__PREVIEW__;ingest(P.events,P.strikes,P.meta);}
 else if(window.claude&&window.claude.use){var timer=setTimeout(function(){if(!state.loaded)showLoadError();},10000);
