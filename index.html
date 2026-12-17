@@ -248,6 +248,7 @@ button.hsc-ln:hover b{color:var(--accent)}
 .wn li b{display:block;color:var(--fg)}
 .wn li span{color:var(--muted)}
 .wn-f{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;flex-wrap:wrap}
+.wn.rc{max-width:520px}.wn .rc-p{font-size:14px;line-height:1.55;margin:0 0 10px;color:var(--fg)}.wn .rc-wn{font-size:12.5px;margin-top:2px}
 .wn-f label{font-size:13px;color:var(--muted);display:flex;gap:8px;align-items:center;cursor:pointer}
 .wn-x{position:sticky;top:0;float:right;background:none;border:0;color:var(--muted);font-size:22px;line-height:1;cursor:pointer;padding:0 2px}
 .wn-link{font-size:12px}
@@ -371,7 +372,7 @@ body.v-sources #globe{display:none!important}
     <div class="status">
       <span>Last collection <b id="last">—</b></span>
       <span id="sched"><span class="dot"></span>Updates workdays 06:30 (Rome)</span>
-      <button type="button" class="linkbtn wn-link" id="wn-open">What's new</button>
+      <button type="button" class="linkbtn wn-link" id="wn-open" title="Short summary of the latest update">Daily recap</button>
       <span class="bwrap"><button class="btn" id="find-btn" type="button" title="Check whether an event is already in the dashboard" aria-haspopup="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5l3.5 3.5"/></svg>Search</button><div class="bpanel spanel fpanel" id="fpanel" hidden></div></span>
       <button class="btn" id="refresh" type="button" title="Reload the latest collected data">
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9"/><path d="M13.5 2.5v3h-3"/></svg>Refresh
@@ -484,7 +485,8 @@ body.v-sources #globe{display:none!important}
           <p>The <b>Briefing</b> button builds a PowerPoint and a Word report, for the last 7 or 30 days, either of the tab you are on or of all areas at once (<b>All areas</b>: hybrid activity, Ukraine deep strikes, terrorism in Europe and the current Horizon Scanning register, with its human-in-the-loop note), and with a short trend analysis and 30-day outlook in the executive summary and at the end of each section (the trend is computed from the data; the outlook is written from qualified sources or, where there are none, inferred from the data and the historical trend, and is reviewed every week), from the same data and with the same marks and trend rules as the dashboard.</p>
           <p><b>Map numbers</b>: every numbered point on a briefing map has its row in the event table that follows (long tables continue on extra slides); the build checks that no number is missing.</p>
           <p><b>State actors in the briefings</b>: the hybrid section gives the split by state actor (Russia or its proxies, Iran, China) in the summary figures and adds an "Iran and China" slide and subsection with the events, their numbers on the map, monthly counts since June and a separate 30-day outlook. Iranian and Chinese activity is collected from 3 December 2026 with a back-fill to June, so no trend is computed for it yet.</p>
-          <p><b>What's new</b>: a short window lists the new features after each release; tick "Don't show this again" to hide it (remembered in your browser only). Reopen it from "What's new" in the header.</p>
+          <p><b>Daily recap</b>: when you open the dashboard, a short window gives the recap of the latest update (what is new in hybrid activity, Ukraine, terrorism and defence industry), written by each workday run. Tick "Don't show again" to hide it until the next update brings a new recap (remembered in your browser only). Reopen it from "Daily recap" in the header.</p>
+          <p><b>What's new</b>: the list of new dashboard features after each release no longer opens by itself. <button type="button" class="linkbtn" id="wn-method">Open the list of new features</button>; it is also linked at the foot of the daily recap.</p>
           <p><b>Search</b>: checks whether an event is already in, across all tabs and dates, by words, place, source or a pasted link (same link, or enough of its words in a record). The Submit link panel runs the same check while you paste a link.</p>
           <p><b>Submit link</b> (claude.ai version only, for the owner): paste a link to an event or to a source worth following, with an area and an optional note. Each workday run reads the queue, checks the item against other sources, grades it A–F like any other source and adds it if it fits the scope; the link is then marked Added, Already in or Not added, with a one-line reason. A reliable new source is added to the sources searched in the daily runs.</p>
           <p>Maps place hybrid events, Ukrainian strikes in Russia and terrorism incidents at city level, coloured by type of target (or stage, for terrorism), with numbers that match the table rows; Russian strikes on Ukraine are not mapped, because nightly reports give regions, not points. A weekly briefing for the previous Monday to Sunday is also produced every Monday.</p></section>
@@ -934,7 +936,7 @@ document.querySelectorAll("#layer button").forEach(function(b){b.addEventListene
 
 /* ---------- views ---------- */
 window.kdIsNew=function(it,b){if(!b||!b.lastRun)return null;if(!it||!it.added)return false;var a=Date.parse(it.added),r=Date.parse(b.lastRun);if(isNaN(a)||isNaN(r))return false;return r-a<6*3600e3;};
-function renderBrief(){var box=document.getElementById("brief-"+state.view);if(!box)return;box.textContent="";var b=state.brief;var asof=b&&b.updated?romeTime(b.updated):null;var itemsK=b&&Array.isArray(b[state.view])?b[state.view].slice(0,6):[];var lr=b&&b.lastRun?b.lastRun:null;var nNew=lr?itemsK.filter(function(it){return window.kdIsNew(it,b);}).length:0;var ncT=lr?(itemsK.length&&!nNew?romeTime(lr):null):(b&&b.noChange&&b.noChange[state.view]?romeTime(b.noChange[state.view]):null);
+function renderBrief(){try{maybeRecap();}catch(e){}var box=document.getElementById("brief-"+state.view);if(!box)return;box.textContent="";var b=state.brief;var asof=b&&b.updated?romeTime(b.updated):null;var itemsK=b&&Array.isArray(b[state.view])?b[state.view].slice(0,6):[];var lr=b&&b.lastRun?b.lastRun:null;var nNew=lr?itemsK.filter(function(it){return window.kdIsNew(it,b);}).length:0;var ncT=lr?(itemsK.length&&!nNew?romeTime(lr):null):(b&&b.noChange&&b.noChange[state.view]?romeTime(b.noChange[state.view]):null);
   box.appendChild(el("div",{cls:"box-h"},[el("div",null,[el("h2",{text:"Key developments"},ncT?[el("span",{cls:"nochg",text:"NO CHANGE",title:"No new key development found in the update of "+ncT+" (Rome); the items below are the previous ones"})]:null),el("div",{cls:"sub",text:(state.view==="hybrid"?"Hybrid activity":state.view==="terror"?"Terrorism in Europe":"Ukraine war")+(lr?" · checked "+romeTime(lr)+" (Rome) · "+(nNew?nNew+" new, "+(itemsK.length-nNew)+" unchanged":"no new development"):(ncT?" · checked "+ncT+", no new development":"")+(asof?" · "+(ncT?"last written ":"as of ")+asof+" (Rome)":""))+" · written by Claude from the sources linked"})])]));
   var items=b&&Array.isArray(b[state.view])?b[state.view]:[];if(!items.length){box.appendChild(el("div",{cls:"empty",text:b?"No summary written for this view yet.":"Loading the summary…"}));return;}
   var ol=el("ol",{cls:"kd"});items.slice(0,6).forEach(function(it,i){var src=el("div",{cls:"src"});(it.sources||[]).forEach(function(sx){src.appendChild(linkOrText(sx.name,sx.url));});ol.appendChild(el("li",null,[el("span",{cls:"n",text:String(i+1)}),el("div",null,[el("h3",{text:it.title||""},window.kdIsNew(it,b)===false?[el("span",{cls:"nochg",text:"NO CHANGE",title:"Not changed in the update of "+romeTime(b.lastRun)+" (Rome)"})]:null),el("p",{text:it.text||""}),src])]));});box.appendChild(ol);}
@@ -1398,7 +1400,8 @@ function openBriefPanel(){var p=document.getElementById("bpanel");if(!p.hidden){
   p.appendChild(row);p.hidden=false;var r=document.getElementById("brief-btn").getBoundingClientRect();if(r.right<330){p.style.left="0";p.style.right="auto";}else{p.style.left="";p.style.right="";}var pr=p.getBoundingClientRect(),bw=p.parentNode.getBoundingClientRect(),vw=document.documentElement.clientWidth;if(pr.right>vw-8||pr.left<8){p.style.right="auto";p.style.left=Math.max(8,Math.min(vw-8-pr.width,pr.left))-bw.left+"px";}}
 document.getElementById("brief-btn").addEventListener("click",function(e){e.stopPropagation();openBriefPanel();});
 /* "What's new": shown once per release; the viewer can tick "Don't show again" (kept in this browser only) */
-var WHATSNEW={id:"2026-12-16t",date:"16 December 2026",items:[
+var WHATSNEW={id:"2026-12-17r",date:"17 December 2026",items:[
+ ["Daily recap on opening","The dashboard now opens with a short recap of the latest update instead of this list. Tick Don't show again to hide it until the next update; reopen it from Daily recap in the header. This list of new features is in the Method tab and at the foot of the recap."],
  ["Sources: clearer type and reliability","In the Sources tab the source types and the A–F reliability grades are now two labelled tables: each row shows the label, what it means, a bar, the number of sources and the share. Click a row to filter the list. The Method tab now also explains grades A, E and F and why they are not used."],
  ["Sources tab","A new Sources tab lists every outlet, website and report the dashboard uses: key figures, views by source, by area and all articles, filters by area, source type and reliability, a search box, rows that open to show each article, and CSV export."],
  ["Globes stand still","The globes no longer turn by themselves. Each tab opens centred and zoomed on its own events; drag to rotate, and the ⟲ button re-centres."],
@@ -1424,8 +1427,28 @@ function showWhatsNew(){if(document.getElementById("wn-back"))return;var back=el
   function close(){try{if(cb.checked)localStorage.setItem("htm-wn",WHATSNEW.id);else localStorage.removeItem("htm-wn");}catch(e){}back.remove();document.removeEventListener("keydown",esc);}
   function esc(e){if(e.key==="Escape")close();}
   x.addEventListener("click",close);ok.addEventListener("click",close);back.addEventListener("click",function(e){if(e.target===back)close();});document.addEventListener("keydown",esc);setTimeout(function(){ok.focus();},30);}
-document.getElementById("wn-open").addEventListener("click",function(e){e.stopPropagation();showWhatsNew();});
-(function(){var force=/[?&]wn=1/.test(location.search);if(force||(!navigator.webdriver&&!wnSeen()))setTimeout(showWhatsNew,900);})();
+document.getElementById("wn-method").addEventListener("click",function(e){e.stopPropagation();showWhatsNew();});
+/* v66 daily recap: text written by each workday run in meta/brief.recap {date,en,it,at}; replaces the automatic What's new window.
+   "Don't show again" hides it until a recap with another date arrives (kept in this browser only). */
+function recapOf(){var r=state.brief&&state.brief.recap;return r&&r.en?r:null;}
+function recapId(r){return String(r.date||r.at||"")+"|"+String(r.en).length;}
+function recapSeen(r){try{return localStorage.getItem("htm-recap")===recapId(r);}catch(e){return false;}}
+function recapDate(r){var d=r.date?new Date(r.date+"T12:00:00Z"):(r.at?new Date(r.at):null);if(!d||isNaN(d))return "";return new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Rome",weekday:"long",day:"numeric",month:"long",year:"numeric"}).format(d);}
+function showRecap(){var r=recapOf();if(!r){showWhatsNew();return;}if(document.getElementById("wn-back"))return;
+  var back=el("div",{cls:"wn-back",id:"wn-back",role:"dialog","aria-modal":"true","aria-labelledby":"wn-h"});var box=el("div",{cls:"wn rc"});
+  var x=el("button",{type:"button",cls:"wn-x","aria-label":"Close",text:"×"});box.appendChild(x);box.appendChild(el("h2",{id:"wn-h",text:"Daily recap"}));
+  box.appendChild(el("div",{cls:"wn-d",text:"Update of "+recapDate(r)+(r.at?" · "+romeTime(r.at)+" (Rome)":"")}));
+  String(r.en).split(/\n+/).filter(function(t){return t.trim();}).forEach(function(t){box.appendChild(el("p",{cls:"rc-p",text:t.trim()}));});
+  var more=el("button",{type:"button",cls:"linkbtn rc-wn",text:"What's new in the dashboard ("+WHATSNEW.date+")"});box.appendChild(more);
+  var cb=el("input",{type:"checkbox",id:"wn-cb"});if(recapSeen(r))cb.checked=true;var lab=el("label",{"for":"wn-cb",title:"Hidden until the next update brings a new recap"},[cb,"Don't show again"]);var ok=el("button",{type:"button",cls:"btn",text:"Got it"});
+  box.appendChild(el("div",{cls:"wn-f"},[lab,ok]));back.appendChild(box);document.body.appendChild(back);
+  function close(){try{if(cb.checked)localStorage.setItem("htm-recap",recapId(r));else localStorage.removeItem("htm-recap");}catch(e){}back.remove();document.removeEventListener("keydown",esc);}
+  function esc(e){if(e.key==="Escape")close();}
+  more.addEventListener("click",function(){close();showWhatsNew();});
+  x.addEventListener("click",close);ok.addEventListener("click",close);back.addEventListener("click",function(e){if(e.target===back)close();});document.addEventListener("keydown",esc);setTimeout(function(){ok.focus();},30);}
+var recapTried=recapTried||false;
+function maybeRecap(){if(recapTried)return;var r=recapOf();if(!r)return;recapTried=true;var force=/[?&](wn|recap)=1/.test(location.search);if(force||(!navigator.webdriver&&!recapSeen(r)))setTimeout(function(){if(!document.getElementById("wn-back"))showRecap();},900);}
+document.getElementById("wn-open").addEventListener("click",function(e){e.stopPropagation();showRecap();});
 /* search across everything collected, to check whether an event is already in */
 function normT(t){return String(t||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");}
 function normU(u){return normT(u).replace(/^https?:\/\/(www\.|amp\.|m\.)?/,"").replace(/[?#].*$/,"").replace(/\/(amp|index\.amp|index)\/?$/,"").replace(/\/$/,"");}
