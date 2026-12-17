@@ -341,6 +341,23 @@ body.v-sources #globe{display:none!important}
 .sr-t a{color:var(--fg);text-decoration:underline;text-decoration-color:var(--line2);text-underline-offset:2px;white-space:nowrap}
 .sr-t a:hover{text-decoration-color:var(--accent)}
 .sr-empty{padding:22px;text-align:center;color:var(--muted)}
+.sr-mix{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:10px}
+.sr-mbox{border:1px solid var(--line);border-radius:7px;padding:10px 12px;background:var(--panel2);min-width:0}
+.sr-mh{font-weight:600;font-size:13.5px}
+.sr-mn{font-size:11.5px;color:var(--muted);margin:1px 0 6px}
+.sr-mt{display:grid;gap:2px}
+.sr-mr{display:grid;grid-template-columns:minmax(78px,auto) minmax(0,1fr) minmax(60px,26%) 30px 38px;gap:8px;align-items:center;background:none;border:0;border-radius:5px;padding:4px 6px;text-align:left;color:var(--fg);font:inherit;font-size:12.5px;width:100%}
+.sr-mr:hover{background:rgba(255,255,255,.04)}
+.sr-mr.on{background:rgba(240,163,58,.12);box-shadow:inset 3px 0 0 var(--accent)}
+.sr-mr.zero{opacity:.45;cursor:default}
+.sr-ml{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}.sr-ml b{font-weight:600}
+.sr-md{color:var(--muted);font-size:11.5px;line-height:1.3;min-width:0}
+.sr-mb{height:9px;border-radius:5px;background:var(--line);overflow:hidden;display:block}
+.sr-mb i{display:block;height:100%;border-radius:5px}
+.sr-mb i.rA{background:#1b7f3b}.sr-mb i.rB{background:#4f9a3a}.sr-mb i.rC{background:#c99400}.sr-mb i.rD{background:#d06a12}.sr-mb i.rE{background:#c0392b}.sr-mb i.rF{background:#6b7280}.sr-mb i.rN{background:#4a5563}
+.sr-mc{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.sr-mp{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+@media (max-width:520px){.sr-mix{grid-template-columns:minmax(0,1fr)}.sr-mr{grid-template-columns:minmax(70px,auto) minmax(0,1fr) 28px 36px}.sr-mr .sr-mb{grid-column:1/-1;grid-row:2}.sr-md{font-size:11px}}
 .sr-foot{font-size:12px;color:var(--muted);line-height:1.5;margin:6px 0 0}
 @media (max-width:720px){.sr-bar select{flex:1 1 45%;max-width:none}.sr-at td:nth-child(4),.sr-at th:nth-child(4){display:none}}
 </style>
@@ -435,7 +452,7 @@ body.v-sources #globe{display:none!important}
           <p>New features appear first on the private dashboard and reach this public site only after review. Data updates reach it automatically.</p></section>
         <section id="m-sources"><h3>Sources and grades</h3>
           <p>Every item links to its source. The pill shows the <b>source type</b> (Official, Think tank, Media, Secondary) and a <b>reliability letter</b> on the NATO A–F scale:</p>
-          <ul><li><span class="sq rB">B</span> usually reliable: governments, prosecutors, police, Europol, established think tanks and agencies.</li><li><span class="sq rC">C</span> fairly reliable: established media and single-source reports.</li><li><span class="sq rD">D</span> not usually reliable: aggregators, partisan outlets, unverified claims (including Russian MoD claims).</li></ul>
+          <ul><li><span class="sq rA">A</span> completely reliable: under the NATO scale, a source with a long, proven record of authenticity and accuracy. <b>Not used here</b>: open sources, governments included, can be parties to the events or be wrong, so B is the highest grade given.</li><li><span class="sq rB">B</span> usually reliable: governments, prosecutors, police, Europol, established think tanks and agencies.</li><li><span class="sq rC">C</span> fairly reliable: established media and single-source reports.</li><li><span class="sq rD">D</span> not usually reliable: aggregators, partisan outlets, unverified claims (including Russian MoD claims).</li><li><span class="sq rE">E</span> unreliable: a source with a record of false or fabricated reporting (for example outlets of the Pravda network). <b>Not used</b>: no entry rests on such a source; when it matters, its content appears only as the object of an event (the disinformation itself), backed by a graded source.</li><li><span class="sq">F</span> cannot be judged: a source whose reliability cannot be assessed, such as a new or anonymous channel. <b>Not used</b>: such reports are entered only once a graded source confirms them, and social media posts serve only as pointers to the original source.</li></ul>
           <p>The letter rates the <b>source</b>, not the event. Whether an event is attributed to Russia is shown separately by its status.</p><p>The <b>Sources</b> tab lists every outlet the dashboard links to, grouped by web domain, with its usual type and grade, the areas it feeds and every article used; it can be filtered, searched and exported as CSV.</p></section>
         <section id="m-status"><h3>Attribution</h3>
           <ul><li><span class="sw c"></span><b>Confirmed</b>: a government formally attributes it to Russia, or people are charged with acting for Russia.</li><li><span class="sw s"></span><b>Suspected</b>: officials or credible analysts point to Russia without formal attribution.</li><li><span class="sw u"></span><b>Not attributed</b>: reported incident with no attribution yet, kept because it fits the pattern.</li></ul>
@@ -1381,7 +1398,8 @@ function openBriefPanel(){var p=document.getElementById("bpanel");if(!p.hidden){
   p.appendChild(row);p.hidden=false;var r=document.getElementById("brief-btn").getBoundingClientRect();if(r.right<330){p.style.left="0";p.style.right="auto";}else{p.style.left="";p.style.right="";}var pr=p.getBoundingClientRect(),bw=p.parentNode.getBoundingClientRect(),vw=document.documentElement.clientWidth;if(pr.right>vw-8||pr.left<8){p.style.right="auto";p.style.left=Math.max(8,Math.min(vw-8-pr.width,pr.left))-bw.left+"px";}}
 document.getElementById("brief-btn").addEventListener("click",function(e){e.stopPropagation();openBriefPanel();});
 /* "What's new": shown once per release; the viewer can tick "Don't show again" (kept in this browser only) */
-var WHATSNEW={id:"2026-12-16s",date:"16 December 2026",items:[
+var WHATSNEW={id:"2026-12-16t",date:"16 December 2026",items:[
+ ["Sources: clearer type and reliability","In the Sources tab the source types and the A–F reliability grades are now two labelled tables: each row shows the label, what it means, a bar, the number of sources and the share. Click a row to filter the list. The Method tab now also explains grades A, E and F and why they are not used."],
  ["Sources tab","A new Sources tab lists every outlet, website and report the dashboard uses: key figures, views by source, by area and all articles, filters by area, source type and reliability, a search box, rows that open to show each article, and CSV export."],
  ["Globes stand still","The globes no longer turn by themselves. Each tab opens centred and zoomed on its own events; drag to rotate, and the ⟲ button re-centres."],
  ["Defence-industry incidents globe","A new link under the Hybrid activity globe opens a globe of fires, explosions and sabotage at weapons and ammunition plants, explosives sites and drone makers since June 2026: an icon for each type of site (factory, bomb, drone), colour by cause, filters that accept several choices, the usual timeframes, source grades and a monthly count."],
@@ -1496,7 +1514,7 @@ function renderSources(){var box=document.getElementById("box-sources");if(!box)
     document.querySelectorAll("[data-srv]").forEach(function(b){b.addEventListener("click",function(){SR.view=b.getAttribute("data-srv");document.querySelectorAll("[data-srv]").forEach(function(x){x.setAttribute("aria-pressed",String(x===b));});renderSources();});});
     document.getElementById("sr-x").addEventListener("click",function(){SR.all=!SR.all;if(!SR.all)SR.open={};this.textContent=SR.all?"Collapse all":"Expand all";renderSources();});
     document.getElementById("sr-csv").addEventListener("click",function(){srCsv(this);});
-    var lg=document.getElementById("sr-legend");lg.appendChild(el("span",{cls:"lt",text:"Reliability (NATO scale):"}));["A","B","C","D","E","F","n.e."].forEach(function(k){var w=el("span");w.appendChild(srRel(k));w.appendChild(document.createTextNode(" "+(k==="n.e."?"not evaluated":RELT[k])));lg.appendChild(w);});
+    var lg=document.getElementById("sr-legend");
     lg.appendChild(el("span",{cls:"lt",text:"Areas:"}));Object.keys(SRAREA).forEach(function(k){lg.appendChild(srArea(k));});}
   var fa=document.getElementById("sr-area").value,ft=document.getElementById("sr-type").value,fr=document.getElementById("sr-rel").value,q=document.getElementById("sr-q").value.trim().toLowerCase();
   var L=E.filter(function(e){var f=S[e.host||e.url];if(fa&&e.area!==fa)return false;if(ft&&(ft==="none"?f.st:f.st!==ft))return false;if(fr&&f.rel!==fr)return false;
@@ -1507,11 +1525,20 @@ function renderSources(){var box=document.getElementById("box-sources");if(!box)
   var urls={};L.forEach(function(e){urls[e.url]=1;});var ent={};L.forEach(function(e){ent[e.area+"|"+e.date+"|"+e.txt]=1;});
   function kpi(v,l,extra){var d=el("div",{cls:"sr-kpi"});d.appendChild(el("b",{text:v}));d.appendChild(el("small",{text:l}));if(extra)d.appendChild(extra);K.appendChild(d);}
   kpi(String(idl.length),"sources (outlets, websites, reports)");kpi(String(Object.keys(urls).length),"articles and pages cited");kpi(String(Object.keys(ent).length),"dashboard entries covered");
+  /* v65: two labelled tables, each number beside its label */
+  var mix=document.getElementById("sr-mix");if(!mix){mix=el("div",{cls:"sr-mix"});mix.id="sr-mix";K.parentNode.insertBefore(mix,K.nextSibling);}mix.textContent="";var tot=idl.length||1;
+  function mixBox(title,note,rows,selId){var b=el("div",{cls:"sr-mbox"});b.appendChild(el("div",{cls:"sr-mh",text:title}));b.appendChild(el("div",{cls:"sr-mn",text:note}));var t=el("div",{cls:"sr-mt"});
+    rows.forEach(function(r){var on=document.getElementById(selId).value===r.v;var row=el("button",{cls:"sr-mr"+(r.n?"":" zero")+(on?" on":""),type:"button"});row.title=r.n?"Show only these sources":"No source with this grade";
+      var lab=el("span",{cls:"sr-ml"});if(r.badge)lab.appendChild(r.badge);lab.appendChild(el("b",{text:r.l}));row.appendChild(lab);row.appendChild(el("span",{cls:"sr-md",text:r.d}));
+      var tr=el("span",{cls:"sr-mb"});var f=el("i",{cls:r.cls||""});f.style.width=(r.n/tot*100)+"%";if(r.c)f.style.background=r.c;tr.appendChild(f);row.appendChild(tr);
+      row.appendChild(el("span",{cls:"sr-mc",text:String(r.n)}));row.appendChild(el("span",{cls:"sr-mp",text:Math.round(r.n/tot*100)+"%"}));
+      row.addEventListener("click",function(){if(!r.n&&!on)return;var sel=document.getElementById(selId);sel.value=on?"":r.v;renderSources();});t.appendChild(row);});
+    b.appendChild(t);mix.appendChild(b);}
   var tc={};idl.forEach(function(i){var t=S[i].st||"none";tc[t]=(tc[t]||0)+1;});
-  kpi(["official","media","thinktank","secondary"].map(function(k){return tc[k]||0;}).join(" · ")+(tc.none?" · "+tc.none:""),"official · media · think tank · secondary"+(tc.none?" · n.e.":""));
-  var rc={};idl.forEach(function(i){var r=S[i].rel;rc[r]=(rc[r]||0)+1;});var RK=["A","B","C","D","E","F","n.e."];
-  var bar=el("div",{cls:"sr-dist"});RK.forEach(function(k){if(!rc[k])return;var sp=el("span",{cls:"r"+(k==="n.e."?"N":k)});sp.style.width=(rc[k]/(idl.length||1)*100)+"%";sp.title=k+": "+rc[k];bar.appendChild(sp);});
-  var dk=el("div",{cls:"sr-kpi sr-kpi-w"});dk.appendChild(el("small",{text:"source reliability"}));dk.appendChild(bar);dk.appendChild(el("small",{text:RK.filter(function(k){return rc[k];}).map(function(k){return k+": "+rc[k];}).join(" · ")}));K.appendChild(dk);
+  var TD={official:["Official","governments, armed forces, police, courts, and outlets that mostly relay them"],media:["Media","news outlets reporting on their own account"],thinktank:["Think tank","research institutes and analysts (e.g. ISW, Atlantic Council)"],secondary:["Secondary","aggregators, encyclopaedias and other indirect sources"],none:["Not evaluated","links in Key developments only, no type recorded"]};
+  mixBox("Sources by type of information","Most frequent type among each source's entries · click a row to filter",["official","media","thinktank","secondary","none"].filter(function(k){return k!=="none"||tc.none;}).map(function(k){return {v:k,l:TD[k][0],d:TD[k][1],n:tc[k]||0,c:"var(--muted)"};}),"sr-type");
+  var rc={};idl.forEach(function(i){var r=S[i].rel;rc[r]=(rc[r]||0)+1;});
+  mixBox("Sources by reliability (NATO A–F)","Grade most often given to each source · the letter rates the source, not the event",["A","B","C","D","E","F","n.e."].map(function(k){return {v:k,l:k==="n.e."?"":"",d:k==="n.e."?"not evaluated (Key developments links)":RELT[k]+(k==="A"||k==="E"||k==="F"?" · not used, see Method":""),n:rc[k]||0,badge:srRel(k),cls:"r"+(k==="n.e."?"N":k)};}),"sr-rel");
   /* tables */
   var out=document.getElementById("sr-out");out.textContent="";
   function artTable(rows,showSrc){var t=el("table",{cls:"sr-t sr-at"});var th=el("tr");(showSrc?["Source"]:[]).concat(["Area","Date","Dashboard entry","Original source","Grade","Link"]).forEach(function(h){th.appendChild(el("th",{text:h}));});t.appendChild(el("thead",null,[th]));var tb=el("tbody");
