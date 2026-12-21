@@ -1,0 +1,1561 @@
+{
+  "register_type": "open_source_synthesis",
+  "cycle_id": "HS-2026-04",
+  "as_of": "2026-12-21",
+  "baseline_reference": "2026-12-14",
+  "baseline_note": "Baseline: 20261214_MNDS_G2_HS-2026-03-R1-REG_approved.json (as_of 2026-12-14). Reporting window 14 DEC - 21 DEC 2026. First register carrying the schema v1.2 field countries for every area.",
+  "validation_status": "approved",
+  "confirmed_on": "2026-12-21",
+  "approved_on": "2026-12-21",
+  "edition_codes": {
+    "register": "HS-2026-04-REG",
+    "leadership_brief": "HS-2026-04-M1",
+    "full_report": "HS-2026-04-M2",
+    "quality_check": "HS-2026-04-QC"
+  },
+  "areas": [
+    {
+      "area_id": "EF-01",
+      "area_title": "RUS-UKR War",
+      "region": "Eastern Front",
+      "area_state": "stable",
+      "priority_rank": 1,
+      "status": "Ground war static or moving in UKR's favour: ISW confirmed Ukrainian advances north of Kharkiv City (Hoptivka cleared), north-east of Lyman towards the Zherebets, in eastern and north-western Kostiantynivka and east of Oleksandrivka; the only confirmed Russian gain in the window is south-east of Novopavlivka (north of Dachne). Russia intensified combined strikes on Zaporizhzhia City (40,000 households without power on 19-20 DEC) while Ukraine struck the Kerch Strait Bridge twice (17-18 and 20 DEC). Kremlin confirmed three holiday ceasefires (14 DEC); 1,002 prisoners per side exchanged on 15-16 DEC; Zelensky offered to step down for a comprehensive ceasefire (15 DEC) and proposed a continuous ceasefire 24 DEC - 8 JAN (18 DEC); the Kremlin rejected Ukraine's terms (20 DEC).",
+      "change_vs_previous": "stable",
+      "change_rationale": "Stable (no change of state). Ukrainian local gains on four axes and only one confirmed Russian gain; the Russian strike campaign continues at a similar scale (123-311 drones per night) with a focus on Zaporizhzhia. New elements recorded without change of state: three holiday ceasefire windows confirmed by the Russian MoD, prisoner exchange of 1,002 per side, two Ukrainian strikes on the Kerch Strait Bridge. Numeric check: 500 + 502 = 1,002 prisoners per side exchanged; with the 700 per side Budanov expects before end-2026 the total is 1,702 per side, i.e. 3,404 persons, consistent with the 3,404-person exchange agreed on 11 DEC. ISW gives two different figures for observed Russian gains in 2026 (112.82 km2 on 17 DEC; 106.07 km2 on 18 DEC) against the Russian claim of 8,350-8,352 km2: both reported as stated by ISW and added to intelligence_gaps. ISW dates the record 294 glide bombs on Zaporizhzhia to 3-9 DEC (12 DEC report) and to 7-13 DEC (20 DEC report): added to intelligence_gaps.",
+      "researched_this_cycle": true,
+      "why_included": "Principal conventional war in Europe; direct driver of NATO Eastern Flank posture, of spill-over into Allied airspace and of the Russian hybrid campaign in Europe.",
+      "crisis_elements": [
+        "1 NORTHERN (SUMY): Russian limited offensive operations and infiltration (Potapivka, Khotin), no confirmed advance; Ukrainian counterattacks north-east of Sumy City (15-20 DEC)",
+        "2 KHARKIV (VOVCHANSK / NORTH OF KHARKIV CITY): Ukrainian advance north of Kharkiv City and Hoptivka cleared (18 DEC); Russian milblogger concedes Ukrainian control of Synelnykove and Vilcha (15 DEC); Russian infiltration north-east of the city (19 DEC)",
+        "3 VELYKYI BURLUK: Russian attacks near Velykyi Burluk and Sotnytskyi Kozachok, no advance; infiltration south-east of Velykyi Burluk (19 DEC)",
+        "4 KUPIANSK / OSKIL: limited Russian operations, no confirmed advance; claim of positions regained between Radkivka and Holubivka unconfirmed (20 DEC); Belousov claim of an 8 km advance west of Kupiansk not supported by ISW",
+        "5 BOROVA: limited Russian operations and two infiltration missions south-east of Borova (18 DEC); Ukrainian counterattacks north-east of Borova; milblogger claim west of Pershotravneve unconfirmed",
+        "6 LYMAN (incl. SIVERSK direction): Ukrainian advance north-east of Lyman towards the western bank of the Zherebets (18-20 DEC); commander of the Russian 25th Combined Arms Army reportedly removed for false reporting (16 DEC, source claim)",
+        "7 SLOVIANSK: Ukrainian advance north of Rai-Oleksandrivka (footage 14 DEC); front static; Russian strikes on three bridges west of Sloviansk and on evacuation vehicles (14 and 18 DEC)",
+        "8 KRAMATORSK / DRUZHKIVKA: no ground change; Belousov claims Russian forces 1 km from Kramatorsk, ISW assesses at least 12 km from its outskirts",
+        "9 KOSTIANTYNIVKA: Ukrainian advances in the north-west (footage 15 DEC) and east (20 DEC); milblogger concedes Bezymaine, Popasne, Stinky and Molocharka; Gerasimov claim of capture rejected by ISW",
+        "10 POKROVSK / DOBROPILLIA: most intense fighting of 17-18 DEC; 47 Russian attacks on 13-14 DEC against a December average of about 8 per day; Ukraine holds positions south of Dobropillia; Russia at least 3.8 km from the town",
+        "11 NOVOPAVLIVKA / OLEKSANDRIVKA: only confirmed Russian gain of the window, south-east of Novopavlivka / north of Dachne (footage 15-16 DEC); Ukrainian advance east of Oleksandrivka and south-east of Komar (19 DEC); Ukraine shows control of Tersyanka (17 DEC)",
+        "12 HULYAIPOLE: Russian attacks west and south-west of Hulyaipole without advance; Ukrainian counterattacks north-west of Hulyaipole (18-20 DEC)",
+        "13 ORIKHIV / ZAPORIZHZHIA: platoon-sized Russian assault defeated (17 DEC); milblogger claim of encirclement north-west of Orikhiv not corroborated (20 DEC); ISW assesses Russian forces at least 25 km from Zaporizhzhia City (Gerasimov claim: within 2 km)",
+        "14 KHERSON: no ground activity reported; limited Russian attempts to gain footholds on Dnipro islands",
+        "STRIKE CAMPAIGN: 123-311 drones per night (311 on 19-20 DEC; 3 ballistic missiles and 155 drones on 18-19 DEC); intensified combined strikes on Zaporizhzhia City (bridges, energy, residential), 40,000 households without power (19-20 DEC); outages in seven oblasts (17-18 DEC); Geran-4 hits on an AN/MPQ-64M radar and a NASAMS system",
+        "UKRAINIAN DEEP STRIKES: Kerch Strait Bridge struck twice (17-18 DEC rail section; 20 DEC more than 20 hits, traffic stopped, Crimean power failure); Taganrog (13-14 DEC), Perm Powder Plant (15-16 DEC), Ryazan refinery (16-17 DEC), Primorsko-Akhtarsk droneport and Ilsky refinery (18-19 DEC); refineries reportedly at about half of nominal capacity",
+        "POLITICAL: Kremlin confirmed three holiday ceasefires (14 DEC); 1,002 POWs per side exchanged (15-16 DEC); Zelensky offer to step down for a comprehensive ceasefire (15 DEC) and proposal of a continuous ceasefire 24 DEC - 8 JAN (18 DEC); Kostyukov calls Ukraine's demands unacceptable (20 DEC); Russian MoD Board claims of 8,352 km2 seized in 2026 (17 DEC)"
+      ],
+      "PESTM_drivers": {
+        "political": "Holiday ceasefires agreed but Moscow restates maximalist aims and rejects Ukraine's terms; Zelensky offers to step down for a comprehensive ceasefire; USA reportedly seeks a deal by early JAN 2027.",
+        "economic": "Ukrainian strikes reportedly leave Russian refineries at about half of nominal capacity; Russian strikes on Ukrainian energy cause outages in up to seven oblasts.",
+        "social": "Winter outages in Zaporizhzhia and Kherson; Russian casualties above 40,000 per month since JUL per ISW, recruitment not offsetting losses.",
+        "technological": "Jet-powered Geran drones dominate Russian salvos; Ukrainian FP-5 Flamingo missiles and drone swarms used against the Kerch Strait Bridge.",
+        "military": "Russian ground initiative eroding: Ukrainian local gains on four axes; Russian focus on Dobropillia and Zaporizhzhia; Kerch bridge damage constrains logistics to Crimea."
+      },
+      "confirmed_facts": [
+        {
+          "fact": "Kremlin agreed to three holiday ceasefires totalling nine days: 24-26 DEC, 31 DEC-2 JAN and 6-8 JAN.",
+          "who": "Kremlin; Zelensky (proposal of 11 DEC)",
+          "when": "2026-12-14",
+          "source": "Institute for the Study of War (ISW)",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-14-2026",
+          "source_tier": 2
+        },
+        {
+          "fact": "Russian MoD orders a halt to artillery, missile, aviation and drone strikes from 23:01 on 24 DEC to 23:01 on 25 DEC, from 23:01 on 31 DEC to 23:01 on 1 JAN and from 23:01 on 5 JAN to 23:01 on 7 JAN (Kyiv time), as relayed from the MoD statement.",
+          "who": "Russian Ministry of Defence",
+          "when": "2026-12-14",
+          "source": "WarHistory (relaying Russian MoD, Kyiv Independent, Suspilne)",
+          "url": "https://warhistory.org/maps/ukraine/2026-12-14/russian-mod-in-moscow-confirms-3-holiday-ceasefires-for-christmas-new-year-and-orthodox-christmas",
+          "source_tier": 3
+        },
+        {
+          "fact": "Ukraine and Russia each exchanged 500 POWs on 15 DEC and 502 on 16 DEC (Novaya Guta checkpoint); Budanov expects a final exchange of 700 per side before end-2026.",
+          "who": "UKR and RUS authorities; Kyrylo Budanov",
+          "when": "2026-12-16",
+          "source": "Institute for the Study of War (ISW)",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-16-2026",
+          "source_tier": 2
+        },
+        {
+          "fact": "Zelensky said he would step down immediately and not seek reelection if it secured a comprehensive ceasefire, repeating his proposal of a 60-day ceasefire to hold elections.",
+          "who": "Volodymyr Zelensky",
+          "when": "2026-12-15",
+          "source": "Institute for the Study of War (ISW)",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-15-2026",
+          "source_tier": 2
+        },
+        {
+          "fact": "Zelensky proposed a continuous ceasefire from 24 DEC 2026 to 8 JAN 2027, possibly extended; the Kremlin had not commented.",
+          "who": "Volodymyr Zelensky",
+          "when": "2026-12-18",
+          "source": "Institute for the Study of War (ISW)",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-18-2026",
+          "source_tier": 2
+        },
+        {
+          "fact": "Belousov claimed 8,352 km2 seized in 2026; ISW observed 112.82 km2. Gerasimov claimed 8,350+ km2 (18 DEC); ISW assessed 106.07 km2.",
+          "who": "Andrei Belousov; Valery Gerasimov; ISW",
+          "when": "2026-12-17",
+          "source": "Institute for the Study of War (ISW)",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-17-2026",
+          "source_tier": 2
+        },
+        {
+          "fact": "Ukrainian forces advanced north of Kharkiv City and cleared Hoptivka, and advanced north-east of Lyman towards the western bank of the Zherebets.",
+          "who": "Ukrainian forces",
+          "when": "2026-12-18",
+          "source": "Institute for the Study of War (ISW)",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-18-2026",
+          "source_tier": 2
+        },
+        {
+          "fact": "Ukrainian forces advanced in north-western Kostiantynivka (footage 15 DEC) and north of Rai-Oleksandrivka (14 DEC); Russian forces advanced north of Dachne (15 DEC).",
+          "who": "Ukrainian and Russian forces",
+          "when": "2026-12-16",
+          "source": "Institute for the Study of War (ISW)",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-16-2026",
+          "source_tier": 2
+        },
+        {
+          "fact": "Ukrainian advance east of Oleksandrivka confirmed by a Russian milblogger (south-east of Komar).",
+          "who": "Ukrainian forces",
+          "when": "2026-12-19",
+          "source": "Institute for the Study of War (ISW)",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-19-2026",
+          "source_tier": 2
+        },
+        {
+          "fact": "Russia intensified combined strikes on Zaporizhzhia City (40,000 households without power on 19-20 DEC) and launched 311 drones overnight; Ukrainian forces advanced in eastern Kostiantynivka; Ukraine struck the Kerch Strait Bridge for the second time in three days.",
+          "who": "Russian and Ukrainian forces",
+          "when": "2026-12-20",
+          "source": "Institute for the Study of War (ISW)",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-20-2026",
+          "source_tier": 2
+        },
+        {
+          "fact": "Kostyukov called Ukraine's demands completely unacceptable and said talks are unlikely to progress.",
+          "who": "Igor Kostyukov",
+          "when": "2026-12-20",
+          "source": "Institute for the Study of War (ISW)",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-20-2026",
+          "source_tier": 2
+        },
+        {
+          "fact": "Ukraine struck the Perm Powder Plant (about 1,546 km from the border); a car bomb in Odesa injured the driver.",
+          "who": "Ukrainian forces; SBU",
+          "when": "2026-12-16",
+          "source": "Institute for the Study of War (ISW)",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-16-2026",
+          "source_tier": 2
+        }
+      ],
+      "analytic_inference": "The ground war is not moving in Russia's favour: Ukraine gained ground on four axes, and Russian claims exceed observed gains by a factor of about 75. Moscow compensates with strikes on cities and energy, now centred on Zaporizhzhia, and with information operations. The holiday ceasefires are short, their windows differ between the Russian MoD text and the announced dates, and both sides keep maximalist positions; they are a test of compliance, not a settlement.",
+      "likelihood": {
+        "term": "Highly likely",
+        "statement": "No comprehensive ceasefire will be in force within the horizon; Russia will not seize any of the Fortress Belt cities (Sloviansk, Kramatorsk, Druzhkivka) and the reciprocal strike campaign against energy and transport infrastructure will continue through the winter.",
+        "horizon_days": 90
+      },
+      "confidence": "Moderate",
+      "confidence_note": "Axis-level assessments rest on ISW daily reports (tier 2); ceasefire windows rest on the Russian MoD statement relayed by tier 3 media and diverge from announced dates.",
+      "NATO_relevance": "Core driver of Eastern Flank deterrence posture; air-defence supply competes with Allied stocks; EU funding decisions for UKR delayed; Russian signalling over Kaliningrad (see EF-02) is linked to the war narrative.",
+      "mission_status": {
+        "physical_presence": "No NATO mission in UKR; Allied support delivered nationally and via NSATU (not reviewed this cycle). Allied embassies in Kyiv remain exposed to strikes.",
+        "legal_political_continuity": "Not observed in the reviewed reporting.",
+        "wider_relevance": "Coalition of the Willing commitment to post-ceasefire guarantees has direct implications for Allied force generation."
+      },
+      "escalation_pathways": [
+        "Russian assault on Zaporizhzhia City from the Hulyaipole and Orikhiv directions under intensified glide-bomb cover",
+        "Further targeted killings of senior Ukrainian commanders, including in Kyiv",
+        "Ukrainian air-defence interceptor exhaustion allowing a step change in damage to the grid and to cities",
+        "Collapse of the USA mediation track, followed by a renewed Russian spring 2027 offensive"
+      ],
+      "what_to_monitor": [
+        "Compliance with the holiday ceasefire windows (24-26 DEC, 31 DEC-2 JAN, 6-8 JAN) and any extension towards a continuous ceasefire",
+        "Zaporizhzhia: strike rate on the city and bridges, Russian claims around Orikhiv",
+        "Dobropillia: Russian mechanised pressure (4:1 ratio reported by the National Guard commander)",
+        "Lyman, Kostiantynivka, Oleksandrivka and north of Kharkiv: consolidation of Ukrainian gains",
+        "Kerch Strait Bridge damage and Crimea logistics",
+        "Final POW exchange of 700 per side before end-2026"
+      ],
+      "intelligence_gaps": [
+        "Holiday ceasefire windows: announced as 24-26 DEC, 31 DEC-2 JAN and 6-8 JAN, while the Russian MoD text (as relayed) gives 24-25 DEC, 31 DEC-1 JAN and 5-7 JAN (23:01 to 23:01 Kyiv time); the dates do not reconcile",
+        "Russian gains in 2026 as observed by ISW: 112.82 km2 (17 DEC report) and 106.07 km2 (18 DEC report), as stated by ISW; definitions not reconciled",
+        "Record 294 glide bombs on Zaporizhzhia: dated 3-9 DEC by ISW (12 DEC) and 7-13 DEC by ISW (20 DEC); as stated by ISW",
+        "Russian missile launch and interception figures: not published by UKR since 11 AUG",
+        "Content of the US negotiating proposals and of the reported early-JAN target date: no reliable reporting located in the reviewed source set",
+        "Attribution of the Kyiv (11 DEC) and Odesa (16 DEC) car bombs: no public evidence located"
+      ],
+      "countries": [
+        "UKR",
+        "RUS"
+      ]
+    },
+    {
+      "area_id": "MENA-01",
+      "area_title": "IRN-USA/ISR Confrontation and Gulf-YEM Theatre",
+      "region": "Southern Front",
+      "area_state": "escalating",
+      "priority_rank": 2,
+      "status": "Iran is escalating against the USA blockade at sea: at least 15 vessels appear to have been struck on 13-17 DEC, including a record eight oil tankers in 24 hours (Basra, Fujairah, Hormuz, off Ras al-Khafji). Tehran says its forces have orders to break the blockade in stages and threatens USA vessels; Trump says he is no longer seeking a deal. The Saudi-linked tanker Lilac was hit off Djibouti on 16 DEC (Houthi involvement assessed likely by maritime firms). Houthi missile and drone attacks on Riyadh continue (15-16 DEC). Eisenkot meets Trump at Mar-a-Lago on 22 DEC with Iran on the agenda; the CENTCOM commander visited Israel on 17 DEC.",
+      "change_vs_previous": "escalating",
+      "change_rationale": "Escalating (unchanged state; intensity up). Record tempo of Iranian attacks on shipping (eight tankers in 24 hours, 15 vessels in five days), explicit Iranian orders to break the blockade, and a USA posture without negotiation. Likelihood kept at Possible pending the 22 DEC Eisenkot-Trump meeting; Trump has said he will decide next steps after the new year. Numeric check: maritime counts use different windows and definitions (at least 15 vessels on 13-17 DEC per an analyst citing combined reports; UKMTO 10 attacks since Sunday, 8 on tankers; 93 attacks in three months, 33 in the last month) - reported side by side. Lilac: 23 sailors + 3 security = 26 on board; Djibouti presidency 19 rescued + 7 missing = 26 (reconciles); UKMTO reports 4 missing and revised the vessel from sunk to afloat and on fire (18 DEC): added to intelligence_gaps.",
+      "researched_this_cycle": true,
+      "why_included": "Fatalities among personnel of a NATO Ally (ITA, 26 NOV); attacks on USA forces in the Gulf; disruption of Gulf energy and global shipping through Hormuz.",
+      "crisis_elements": [
+        "Record Iranian campaign on shipping: at least eight tankers struck in 24 hours (16-17 DEC) from Basra to Fujairah and Hormuz; at least 15 vessels on 13-17 DEC",
+        "Iran: SNSC secretary Rezaei says forces have orders to break the blockade in stages and will strike USA vessels that come too close; army think-tank head floats pre-emptive operations against USA ships",
+        "USA: Trump calls the blockade the most effective in history and says he is no longer seeking a deal; USS George H.W. Bush deployment extended a third time",
+        "Red Sea / Gulf of Aden: Saudi-linked tanker Lilac hit 33 nm north-east of Djibouti (16 DEC), Houthi involvement assessed likely by Marisks and others; no claim",
+        "YEM-SAU war: Houthi ballistic missile, drones (15 DEC) and cruise missile (16 DEC) against Riyadh intercepted; Houthis claim six operations; Saudi strikes in YEM",
+        "ISR-USA coordination: CENTCOM commander Cooper in Israel (17 DEC); Eisenkot-Trump meeting at Mar-a-Lago on 22 DEC; IRN ban on Hormuz transit for ships calling at Israeli ports from 1 JAN 2027 (baseline)",
+        "Iran economy: seaborne oil exports down from 1.8 to about 0.3 million barrels per day; inflation above 80% for seven months (as reported)"
+      ],
+      "PESTM_drivers": {
+        "political": "Israeli political constraint on strikes removed; Eisenkot's policy guidelines reportedly omit Netanyahu's goal of bringing down the Islamic Republic; USA keeps economic and naval pressure; Gulf states and the GCC condemn Houthi strikes.",
+        "economic": "Iranian seaborne exports blocked by the USA blockade; Hormuz traffic about 80% below pre-war levels (UKMTO, reported); bunkering at Fujairah exposed by the shift of attacks to the Gulf of Oman.",
+        "social": "Iranian domestic stress (truckers' strike since 22 NOV): status after 4 DEC not established from reliable sources.",
+        "technological": "Unidentified projectiles against anchored and transiting tankers; claimed naval mines; USA unmanned surface vessel used in pilot recovery; Houthi drones and cruise missiles penetrating Saudi air defences.",
+        "military": "IRGC Navy campaign against merchant shipping shifting partly outside the Strait to the Gulf of Oman; USA blockade interdictions; Saudi-led coalition air campaign in YEM."
+      },
+      "confirmed_facts": [
+        {
+          "fact": "At least 15 vessels appear to have been struck between 13 and 17 DEC, including eight oil tankers in one 24-hour period (analyst Elijah Magnier citing combined maritime reports); UKMTO logged 10 attacks since Sunday, eight on oil tankers, and 93 attacks over three months; SNSC secretary Mohsen Rezaei said the armed forces have orders to break the blockade in stages; Trump said he is no longer seeking a deal.",
+          "who": "IRN armed forces; Mohsen Rezaei; Donald Trump; UKMTO",
+          "when": "2026-12-18",
+          "source": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade",
+          "source_tier": 2
+        },
+        {
+          "fact": "Iran hit at least eight oil tankers in 24 hours, a record since the war began (six carrying crude per Reuters analysis); two tankers hit by drones near Basra (16 DEC); three tankers including Ocean Loyalty hit off Fujairah; a projectile hit a tanker crossing Hormuz (17 DEC).",
+          "who": "IRN; UKMTO; Iraqi army",
+          "when": "2026-12-17",
+          "source": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+          "source_tier": 2
+        },
+        {
+          "fact": "A tanker was struck by an unidentified projectile about 33 nm north-east of Djibouti at 13:37 UTC on 16 DEC, with multiple casualties and the vessel reported sunk (UKMTO Warning 250-26).",
+          "who": "UKMTO",
+          "when": "2026-12-16",
+          "source": "gCaptain",
+          "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
+          "source_tier": 3
+        },
+        {
+          "fact": "Djibouti presidency: the Dominica-flagged tanker Lilac carried 23 sailors and three security personnel; seven missing.",
+          "who": "Presidency of Djibouti",
+          "when": "2026-12-17",
+          "source": "Al-Ahram (AP)",
+          "url": "https://english.ahram.org.eg/News/586114.aspx",
+          "source_tier": 2
+        },
+        {
+          "fact": "UKMTO revised advisory: the Lilac remains afloat but on fire, four crew missing.",
+          "who": "UKMTO",
+          "when": "2026-12-18",
+          "source": "Al-Ahram (AP)",
+          "url": "https://english.ahram.org.eg/News/586179.aspx",
+          "source_tier": 2
+        },
+        {
+          "fact": "Saudi-led coalition intercepted a Houthi ballistic missile fired at Riyadh; Houthis claimed six operations against Saudi Arabia.",
+          "who": "Saudi-led coalition; Houthi spokesman Yahya Saree",
+          "when": "2026-12-15",
+          "source": "Khaleej Times (AFP)",
+          "url": "https://www.khaleejtimes.com/gulf/saudi-arabia-houthi-missile-drone-attacks-december-15",
+          "source_tier": 2
+        },
+        {
+          "fact": "Eisenkot will meet Trump at Mar-a-Lago on 22 DEC, 4 p.m. local time, in a one-day visit (Prime Minister's Office).",
+          "who": "Israeli Prime Minister's Office",
+          "when": "2026-12-17",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/",
+          "source_tier": 2
+        },
+        {
+          "fact": "Eisenkot met CENTCOM commander Adm. Brad Cooper, the USA ambassador and the IDF chief of staff in Jerusalem.",
+          "who": "Gadi Eisenkot; Brad Cooper",
+          "when": "2026-12-17",
+          "source": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/world/israeli-prime-minister-centcom-chief-discuss-regional-security-amid-tensions-with-iran/4163117",
+          "source_tier": 2
+        },
+        {
+          "fact": "The Knesset approved Gadi Eisenkot's minority government by 58 votes to 50, making him prime minister and ending Netanyahu's tenure.",
+          "who": "Knesset; PM Gadi Eisenkot",
+          "when": "2026-12-10",
+          "source": "Associated Press (via Pittsburgh Post-Gazette)",
+          "url": "https://www.post-gazette.com/nation-world/israel-gadi-eisenkot-netanyahu-knesset-LYLDUPGQPJHCEI6AMS4FFWGIIQ/",
+          "source_tier": 1
+        },
+        {
+          "fact": "After a 1 DEC phone call, President Trump said he and Eisenkot were on the 'same wavelength' regarding IRN; on 7 DEC Eisenkot's Yashar party said he is open to a new joint Israeli-USA offensive against IRN, after caretaker Defence Minister Katz accused him of forming a government to prevent one.",
+          "who": "President Trump; PM-designate Eisenkot; Yashar party; Israel Katz",
+          "when": "2026-12-07",
+          "source": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/7/eisenkots-party-says-he-is-open-to-new-israeli-us-attack-on-iran",
+          "source_tier": 2
+        },
+        {
+          "fact": "Five tankers were attacked off the UAE (Fujairah, Dibba, Khor Fakkan) from 4 to 6 DEC and a further tanker in Hormuz on 7 DEC; industry reports cited one seafarer killed on the Nave Andromeda (not independently confirmed); CENTCOM disabled the LPG carrier Fogas for attempting to breach the blockade (166 vessels redirected and seven disabled since JUL); a USA F-16 was lost near Hormuz on 4 DEC, preliminarily due to 'incorrect targeting' by another USA aircraft, pilot recovered; JMIC raised the Gulf of Oman threat level to SUBSTANTIAL.",
+          "who": "Iranian forces (attributed); CENTCOM; JMIC; UKMTO",
+          "when": "2026-12-07",
+          "source": "gCaptain",
+          "url": "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/",
+          "source_tier": 3
+        }
+      ],
+      "analytic_inference": "Tehran is raising the cost of the blockade to force a negotiation, betting that the USA will not sustain it; Washington signals it will. The tempo of attacks on Gulf-produced oil and the explicit threat to USA vessels raise the risk of a direct USA-IRN naval clash. The 22 DEC meeting is the next decision point for renewed strikes on Iranian territory; Trump has tied his decision to the period after the new year.",
+      "likelihood": {
+        "term": "Possible",
+        "statement": "Renewed large-scale USA and/or Israeli strikes on Iranian territory (beyond tit-for-tat retaliation) within the horizon.",
+        "horizon_days": 90
+      },
+      "confidence": "Moderate",
+      "confidence_note": "Political facts rest on Al Jazeera, AP and Times of Israel (tier 1-2); maritime counts come from UKMTO and analysts relayed by tier 2-3 media and use different definitions.",
+      "NATO_relevance": "Fatalities among Italian personnel deployed in KWT (HS-2026-01); threat to Allied forces and to energy and maritime security; Southern Neighbourhood stability; Allied-flagged and Allied-owned merchant shipping exposed.",
+      "mission_status": {
+        "physical_presence": "Italian air-defence technicians in KWT (framework not observed in the reviewed reporting); USA forces in BHR and KWT and enforcing the blockade.",
+        "legal_political_continuity": "Not observed in the reviewed reporting.",
+        "wider_relevance": "Hormuz freedom of navigation is a UNSC-level issue; the IRN ban on ships calling at Israeli ports affects Allied merchant fleets from 1 JAN 2027."
+      },
+      "escalation_pathways": [
+        "Joint USA-Israeli strike campaign on IRN after the new Israeli government settles in",
+        "Mass-casualty attack on a tanker or on a USA/Allied base prompting a USA strike campaign",
+        "Enforcement of the Israeli-port ban against an Allied-flagged vessel from 1 JAN 2027",
+        "Houthi strike causing mass casualties in Riyadh or on Saudi energy infrastructure, or renewed Red Sea shipping attacks"
+      ],
+      "what_to_monitor": [
+        "Eisenkot-Trump meeting (22 DEC) and any decision on strikes on IRN",
+        "Iranian attacks on USA naval units enforcing the blockade (the \"staged\" break-out announced by Rezaei)",
+        "Tanker attack tempo and IMO / UKMTO counts; insurance and transit volumes",
+        "Implementation of the IRN Israeli-port ban from 1 JAN 2027",
+        "Houthi attacks on Riyadh and on shipping in the Gulf of Aden"
+      ],
+      "intelligence_gaps": [
+        "Maritime attack counts do not share a definition or window (15 vessels on 13-17 DEC; UKMTO 10 since Sunday; 93 in three months): no consolidated count located",
+        "Lilac: missing crew four (UKMTO) or seven (Djibouti presidency); vessel sunk or afloat (UKMTO revised on 18 DEC); attribution not claimed",
+        "Iranian decision-making on the \"staged\" break-out: no reliable reporting located on timing or targets",
+        "Content of the Eisenkot-Trump agenda beyond Iran and Gaza: not observed in the reviewed reporting"
+      ],
+      "countries": [
+        "IRN",
+        "USA",
+        "ISR",
+        "ARE",
+        "OMN",
+        "SAU",
+        "QAT",
+        "KWT",
+        "BHR",
+        "YEM",
+        "IRQ",
+        "DJI"
+      ]
+    },
+    {
+      "area_id": "HY-01",
+      "area_title": "Russian Hybrid Campaign against Europe",
+      "region": "Europe-wide",
+      "area_state": "escalating",
+      "priority_rank": 3,
+      "status": "Russian hybrid pressure on Allies intensified in the window: Romania said it foiled multiple Russian-coordinated sabotage attempts since late NOV, including against Mihail Kogalniceanu air base, explosives and drone producers and energy sites (17 DEC); drones struck three merchant ships in Romanian territorial waters near Sulina (18 DEC) and Romanian fighters intercepted a drone in Romanian airspace (19 DEC). US intelligence officials, as reported by the New York Times and RFE/RL (19 DEC), assess that the GRU sabotaged the Prva Iskra plant in SRB (see WB-01).",
+      "change_vs_previous": "escalating",
+      "change_rationale": "Escalating (from stable): three new developments on Allied territory or against Allied supply chains in one week - foiled sabotage against a NATO air base and defence industry in ROU, drone strikes on merchant ships inside Romanian territorial waters, and a reported US intelligence attribution of the Prva Iskra explosion to the GRU. State change proposed for analyst confirmation.",
+      "researched_this_cycle": true,
+      "why_included": "Direct attacks against Allied territory, citizens and the defence industry below the Article 5 threshold.",
+      "crisis_elements": [
+        "ROU: multiple Russian-coordinated sabotage attempts foiled since late NOV - Mihail Kogalniceanu air base (NATO), state and private explosives and drone producers, energy infrastructure in Bucharest, Ilfov, Brasov and Cluj (MoD, 17 DEC)",
+        "Black Sea spill-over: three merchant vessels hit by aerial drones in Romanian territorial waters near Sulina (18 DEC); six Romanian jets scrambled; F-16s intercepted a drone in Romanian airspace (19 DEC); a balloon shot down (16 DEC)",
+        "SRB: US intelligence officials attribute the Prva Iskra explosion to the GRU (NYT, RFE/RL, 19 DEC; preliminary, not confirmed on record); plant reportedly on a list of Russian intelligence targets (Bloomberg, 20 DEC)",
+        "Recruitment via Telegram of local and third-country nationals for sabotage (ROU, DEU, POL cases)",
+        "Information operations: Kaliningrad \"blockade\" narratives and Russian MoD claims inflated by a factor of about 75 (see EF-01, EF-02)"
+      ],
+      "PESTM_drivers": {
+        "political": "Information operations target Allied unity on UKR negotiations and frame NATO as the aggressor over Kaliningrad; outreach to sympathetic European legislators.",
+        "economic": "Defence-industrial base and logistics supporting UKR remain the principal physical target set.",
+        "social": "Recruitment of young, unemployed or vulnerable people as disposable agents via messaging apps, paid in cryptocurrency.",
+        "technological": "Forged documents distributed via anonymous accounts; IEDs, drones and toxic substances in physical operations.",
+        "military": "FSB and GRU direction of proxy networks."
+      },
+      "confirmed_facts": [
+        {
+          "fact": "Romanian authorities prevented multiple Russian-coordinated sabotage attempts since late NOV, including at the Mihail Kogalniceanu air base and several drone and explosives producers.",
+          "who": "Romanian Ministry of National Defence",
+          "when": "2026-12-17",
+          "source": "Reuters (via Internazionale)",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/17/romania-prevented-multiple-russian-linked-sabotage-attacks-defence-ministry-says",
+          "source_tier": 1
+        },
+        {
+          "fact": "Targets of the December plot included explosives and drone production facilities and energy infrastructure in Bucharest and in Ilfov, Brasov and Cluj counties; Russia tried to recruit people in late NOV to scout the Kogalniceanu base.",
+          "who": "Romanian Ministry of National Defence",
+          "when": "2026-12-17",
+          "source": "La Nacion (AP)",
+          "url": "https://www.lanacion.com.ar/usa/romania-says-it-foiled-russian-sabotage-plots-targeting-its-defense-and-energy-sectors-nid17122026/",
+          "source_tier": 2
+        },
+        {
+          "fact": "Two more merchant vessels were struck by drones in Romania's territorial waters late on 18 DEC, bringing the day's total to three; all three sailed from Turkish ports to Danube ports; Romania scrambled six fighter jets.",
+          "who": "Raed Arafat (Deputy Interior Minister); Romanian MoD",
+          "when": "2026-12-18",
+          "source": "Reuters (via The Star)",
+          "url": "https://www.thestar.com.my/news/world/2026/12/19/three-black-sea-ships-struck-by-drones-romania-says",
+          "source_tier": 1
+        },
+        {
+          "fact": "Romanian F-16s intercepted an unidentified drone in Romanian airspace over the Black Sea; ISW reports that Romania blamed Russia for the 18 DEC ship strikes.",
+          "who": "Romanian Air Force; ISW",
+          "when": "2026-12-19",
+          "source": "Institute for the Study of War (ISW)",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-19-2026",
+          "source_tier": 2
+        },
+        {
+          "fact": "US intelligence officials told the New York Times and RFE/RL that preliminary assessments point to the GRU behind the 12 DEC Prva Iskra explosions; Moscow denies it.",
+          "who": "US and allied intelligence officials (anonymous); Russian MFA",
+          "when": "2026-12-19",
+          "source": "Eurasia Review (RFE/RL)",
+          "url": "https://www.eurasiareview.com/21122026-us-intelligence-links-russias-gru-to-deadly-blasts-at-serbian-arms-plant/",
+          "source_tier": 2
+        },
+        {
+          "fact": "The SBU, with Ukraine's National Police and Polish law enforcement, carried out the first phase of Operation Proxy Break against a Russian intelligence agent-sabotage network ('Pidpillia/Sich') active in UKR and EU member states including the Baltic states.",
+          "who": "SBU; National Police of UKR; Polish law enforcement",
+          "when": "2026-12-04",
+          "source": "Interfax-Ukraine",
+          "url": "https://en.interfax.com.ua/news/general/1247180.html",
+          "source_tier": 3
+        },
+        {
+          "fact": "Ukraine's National Police said 42 members of the network were identified in UKR; the network plotted killings of Ukrainian military personnel, arson and terrorist attacks in UKR and Europe.",
+          "who": "National Police of UKR",
+          "when": "2026-12-04",
+          "source": "NV (New Voice of Ukraine)",
+          "url": "https://english.nv.ua/nation/ukraine-and-poland-expose-russian-intelligence-network-50665273.html",
+          "source_tier": 3
+        },
+        {
+          "fact": "Polish police detained a 17-year-old Ukrainian in Pruszkow county (announced 10 DEC) and a 19-year-old Ukrainian in Kalisz (announced 7 DEC) under Proxy Break, on suspicion of intelligence activity and preparing sabotage and terrorism; both were handed to the Border Guard for deportation. The SBU said the network was coordinated by the FSB and the GRU.",
+          "who": "Polish Police; SBU",
+          "when": "2026-12-10",
+          "source": "Notes from Poland",
+          "url": "https://notesfrompoland.com/2026/12/10/poland-detains-ukrainian-teen-in-operation-targeting-russian-spy-network-in-eu-and-ukraine/",
+          "source_tier": 3
+        }
+      ],
+      "analytic_inference": "Russia is extending the campaign from covert sabotage in Western and Central Europe to the Black Sea flank, combining proxy sabotage against the defence industry with stand-off drone strikes near Allied waters. If confirmed, the Prva Iskra attribution would mark a step from attempted to mass-casualty sabotage against a supplier of ammunition reaching UKR. Public attribution by Allied governments remains selective.",
+      "likelihood": {
+        "term": "Highly likely",
+        "statement": "At least one further publicly attributed Russian sabotage or targeted-violence plot against a European Ally within the horizon.",
+        "horizon_days": 90
+      },
+      "confidence": "Moderate",
+      "confidence_note": "Romanian facts rest on the Romanian MoD relayed by Reuters and AP (tier 1-2); the Prva Iskra attribution rests on anonymous US officials relayed by tier 1-2 media and is not confirmed on record.",
+      "NATO_relevance": "Sub-threshold attacks on Allied territory; protection of the defence-industrial base; cohesion of Allied messaging on UKR negotiations and on Kaliningrad.",
+      "mission_status": {
+        "physical_presence": "Not applicable.",
+        "legal_political_continuity": "Not applicable.",
+        "wider_relevance": "Allied counter-hybrid, counter-intelligence and counter-disinformation cooperation (UKR-POL joint operation is an example)."
+      },
+      "escalation_pathways": [
+        "Proxy-network attack causing casualties on Allied soil",
+        "Successful assassination of a defence-industry figure on Allied soil",
+        "Forged-document operation timed to a negotiation or Kaliningrad incident causing a public intra-Allied rift"
+      ],
+      "what_to_monitor": [
+        "Further Romanian or Bulgarian incidents in territorial waters and any Allied response under Article 4",
+        "Official confirmation or rebuttal of the Prva Iskra attribution by the USA, SRB or EU",
+        "Sabotage attempts against explosives and drone producers elsewhere in Europe",
+        "Arrests and indictments linked to Telegram-recruited networks (ROU, DEU, POL)"
+      ],
+      "intelligence_gaps": [
+        "Evidence behind the US assessment on Prva Iskra: not public; CIA, ODNI and the White House did not confirm on record",
+        "Origin of the drones that struck ships in Romanian waters on 18 DEC: Romania blames Russia (per ISW); no technical evidence published",
+        "Scale of the foiled December plot in ROU (number of arrests): no further details released"
+      ],
+      "countries": [
+        "DEU",
+        "POL",
+        "ROU",
+        "SRB",
+        "EST",
+        "LTU",
+        "GBR",
+        "DNK"
+      ]
+    },
+    {
+      "area_id": "MENA-02",
+      "area_title": "ISR-Gaza-LBN",
+      "region": "Southern Front",
+      "area_state": "stable",
+      "priority_rank": 4,
+      "status": "LBN: the Hezbollah-government standoff over the Judicial Council referral continues but street pressure has eased (CTP-ISW counts about eight protests a day since 13 DEC against 21 a day on 1-12 DEC); about 150 soldiers and police injured in 14 days (PM Salam, 14 DEC). UNIFIL ends routine operations on 31 DEC under UNSC Resolution 2790, with withdrawal over 2027. Gaza: Israeli strikes continue under the new government (1,773 killed since the October 2025 ceasefire, Health Ministry, 13 DEC); ISF initial deployment of up to 500 due by early FEB. Gaza is on the 22 DEC Eisenkot-Trump agenda.",
+      "change_vs_previous": "stable",
+      "change_rationale": "Stable (from escalating): the LBN confrontation persists without further escalation - protest tempo down from 21 to about 8 a day, cabinet and Hezbollah positions unchanged, no new state measures located; Gaza strikes continue at a similar rate. State change proposed for analyst confirmation. Numeric check: Gaza ceasefire-period deaths rose from 1,739 (7 DEC) and 1,749 (9 DEC) to 1,773 (13 DEC), consistent with daily reports of 7-10 killed.",
+      "researched_this_cycle": true,
+      "why_included": "Persistent risk of ceasefire collapse on two fronts; ISF and UNIFIL include or involve NATO Allies and partners (ALB, Kosovo); end of UNIFIL mandate on 31 DEC.",
+      "crisis_elements": [
+        "LBN: Hezbollah protests against the Judicial Council referral of the Dahr al-Baidar explosives case enter a third week (sit-in at the Palace of Justice, 15 DEC); tempo down to about eight a day",
+        "LBN: PM Salam calls for firm law enforcement; about 150 soldiers and police injured in 14 days; Hezbollah keeps its cabinet seats",
+        "UNIFIL: routine operations end 31 DEC (UNSC 2790); drawdown through 2027; LBN sought an extension",
+        "Gaza: Israeli strikes continue (7-10 killed a day on 11-14 DEC); 1,773 killed since the ceasefire (13 DEC)",
+        "ISF: up to 500 personnel within 60 days of 3 DEC, temporary base in Rafah; contributors include MAR, Kosovo and ALB",
+        "Eisenkot-Trump meeting (22 DEC) expected to cover the stalled Gaza plan"
+      ],
+      "PESTM_drivers": {
+        "political": "Lebanese government asserting state monopoly on arms against Hezbollah resistance; change of Israeli government; Board of Peace and ISF command driving phase two of the Gaza plan; EGY seeks a clearer ISF mandate linked to Israeli withdrawal.",
+        "economic": "Not observed in the reviewed reporting.",
+        "social": "Sectarian dimension of Hezbollah protests spreading to Christian suburbs of Beirut; winter conditions for displaced Gazans.",
+        "technological": "Not observed in the reviewed reporting.",
+        "military": "Israeli targeted strikes in Gaza and LBN continue; ISF mission described as 'purely military'; Lebanese army deployed against Hezbollah protesters."
+      },
+      "confirmed_facts": [
+        {
+          "fact": "PM Salam chaired a security meeting: about 150 soldiers and police injured in 14 days of protests; he urged firm law enforcement.",
+          "who": "Nawaf Salam",
+          "when": "2026-12-14",
+          "source": "WarHistory (relaying Middle East Monitor)",
+          "url": "https://warhistory.org/de/maps/lebanon/2026-12-14/pm-salam-urges-strict-law-enforcement-at-grand-serail-security-meeting-as-hezbollah-protests-in-beirut-enter-second-week?amp=0",
+          "source_tier": 3
+        },
+        {
+          "fact": "On the 15th day of protests Hezbollah supporters held a sit-in outside the Palace of Justice; CTP-ISW observed a daily average of eight Hezbollah protests since 13 DEC against 21 on 1-12 DEC.",
+          "who": "Hezbollah supporters; CTP-ISW",
+          "when": "2026-12-15",
+          "source": "WarHistory (relaying CTP-ISW)",
+          "url": "https://warhistory.org/maps/lebanon/2026-12-15/hezbollah-protests-15th-day-a-sit-in-at-beiruts-justice-palace-over-the-dahr-al-baidar-referral-mp-fayyad-vows-to-stay-in-the-street-at-night-fireworks-at-forces-by-the-grand-serail?amp=1",
+          "source_tier": 3
+        },
+        {
+          "fact": "The government refused to back down on its 1 DEC decision to refer the explosives-smuggling case of 13 Hezbollah members to the Judicial Council.",
+          "who": "Lebanese government",
+          "when": "2026-12-15",
+          "source": "The National",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/15/hezbollah-targets-lebanon-justice-ministry-in-expanded-protest-campaign/",
+          "source_tier": 2
+        },
+        {
+          "fact": "UNIFIL's mandate expires on 31 DEC under UNSC Resolution 2790, opening drawdown and withdrawal through 2027; Hezbollah street mobilisation may give Iran additional leverage.",
+          "who": "UNSC; ISPI",
+          "when": "2026-12-17",
+          "source": "ISPI",
+          "url": "https://www.ispionline.it/en/publication/lebanons-reckoning-beyond-unifil-255083",
+          "source_tier": 2
+        },
+        {
+          "fact": "Gaza Health Ministry: 1,773 killed and 6,412 injured since the ceasefire of 10 OCT 2025; 10 deaths in the previous 24 hours.",
+          "who": "Gaza Health Ministry",
+          "when": "2026-12-13",
+          "source": "Turkiye Today",
+          "url": "https://www.turkiyetoday.com/region/israeli-attacks-kill-10-palestinians-in-gaza-in-24-hours-despite-ceasefire-3234447",
+          "source_tier": 3
+        },
+        {
+          "fact": "Israeli strikes killed seven people including a seven-year-old girl in Gaza on 13 DEC; eight Muslim-majority states criticised the attacks.",
+          "who": "Gaza civil defence; IDF",
+          "when": "2026-12-14",
+          "source": "Euronews",
+          "url": "https://euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi",
+          "source_tier": 2
+        },
+        {
+          "fact": "ISF commander Major General Jasper Jeffers said up to 500 troops would deploy to Gaza within the next 60 days, mainly from Kosovo, MAR, ALB, EGY and JOR.",
+          "who": "Maj Gen Jasper Jeffers (USA), ISF commander",
+          "when": "2026-12-03",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months",
+          "source_tier": 2
+        },
+        {
+          "fact": "The initial ISF deployment will operate from a temporary base in Rafah with 'purely military' tasks; Jeffers gave no detail on how Hamas would be disarmed and did not name the contributors to the initial deployment; Washington says no USA forces will deploy into Gaza.",
+          "who": "Maj Gen Jasper Jeffers",
+          "when": "2026-12-03",
+          "source": "Reuters (via Al-Monitor)",
+          "url": "https://www.al-monitor.com/originals/2026/12/us-backed-peacekeeping-force-enter-gaza-within-60-days-commander-says",
+          "source_tier": 1
+        },
+        {
+          "fact": "The IDF said it killed Nafez Sabih, head of Hamas's military wing, in a strike in Gaza City.",
+          "who": "IDF",
+          "when": "2026-12-06",
+          "source": "Times of Israel",
+          "url": "https://timesofisrael.com/israel-says-it-killed-latest-chief-of-hamas-military-wing-in-gaza-city-strike",
+          "source_tier": 2
+        }
+      ],
+      "analytic_inference": "The Lebanese state is holding its line on disarmament and Hezbollah is avoiding direct confrontation with the army, which keeps the standoff contained but unresolved. The end of UNIFIL routine operations removes a stabiliser in the south at the moment of greatest internal tension. In Gaza the new Israeli government continues strikes; the ISF pilot and the 22 DEC meeting will show whether Washington pushes the second phase of its plan.",
+      "likelihood": {
+        "term": "Likely",
+        "statement": "An initial ISF contingent will deploy into Israeli-controlled areas of Gaza within the horizon without achieving Hamas disarmament.",
+        "horizon_days": 90
+      },
+      "confidence": "Moderate",
+      "confidence_note": "Gaza and UNIFIL facts rest on tier 1-2 sources; LBN protest metrics rest on CTP-ISW relayed by a tier 3 aggregator.",
+      "NATO_relevance": "Southern Neighbourhood stability; ALB (Ally) and Kosovo (KFOR host) contributing to the ISF; Allied contributors to UNIFIL affected by the end of mandate; linkage to MENA-01.",
+      "mission_status": {
+        "physical_presence": "ISF not yet deployed (up to 500 within 60 days of 3 DEC; temporary base in Rafah). UNIFIL mandate ends 31 DEC 2026, withdrawal within one year.",
+        "legal_political_continuity": "ISF framed by the 2025 UNSC resolution and a Status of Forces Agreement signed by ISR (29 NOV); Israeli-approved mandate narrower (disarmament). UNIFIL: UNSC Resolution 2790 is final.",
+        "wider_relevance": "UNIFIL withdrawal coincides with a Hezbollah-state confrontation and continued Israeli occupation in the south; reduction of UN presence does not reduce Allied interest in LAF capacity-building."
+      },
+      "escalation_pathways": [
+        "Armed clash between Hezbollah supporters and the Lebanese army, or Hezbollah use of force against the state",
+        "Security vacuum in south LBN after the end of the UNIFIL mandate, with expanded Israeli operations",
+        "Armed clash between ISF or IDF and Hamas during weapons collection",
+        "Renewed ISR-IRN hostilities triggering Hezbollah military involvement"
+      ],
+      "what_to_monitor": [
+        "Hezbollah-government standoff: Judicial Council proceedings, any LAF action against stores, protest tempo",
+        "UNIFIL end of routine operations (31 DEC) and LAF deployment south of the Litani",
+        "ISF deployment date and contributors; Hamas position",
+        "Gaza decisions from the Eisenkot-Trump meeting (22 DEC)"
+      ],
+      "intelligence_gaps": [
+        "Hezbollah military posture in the south during the protests: not observed in the reviewed reporting",
+        "ISF deployment date within the 60-day window: no reliable reporting located",
+        "Gaza ceasefire-period casualty figures after 13 DEC: not located in the reviewed source set"
+      ],
+      "countries": [
+        "ISR",
+        "PSE",
+        "LBN"
+      ]
+    },
+    {
+      "area_id": "EF-02",
+      "area_title": "Baltic States and FIN: Airspace, Kaliningrad and Maritime Spill-over",
+      "region": "Eastern Front",
+      "area_state": "stable",
+      "priority_rank": 5,
+      "status": "No UAV incursion into Baltic or Finnish airspace located in the window. Russia continues Kaliningrad signalling after Putin's 10 DEC pledge; Lithuania says Russia is preparing infrastructure but lacks troops to reinforce the exclave and calls the 40,000-strong army claim an exaggeration (15-18 DEC); Estonian intelligence says redeployments are consistent with prior years and calls Kremlin messaging cognitive warfare (ISW, 20 DEC).",
+      "change_vs_previous": "stable",
+      "change_rationale": "State kept 'stable' by the analyst (Phase 2, 21 DEC) after review of the Kaliningrad build-up and the Lithuanian deployment. Reasons, to be stated in the products: (1) both elements predate the window - the 9-12 DEC airlift and Putin's 10 DEC pledge were recorded in HS-2026-03 without change of state, and Lithuania announced the border reinforcement on 1 DEC; (2) Allied assessments in the window point the other way - Lithuania says Russia is preparing infrastructure but cannot free up troops, its military judges a near-term build-up unlikely, and Estonian intelligence finds redeployments consistent with prior years and calls the messaging cognitive warfare; (3) the only indicator of a troop build-up (units moving from northern Ukraine, a planned 40,000-strong army) is unverified by ISW and called an exaggeration by President Nauseda; (4) no UAV incursion into Baltic or Finnish airspace located since 27 NOV. Dissenting reading recorded: ISW (18 DEC) assesses the redeployments may be preparation for a possible future Russian-initiated conflict. Trigger for escalating: independent confirmation of units transferred to Kaliningrad or a new airspace incursion.",
+      "researched_this_cycle": true,
+      "why_included": "Recurring violations of Allied airspace on the Eastern Flank; Russian military build-up in Kaliningrad bordering LTU and POL; demonstrated gaps in counter-UAS capability.",
+      "crisis_elements": [
+        "Kaliningrad: Putin pledge to reinforce (10 DEC); 20 Il-76 / An-124 arrivals on 9-12 DEC; GUR claim of a 40,000-strong army plan; Lithuania and Estonia assess no near-term troop increase",
+        "Lithuania: additional units on the Kaliningrad border (since 1 DEC); Latvia stepped-up checks; Estonia land border closed since 30 NOV",
+        "Russian \"blockade\" narratives against GBR and FRA as information operations",
+        "Ukrainian strikes on north-west RUS continue; no UAV incursion into Baltic or Finnish airspace located since 27 NOV"
+      ],
+      "PESTM_drivers": {
+        "political": "Kremlin frames Kaliningrad as threatened by NATO; Baltic governments balance deterrence against provocation.",
+        "economic": "Ukrainian strikes on north-west RUS (Leningrad Oblast) continue to put Baltic transit and ports at risk.",
+        "social": "Civil-defence alerts in border municipalities (baseline).",
+        "technological": "Russian EW diverting UAVs; national interceptor drones and counter-UAS procurement.",
+        "military": "Russian force build-up and airlift to Kaliningrad; NATO Baltic Air Policing and quick-reaction intercepts; BLR airspace used as a drone vector (baseline)."
+      },
+      "confirmed_facts": [
+        {
+          "fact": "Lithuanian Foreign Minister Budrys says Russia is preparing infrastructure in Kaliningrad but cannot free up soldiers while fighting in Ukraine; President Nauseda called the 40,000-troop claim an exaggeration (15 DEC).",
+          "who": "Kestutis Budrys; Gitanas Nauseda",
+          "when": "2026-12-18",
+          "source": "Journal Arta (Reuters)",
+          "url": "https://journalarta.com/en/2026/12/18/lithuania-putin-troops-reinforce-kaliningrad-says/",
+          "source_tier": 3
+        },
+        {
+          "fact": "Lithuanian military says a Russian troop build-up in Kaliningrad is unlikely soon, without ruling out longer-term restoration of capabilities.",
+          "who": "Lithuanian Armed Forces",
+          "when": "2026-12-15",
+          "source": "LRT",
+          "url": "https://lrt.lt/en/news-in-english/19/3145217/lithuanian-military-says-russian-troop-buildup-in-kaliningrad-unlikely-soon",
+          "source_tier": 2
+        },
+        {
+          "fact": "Estonian intelligence says Kaliningrad redeployments are consistent with prior years and calls the Kremlin's messaging a cognitive warfare effort; transport flights rose sharply in early DEC.",
+          "who": "Estonian Foreign Intelligence Service; ISW",
+          "when": "2026-12-20",
+          "source": "Institute for the Study of War (ISW)",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-20-2026",
+          "source_tier": 2
+        },
+        {
+          "fact": "A source reports units moving from northern Ukraine to Kaliningrad; ISW could not verify; GUR claims a 40,000-strong combined-arms army is planned.",
+          "who": "ISW; GUR",
+          "when": "2026-12-15",
+          "source": "Institute for the Study of War (ISW)",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-15-2026",
+          "source_tier": 2
+        },
+        {
+          "fact": "Russia reportedly sharply increased heavy transport flights to Kaliningrad: 20 Il-76 and An-124 aircraft arrived on 9-12 DEC, against a previous daily peak of three since FEB 2025; ISW describes Putin's 10 DEC remarks and the Kaliningrad build-up narrative as cognitive warfare aimed at Western audiences; Zelensky said on 10 DEC a 40,000-strong army is planned there; ISW cannot confirm any nuclear posture change after a Russian claim on 11 DEC of 'special munitions' in Kaliningrad.",
+          "who": "Russian armed forces; ISW; President Zelensky",
+          "when": "2026-12-13",
+          "source": "ISW Russian Offensive Campaign Assessment, 13 DEC 2026",
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-13-2026",
+          "source_tier": 2
+        },
+        {
+          "fact": "Six Il-76 transports arrived in Kaliningrad on 9 DEC and five Il-76 plus one An-124 on 10 DEC, according to an OSINT analyst; NATO quick-reaction alert fighters intercepted two of the transports on 9 DEC.",
+          "who": "Russian Aerospace Forces; NATO QRA; OSINT analyst Rundradion",
+          "when": "2026-12-10",
+          "source": "United24 Media",
+          "url": "https://united24media.com/world/russia-flies-record-six-il-76-transports-into-kaliningrad-as-kyiv-warns-of-40000-strong-army-25161",
+          "source_tier": 3
+        }
+      ],
+      "analytic_inference": "Kaliningrad signalling is more information operation than force build-up in the near term: Russia lacks spare troops while fighting in UKR. The risk to the area lies in airspace and maritime spill-over and in miscalculation around the exclave rather than in a deliberate attack.",
+      "likelihood": {
+        "term": "Almost certain",
+        "statement": "Further UAV incursions into Baltic or Finnish airspace within the horizon while Ukrainian strikes on north-west RUS continue.",
+        "horizon_days": 90
+      },
+      "confidence": "Moderate",
+      "confidence_note": "Kaliningrad assessments rest on Lithuanian and Estonian official statements (tier 1-2 via LRT and ISW) and OSINT flight data.",
+      "NATO_relevance": "Russian build-up adjacent to LTU and POL and the Suwalki corridor; direct violation of Allied airspace (baseline); test of NATO air policing and quick-reaction capability; enhanced Forward Land Forces host nations.",
+      "mission_status": {
+        "physical_presence": "NATO Baltic Air Policing active (quick-reaction intercepts of Russian transports on 9 DEC; scrambles on 11 and 27 NOV); Italian and Turkish detachments among rotating forces.",
+        "legal_political_continuity": "Not observed in the reviewed reporting.",
+        "wider_relevance": "Credibility of Allied deterrence around Kaliningrad and of air defence on the Eastern Flank."
+      },
+      "escalation_pathways": [
+        "Russian provocation on the LTU-Kaliningrad border exploited by the 'seizure' narrative",
+        "Deployment of nuclear-capable or additional ground forces to Kaliningrad",
+        "Drone causing casualties in a Baltic city",
+        "Incident with Russian shadow-fleet vessels or undersea infrastructure in the Gulf of Finland"
+      ],
+      "what_to_monitor": [
+        "Independent confirmation of Russian units transferred to Kaliningrad (trigger for escalating)",
+        "LTU border measures and Russian statements on Kaliningrad transit",
+        "Ukrainian strike tempo on north-west RUS and any new UAV incursion",
+        "Use of BLR airspace as a drone vector"
+      ],
+      "intelligence_gaps": [
+        "Content of the early-DEC airlift to Kaliningrad: not observed in the reviewed reporting",
+        "Any UAV incursion into Baltic or Finnish airspace in the window: not observed in the reviewed reporting"
+      ],
+      "countries": [
+        "EST",
+        "LVA",
+        "LTU",
+        "FIN",
+        "POL",
+        "RUS"
+      ]
+    },
+    {
+      "area_id": "WB-01",
+      "area_title": "Western Balkans: SRB Transition and Baric Explosion",
+      "region": "Western Balkans",
+      "area_state": "escalating",
+      "priority_rank": 6,
+      "status": "The Prva Iskra explosion of 12 DEC (16 dead, more than 1,700 injured) is now reported by the New York Times and RFE/RL, citing US and allied officials, as GRU sabotage (19 DEC, preliminary); Bloomberg reports the plant was on a list of Russian intelligence targets (20 DEC). Moscow denies involvement; Serbian authorities have not announced a cause. Evidence for an accident also emerged: a union representative says the plant stored 480 tonnes of explosives above its permitted limit. The presidential election on 27 DEC (no SNS candidate; Saicic for the student list) takes place with the investigation open.",
+      "change_vs_previous": "escalating",
+      "change_rationale": "Escalating (from new): the reported US intelligence attribution to the GRU (19 DEC) moves the sabotage reading from speculation to a preliminary allied assessment; the EU Defence Commissioner urged an investigation into possible state-sponsored terrorism (14 DEC); the death toll rose to 16. Likelihood kept Unlikely by the analyst (Phase 2, 21 DEC): US attribution anonymous and denied by RUS; no Serbian finding; a public Serbian attribution within 90 days would require investigative results and a political choice by authorities in transition. Confidence kept Low by the analyst: better sourcing (NYT, RFE/RL, Reuters, Bloomberg) but no public evidence, no on-record confirmation and contrary accident indicators. Numeric check: death toll 11 (12 DEC), 13 and 14 (13-14 DEC), 16 (19-20 DEC) as victims were recovered; injured more than 1,700 in all sources.",
+      "researched_this_cycle": true,
+      "why_included": "Mass-casualty explosion at a strategic defence plant whose output reportedly reaches UKR, in a partner state hosting Russian sabotage logistics and undergoing a leadership transition; proximity to KFOR and to Allied territory.",
+      "crisis_elements": [
+        "Attribution: US intelligence officials assess GRU sabotage (NYT, RFE/RL, 19 DEC; preliminary, not confirmed on record); Bloomberg: plant on a Russian intelligence target list (20 DEC); Russian ambassador calls the claims \"an absolute lie\"",
+        "Accident evidence: 480 tonnes of explosives stored above the permitted limit (union representative to Reuters); inspectors reportedly found immediate explosion danger earlier (BIRN); 2006 accident killed three",
+        "Investigation: organised-crime prosecutor (TOK) began the on-site investigation with army and police; servers and computers seized; security tightened at other defence sites",
+        "EU: Defence Commissioner Kubilius urged Belgrade to investigate possible state-sponsored terrorism (14 DEC)",
+        "Death toll 16, more than 1,700 injured, about 6,000 residents displaced; Kragujevac TERVO fire not linked",
+        "Political transition: presidential election 27 DEC, election silence from 24 DEC; SNS not contesting; acting President Cupic",
+        "Supply chain: Prva Iskra supplied Krusik and Sloboda; 16 tonnes were due to leave for the EU on 14 DEC (Ponos claim); loss of a rare European TNT source"
+      ],
+      "PESTM_drivers": {
+        "political": "Caretaker authorities face an attribution choice before the 27 DEC vote; an attribution to RUS would reshape SRB's balancing between Moscow and the EU.",
+        "economic": "Loss of one of Europe's few TNT producers; impact on Krusik and Sloboda output and on European ammunition supply.",
+        "social": "16 dead, more than 1,700 injured and about 6,000 displaced; public demand for transparency.",
+        "technological": "Military-grade high explosives (TNT, RDX, HMX, PETN); questions on storage safety versus deliberate initiation.",
+        "military": "Army part of the investigation; security tightened at other defence plants."
+      },
+      "confirmed_facts": [
+        {
+          "fact": "US intelligence officials told the New York Times and RFE/RL that preliminary assessments point to the GRU behind the 12 DEC Prva Iskra explosions; Moscow denies it.",
+          "who": "US and allied intelligence officials (anonymous)",
+          "when": "2026-12-19",
+          "source": "Eurasia Review (RFE/RL)",
+          "url": "https://www.eurasiareview.com/21122026-us-intelligence-links-russias-gru-to-deadly-blasts-at-serbian-arms-plant/",
+          "source_tier": 2
+        },
+        {
+          "fact": "The evidence behind the assessment has not been made public; the CIA, ODNI and White House did not confirm it; Serbia has not confirmed.",
+          "who": "CIA; ODNI; White House; Serbian authorities",
+          "when": "2026-12-20",
+          "source": "GSM Global News",
+          "url": "https://gsmglobalnews.com/article/d20261220-serbiagru1.html",
+          "source_tier": 3
+        },
+        {
+          "fact": "Bloomberg reported that Prva Iskra appeared on a list of potential targets of Russian intelligence.",
+          "who": "Bloomberg (people familiar)",
+          "when": "2026-12-20",
+          "source": "TAFS (relaying Bloomberg)",
+          "url": "https://tafs.uz/en/2026/12/20/explosions-at-serbian-prva-iskra-plant-the-plant-appeared-on-a-list-of-russian-intelligence-targets-bloomberg",
+          "source_tier": 3
+        },
+        {
+          "fact": "Serbian police sealed off the site; outgoing Defence Minister Gasic said the organised-crime prosecutor leads the investigation and sabotage is not ruled out; 14 killed.",
+          "who": "Bratislav Gasic",
+          "when": "2026-12-14",
+          "source": "Reuters (via Internazionale)",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/14/recovery-starts-and-questions-swirl-in-serbia-after-munitions-factory-blasts-kill-14",
+          "source_tier": 1
+        },
+        {
+          "fact": "EU Defence Commissioner Kubilius called on Belgrade to investigate whether the explosions were state-sponsored terrorism.",
+          "who": "Andrius Kubilius",
+          "when": "2026-12-14",
+          "source": "RFE/RL",
+          "url": "https://www.rferl.org/a/33919762.html",
+          "source_tier": 2
+        },
+        {
+          "fact": "A union representative told Reuters the plant had been storing 480 tonnes of explosives above its permitted limit; director Biocanin doubted spontaneous detonation.",
+          "who": "Union representative; Stanoje Biocanin",
+          "when": "2026-12-15",
+          "source": "RFE/RL",
+          "url": "https://www.rferl.org/a/russia-serbia-precedent-explosion-bulgaria/33921989.html",
+          "source_tier": 2
+        },
+        {
+          "fact": "The organised-crime prosecutor (TOK) began the on-site investigation with the army and police; safe corridors and expert teams to follow.",
+          "who": "Public Prosecutor's Office for Organised Crime",
+          "when": "2026-12-17",
+          "source": "N1",
+          "url": "https://n1info.rs/english/news/on-site-investigation-begins-at-baric-defense-plant/",
+          "source_tier": 2
+        },
+        {
+          "fact": "The Republic Electoral Commission cleared three candidates - Bogoljub Karic, Ivica Dacic and Radomir Saicic - for the 27 DEC presidential election; SNS is boycotting.",
+          "who": "Republic Electoral Commission",
+          "when": "2026-12-12",
+          "source": "TASS (relaying RTS)",
+          "url": "https://tass.com/world/2233975",
+          "source_tier": 3
+        },
+        {
+          "fact": "A series of powerful blasts at the Prva Iskra explosives factory in Baric, about 18 miles from Belgrade, beginning around 03:40 on 12 DEC, killed at least 14 people and injured more than 1,700; the town of about 6,000 was evacuated; acting Defence Minister Gasic said all possible causes would be investigated, including sabotage; the organised-crime prosecutor is investigating with police and the army.",
+          "who": "Serbian authorities; acting Defence Minister Bratislav Gasic",
+          "when": "2026-12-13",
+          "source": "Associated Press (via CBS News)",
+          "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+          "source_tier": 1
+        },
+        {
+          "fact": "General manager Stanoje Biocanin said the first detonation occurred in a unit storing large quantities of explosives, triggering a chain reaction; more than ten detonations in 15 minutes were recorded, equal to a magnitude 2.8 earthquake; Gasic cited no evidence that the blasts were deliberate; acting President Cupic urged media not to speculate; Russian officials denied involvement; a 2006 explosion at the plant killed three workers.",
+          "who": "Stanoje Biocanin; Bratislav Gasic; Aleksandar Cupic; Russian officials",
+          "when": "2026-12-13",
+          "source": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-13/what-we-know-serbia-prva-iskra-explosion-why-it-matters/107493994",
+          "source_tier": 2
+        }
+      ],
+      "analytic_inference": "Two readings now carry weight: deliberate sabotage, supported by a preliminary allied intelligence assessment and by the plant's place on a reported Russian target list; and an industrial accident, supported by reported over-storage and earlier safety warnings. They are not mutually exclusive: poor storage would amplify a deliberate initiation. Third-actor and internal readings remain unsupported by evidence. The caretaker authorities are unlikely to name a culprit before the 27 DEC vote; the next government will face the decision.",
+      "likelihood": {
+        "term": "Unlikely",
+        "statement": "Serbian authorities will publicly attribute the Baric explosion to deliberate action by a foreign state within the horizon.",
+        "horizon_days": 90
+      },
+      "confidence": "Low",
+      "confidence_note": "LOW CONFIDENCE on cause and attribution: the GRU attribution rests on anonymous US and allied officials relayed by tier 1-2 media, the evidence is not public, Serbia has not announced a cause and accident indicators (over-storage) exist. Event facts (casualties, damage, investigation) rest on Reuters, AP and RFE/RL and are well established.",
+      "NATO_relevance": "Possible degradation of explosives supply for ammunition reaching UKR through Allied intermediaries (CZE, POL, BGR reported); Russian sabotage logistics transiting a partner state into Allied territory; stability of SRB during transition, with implications for KFOR and Kosovo.",
+      "mission_status": {
+        "physical_presence": "No NATO presence in SRB; KFOR in Kosovo (not reviewed this cycle).",
+        "legal_political_continuity": "Not observed in the reviewed reporting.",
+        "wider_relevance": "SRB is a NATO partner (PfP) with military neutrality; EU offered assistance after the blast."
+      },
+      "escalation_pathways": [
+        "Evidence of foreign sabotage at Baric triggering a crisis in SRB-RUS relations or retaliation",
+        "Contested investigation politicised around the 27 DEC presidential election, leading to unrest or institutional deadlock",
+        "Further incidents at Serbian or regional defence plants supplying ammunition to UKR",
+        "Kosovo-related incident during the transition"
+      ],
+      "what_to_monitor": [
+        "Findings of the TOK investigation and any official US, EU or Serbian statement on attribution",
+        "Presidential election (27 DEC) and the position of the winner on attribution and on relations with RUS",
+        "Effect on Serbian ammunition output and on deliveries reaching UKR",
+        "Security incidents at other Serbian defence plants (Krusik, Sloboda, TERVO)",
+        "Kosovo: not reviewed this cycle"
+      ],
+      "intelligence_gaps": [
+        "Evidence for the GRU attribution: not public; no on-record confirmation",
+        "Cause of the first detonation (storage failure, drone, device): not determined; drone hypothesis raised by commentators, no evidence",
+        "Death toll: 14 (Reuters, 14 DEC) and 16 (NYT-sourced reports, 19-20 DEC); rising as remains are identified",
+        "Kosovo situation in the window: no reliable 14-21 DEC reporting located in the reviewed source set"
+      ],
+      "countries": [
+        "SRB"
+      ]
+    },
+    {
+      "area_id": "EF-03",
+      "area_title": "MDA and Transnistria",
+      "region": "Eastern Front",
+      "area_state": "stable",
+      "priority_rank": 7,
+      "status": "Vitaly Neagu (Sheriff-aligned former interior minister) won the Transnistrian \"presidential\" vote of 13 DEC with 72.77% on a 50.21% turnout and was inaugurated on 18 DEC. Chisinau calls the vote illegitimate but keeps dialogue; the region depends on EU markets (76.9% of exports in H1 2026) while Moscow's support is less reliable.",
+      "change_vs_previous": "stable",
+      "change_rationale": "Stable. The 13 DEC vote (baseline forward-calendar event) is closed: Neagu elected and inaugurated, continuity of Sheriff control. Numeric check: preliminary 72.81% at 81.85% of ballots counted (TASS) and final 72.77% (CEC via Novaya Gazeta Europe, GMF) are consistent; turnout 50.21%. Analyst request (Phase 2, 21 DEC): the products must explain the 'so what' for NATO (NATO_relevance).",
+      "researched_this_cycle": true,
+      "why_included": "Russian forces stationed on Moldovan territory adjacent to UKR and ROU; MDA's status potentially linked to a UKR settlement.",
+      "crisis_elements": [
+        "Neagu elected with 72.77% (turnout 50.21%), inaugurated 18 DEC; Sheriff retains control",
+        "Chisinau: vote illegitimate, dialogue maintained; reintegration through economic leverage",
+        "Economic dependence on the EU market (76.9% of exports in H1 2026); Moscow's assistance less reliable",
+        "Russian contingent of about 1,500 (baseline)"
+      ],
+      "PESTM_drivers": {
+        "political": "Leadership transition in Tiraspol to a Sheriff insider; Chisinau non-recognition; loss of Russian leverage in Gagauzia; RUS linking MDA's status to UKR negotiations (baseline).",
+        "economic": "Transnistrian exports oriented to the EU (76.9% in H1 2026, baseline); Moldovan customs and VAT extended to the region; the region's separate fiscal space is due to end by 2030 (Jamestown).",
+        "social": "Higher turnout than in 2021 and 2025 may be used by Tiraspol to claim legitimacy.",
+        "technological": "Not observed in the reviewed reporting.",
+        "military": "Russian contingent in Transnistria (approx. 1,500)."
+      },
+      "confirmed_facts": [
+        {
+          "fact": "Transnistria's CEC announced that with all ballots counted Neagu won 72.77% of the vote; his election means Sheriff will retain its grip on power.",
+          "who": "Transnistrian CEC",
+          "when": "2026-12-14",
+          "source": "Novaya Gazeta Europe",
+          "url": "https://novayagazeta.eu/amp/en/articles/2026/12/16/we-need-to-negotiate-en",
+          "source_tier": 2
+        },
+        {
+          "fact": "Preliminary result: Neagu 72.81% after 81.85% of ballots counted; turnout 50.21%.",
+          "who": "Transnistrian CEC",
+          "when": "2026-12-14",
+          "source": "TASS",
+          "url": "https://tass.com/world/2234427",
+          "source_tier": 3
+        },
+        {
+          "fact": "Vitali Neagu was sworn in as president of the unrecognised region.",
+          "who": "Vitali Neagu",
+          "when": "2026-12-18",
+          "source": "TASS",
+          "url": "https://tass.com/world/2238145",
+          "source_tier": 3
+        },
+        {
+          "fact": "76.9% of Transnistria's exports in H1 2026 went to EU member states.",
+          "who": "Informat.ro",
+          "when": "2026-12-14",
+          "source": "Informat.ro",
+          "url": "https://informat.ro/en/international/elections-in-transnistria-polling-stations-close-vote-counting-begins-152167",
+          "source_tier": 3
+        },
+        {
+          "fact": "Analysis of Neagu's succession, the role of Sheriff and implications for Moldova's reintegration efforts.",
+          "who": "GMF (Kingston-Cox, Plesca)",
+          "when": "2026-12-15",
+          "source": "German Marshall Fund",
+          "url": "https://www.gmfus.org/news/transnistrias-new-president-and-business-separation",
+          "source_tier": 2
+        }
+      ],
+      "analytic_inference": "Continuity in Tiraspol under a Sheriff insider keeps the region pragmatic towards the EU market and dependent on Chisinau for trade, while politically loyal to Moscow. Kinetic escalation remains unlikely; Russian leverage inside MDA is weaker than in previous years.",
+      "likelihood": {
+        "term": "Unlikely",
+        "statement": "Kinetic escalation involving Russian forces in Transnistria within the horizon.",
+        "horizon_days": 90
+      },
+      "confidence": "Moderate",
+      "confidence_note": "Election figures come from Transnistrian authorities relayed by Russian and regional media (tier 2-3) and reconcile with each other.",
+      "NATO_relevance": "So what for NATO: (1) continuity under a Sheriff insider lowers the near-term risk of a Russian-engineered crisis on the border of ROU (Ally) and near Odesa, so no change of Allied posture is indicated; (2) the Russian contingent (about 1,500) stays on Moldovan soil and remains a lever Moscow can bring into any USA-RUS-UKR settlement (federalisation or neutrality of MDA); (3) Tiraspol's dependence on the EU market (76.9% of exports in H1 2026) gives Chisinau and the EU, not Moscow, the main economic leverage, which supports MDA's EU path and the stability of NATO's south-eastern flank; (4) the region remains a potential base for hybrid action against MDA and ROU, to be read together with HY-01 and CAND-BS.",
+      "mission_status": {
+        "physical_presence": "No NATO presence; Russian contingent (approx. 1,500) in Transnistria.",
+        "legal_political_continuity": "Not observed in the reviewed reporting.",
+        "wider_relevance": "Black Sea and Eastern Flank stability; outcome linked to UKR negotiations."
+      },
+      "escalation_pathways": [
+        "New Tiraspol leader adopting a confrontational line with Chisinau",
+        "Inclusion of Moldovan federalisation in a USA-RUS framework",
+        "Hybrid destabilisation in Gagauzia after the defeat of Moscow's candidate"
+      ],
+      "what_to_monitor": [
+        "Neagu's first policy statements and contacts with Moscow and Chisinau",
+        "Gas and energy supply to Transnistria in winter",
+        "Chisinau reintegration measures and Gagauzia"
+      ],
+      "intelligence_gaps": [
+        "Moscow's official reaction to Neagu's election: not observed in the reviewed reporting",
+        "Date of the Gagauzia vote (baseline gap): still not located"
+      ],
+      "countries": [
+        "MDA",
+        "RUS"
+      ]
+    },
+    {
+      "area_id": "CA-01",
+      "area_title": "South Caucasus",
+      "region": "Caucasus",
+      "area_state": "stable",
+      "priority_rank": 8,
+      "status": "ARM-AZE peace consolidates: on 15 DEC the USA, ARM, AZE, TUR, KAZ and UZB signed the TRIPP Accords Declaration at the G20 in Miami, and Pashinyan noted no gunfire on the border. The EAEU and CIS informal summits in St Petersburg (21 DEC) are the test of Moscow's response: on 8 DEC KAZ published a draft decree on suspending the EAEU Treaty with respect to ARM. In GEO the Constitutional Court heard closing arguments in the case to ban five opposition parties (15 DEC) and rejected a motion to terminate it.",
+      "change_vs_previous": "stable",
+      "change_rationale": "Stable. The 15 DEC GEO hearing (baseline forward-calendar event) is closed; the TRIPP declaration widens the USA-backed corridor; the EAEU decision on ARM is pending at the time of writing (summit on 21 DEC).",
+      "researched_this_cycle": true,
+      "why_included": "Shift of the regional order away from RUS; USA-backed connectivity corridor (TRIPP); GEO's trajectory affecting a NATO aspirant partner.",
+      "crisis_elements": [
+        "TRIPP Accords Declaration signed by USA, ARM, AZE, TUR, KAZ and UZB (15 DEC, Doral)",
+        "EAEU: KAZ draft decree on suspending the EAEU Treaty with respect to ARM (8 DEC); informal EAEU and CIS summits in St Petersburg (21 DEC), Pashinyan-Putin meeting announced by Pashinyan",
+        "GEO: Constitutional Court closing arguments on banning five opposition parties (15 DEC); motion to terminate rejected; ruling pending",
+        "ARM-AZE border calm (Pashinyan, 14 DEC)"
+      ],
+      "PESTM_drivers": {
+        "political": "Moscow forcing a binary EU/EAEU choice on Yerevan; Georgian Dream pursuing the opposition ban; EU sustaining its presence in GEO.",
+        "economic": "EAEU suspension risk (EAEU report estimates trade between ARM and EAEU states would fall 55.6%); Russian import bans on Armenian goods (baseline).",
+        "social": "Continuous pro-EU protest in GEO since NOV 2024.",
+        "technological": "Not observed in the reviewed reporting.",
+        "military": "Phased withdrawal of FSB border guards from ARM (baseline); status of the Russian 102nd base at Gyumri not addressed in the reviewed reporting."
+      },
+      "confirmed_facts": [
+        {
+          "fact": "Trump joined the leaders of Armenia, Azerbaijan, Kazakhstan, Uzbekistan and Turkiye in signing the TRIPP Accords Declaration in Doral.",
+          "who": "Donald Trump; Nikol Pashinyan; Ilham Aliyev; Erdogan; Tokayev; Mirziyoyev",
+          "when": "2026-12-15",
+          "source": "Georgia Today",
+          "url": "https://georgiatoday.ge/g20-addresses-ukraine-war-as-armenia-and-azerbaijan-advance-regional-cooperation/",
+          "source_tier": 3
+        },
+        {
+          "fact": "Pashinyan credited Trump with helping establish peace and highlighted the absence of gunfire and casualties along the border.",
+          "who": "Nikol Pashinyan",
+          "when": "2026-12-14",
+          "source": "A News",
+          "url": "https://www.anews.com.tr/world/2026/12/14/armenian-premier-credits-trump-for-peace-with-azerbaijan-says-border-remains-calm",
+          "source_tier": 3
+        },
+        {
+          "fact": "Kazakhstan published on 8 DEC a draft government resolution approving a draft presidential decree authorising an agreement to suspend the 2014 EAEU Treaty with respect to Armenia; Pashinyan said he did not intervene to have it withdrawn.",
+          "who": "Government of Kazakhstan; Nikol Pashinyan",
+          "when": "2026-12-11",
+          "source": "Armenpress",
+          "url": "https://armenpress.am/en/article/1267978",
+          "source_tier": 2
+        },
+        {
+          "fact": "Pashinyan said he would meet Putin on 21 DEC in St Petersburg within the informal EAEU and CIS summits.",
+          "who": "Nikol Pashinyan",
+          "when": "2026-12-11",
+          "source": "Mediamax",
+          "url": "https://mediamax.am/en/news/foreignpolicy/62718",
+          "source_tier": 3
+        },
+        {
+          "fact": "Georgian Dream representative Gorduladze delivered closing arguments on 15 DEC in the case to ban five opposition parties.",
+          "who": "Archil Gorduladze (Georgian Dream)",
+          "when": "2026-12-15",
+          "source": "Georgia Today",
+          "url": "https://georgiatoday.ge/georgian-dream-delivers-closing-arguments-in-opposition-party-ban-case-at-constitutional-court/",
+          "source_tier": 3
+        },
+        {
+          "fact": "The Constitutional Court rejected a motion by For Georgia to terminate proceedings in the party-ban case.",
+          "who": "Constitutional Court of Georgia",
+          "when": "2026-12-15",
+          "source": "Georgia Today",
+          "url": "https://georgiatoday.ge/constitutional-court-rejects-for-georgia-motion-to-terminate-proceedings-in-party-ban-case/",
+          "source_tier": 3
+        }
+      ],
+      "analytic_inference": "Washington is locking in the ARM-AZE settlement through TRIPP and extending it to Central Asia and TUR, reducing Russian leverage. Moscow's main counter-lever is economic: a suspension of the EAEU Treaty for ARM. Large-scale hostilities remain highly unlikely. In GEO a ban ruling would close the democratic space further.",
+      "likelihood": {
+        "term": "Highly unlikely",
+        "statement": "Resumption of large-scale ARM-AZE hostilities within the horizon.",
+        "horizon_days": 90
+      },
+      "confidence": "Moderate",
+      "confidence_note": "ARM items rest on Armenpress and Mediamax (tier 2-3); GEO items on Georgia Today (tier 3); TRIPP signing confirmed by several outlets.",
+      "NATO_relevance": "Partners ARM, AZE and GEO; erosion of Russian military presence in the South Caucasus; GEO's Euro-Atlantic aspiration under strain; Black Sea connectivity.",
+      "mission_status": {
+        "physical_presence": "EU Monitoring Mission in GEO extended for two years (4 DEC). EU Mission in Armenia (EUMA) status in the window: not observed in the reviewed reporting. FSB border guards to withdraw from ARM by 2029.",
+        "legal_political_continuity": "EUMM GEO mandate renewed for two years.",
+        "wider_relevance": "USA-led TRIPP and Aliyev-Trump contacts reinforce a Western-anchored corridor bypassing RUS and IRN."
+      },
+      "escalation_pathways": [
+        "EAEU suspension of ARM followed by wider Russian trade or energy coercion",
+        "Russian pressure on the 102nd base question",
+        "Mass protest and crackdown in GEO around the party-ban ruling"
+      ],
+      "what_to_monitor": [
+        "EAEU decision or deferral on ARM and outcome of the Pashinyan-Putin meeting (21 DEC)",
+        "GEO Constitutional Court ruling on the party ban",
+        "TRIPP implementation steps",
+        "Armenian referendum timeline"
+      ],
+      "intelligence_gaps": [
+        "Outcome of the 21 DEC EAEU and CIS summits: not available at the time of writing",
+        "Date of the GEO Constitutional Court ruling: not announced"
+      ],
+      "countries": [
+        "ARM",
+        "AZE",
+        "GEO"
+      ]
+    }
+  ],
+  "forward_calendar": [
+    {
+      "date": "2026-12-14",
+      "date_end": "2027-02-01",
+      "date_precision": "window",
+      "event": "Initial ISF deployment in Gaza (up to 500 personnel within 60 days of 3 DEC)",
+      "countries": [
+        "ISR",
+        "USA",
+        "ALB",
+        "MAR",
+        "EGY",
+        "JOR"
+      ],
+      "type": "military",
+      "status": "expected",
+      "linked_area": "MENA-02",
+      "why_it_matters": "First foreign force in Gaza; contact with Hamas on disarmament is the main friction point.",
+      "next_cycle_trigger": "Deployment date, contributors, rules of engagement, first incidents.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months",
+      "source_tier": 2
+    },
+    {
+      "date": "2026-12-21",
+      "date_end": null,
+      "date_precision": "day",
+      "event": "Informal EAEU and CIS summit, St Petersburg; expected Pashinyan-Putin meeting",
+      "countries": [
+        "ARM",
+        "RUS",
+        "BLR",
+        "KAZ",
+        "KGZ"
+      ],
+      "type": "summit",
+      "status": "expected",
+      "linked_area": "CA-01",
+      "why_it_matters": "Possible first formal step towards suspending the EAEU Treaty for ARM.",
+      "next_cycle_trigger": "Decision, deferral or bilateral outcome on the suspension of the EAEU Treaty for ARM (KAZ draft of 8 DEC)",
+      "source": "Armenpress",
+      "url": "https://armenpress.am/en/article/1267973",
+      "source_tier": 2
+    },
+    {
+      "date": "2026-12-22",
+      "date_end": null,
+      "date_precision": "day",
+      "event": "Eisenkot-Trump meeting at Mar-a-Lago (Iran, Gaza)",
+      "countries": [
+        "ISR",
+        "USA",
+        "IRN"
+      ],
+      "type": "diplomatic",
+      "status": "scheduled",
+      "linked_area": "MENA-01",
+      "why_it_matters": "First in-person meeting; decision point on renewed strikes on IRN and on the Gaza plan",
+      "next_cycle_trigger": "Any agreement on the scope of strikes on IRN; Gaza second-phase steps",
+      "source": "Times of Israel",
+      "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/",
+      "source_tier": 2
+    },
+    {
+      "date": "2026-12-24",
+      "date_end": "2026-12-26",
+      "date_precision": "window",
+      "event": "Holiday ceasefire in UKR (western Christmas window), confirmed by the Kremlin on 14 DEC",
+      "countries": [
+        "UKR",
+        "RUS"
+      ],
+      "type": "military",
+      "status": "scheduled",
+      "linked_area": "EF-01",
+      "why_it_matters": "Covers Ukrainian Christmas (25 DEC); not yet agreed.",
+      "next_cycle_trigger": "Compliance; the Russian MoD text gives 24-25 DEC (23:01-23:01 Kyiv time) against announced 24-26 DEC",
+      "source": "Institute for the Study of War (ISW)",
+      "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-14-2026",
+      "source_tier": 2
+    },
+    {
+      "date": "2026-12-24",
+      "date_end": "2027-01-08",
+      "date_precision": "window",
+      "event": "Continuous ceasefire proposed by Zelensky (24 DEC - 8 JAN)",
+      "countries": [
+        "UKR",
+        "RUS"
+      ],
+      "type": "diplomatic",
+      "status": "possible",
+      "linked_area": "EF-01",
+      "why_it_matters": "Would bridge the three holiday windows into a 16-day ceasefire",
+      "next_cycle_trigger": "Kremlin response; Putin has rejected all extended ceasefires so far",
+      "source": "Institute for the Study of War (ISW)",
+      "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-18-2026",
+      "source_tier": 2
+    },
+    {
+      "date": "2026-12-27",
+      "date_end": null,
+      "date_precision": "day",
+      "event": "SRB presidential election (SNS not fielding a candidate; three candidates cleared)",
+      "countries": [
+        "SRB"
+      ],
+      "type": "election",
+      "status": "scheduled",
+      "linked_area": "WB-01",
+      "why_it_matters": "Completes SRB's transition after the student-list victory of OCT; SNS boycott tests the legitimacy of the outcome.",
+      "next_cycle_trigger": "Result; position of the winner on the Prva Iskra attribution and on RUS; election silence from 24 DEC",
+      "source": "Reuters (via StreetInsider)",
+      "url": "https://www.streetinsider.com/Reuters/Serbia+presidential+election+set+for+December+27/27404481.html",
+      "source_tier": 1
+    },
+    {
+      "date": "2026-12-31",
+      "date_end": null,
+      "date_precision": "day",
+      "event": "UNIFIL mandate ends; one-year withdrawal begins",
+      "countries": [
+        "LBN",
+        "ISR"
+      ],
+      "type": "deadline",
+      "status": "scheduled",
+      "linked_area": "MENA-02",
+      "why_it_matters": "End of the UN presence in south LBN during a Hezbollah-state confrontation and continued Israeli occupation.",
+      "next_cycle_trigger": "Drawdown pace; LAF deployment; Israeli operations in the south.",
+      "source": "United Nations Peacekeeping (UNIFIL)",
+      "url": "https://peacekeeping.un.org/en/node/130538",
+      "source_tier": 1
+    },
+    {
+      "date": "2026-12-31",
+      "date_end": "2027-01-02",
+      "date_precision": "window",
+      "event": "Holiday ceasefire in UKR (first window), agreed by Trump and Putin",
+      "countries": [
+        "UKR",
+        "RUS",
+        "USA"
+      ],
+      "type": "military",
+      "status": "scheduled",
+      "linked_area": "EF-01",
+      "why_it_matters": "First agreed nationwide pause; test of Russian compliance.",
+      "next_cycle_trigger": "Compliance, violations, any extension.",
+      "source": "Reuters (via The Standard)",
+      "url": "https://www.thestandard.com.hk/world/article/351164/Russias-Putin-agrees-to-a-holiday-ceasefire-in-Ukraine",
+      "source_tier": 1
+    },
+    {
+      "date": "2026-12-31",
+      "date_end": null,
+      "date_precision": "month",
+      "event": "Final POW exchange of 700 per side expected before end-2026 (Budanov)",
+      "countries": [
+        "UKR",
+        "RUS"
+      ],
+      "type": "diplomatic",
+      "status": "expected",
+      "linked_area": "EF-01",
+      "why_it_matters": "Completes the 3,404-person exchange agreed on 11 DEC",
+      "next_cycle_trigger": "Exchange carried out or blocked (Kostyukov blamed UKR for disruption on 20 DEC)",
+      "source": "Institute for the Study of War (ISW)",
+      "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-16-2026",
+      "source_tier": 2
+    },
+    {
+      "date": "2027-01",
+      "date_end": null,
+      "date_precision": "month",
+      "event": "SVK snap parliamentary election (not called as of 21 DEC)",
+      "countries": [
+        "SVK"
+      ],
+      "type": "election",
+      "status": "possible",
+      "linked_area": "CAND-CE",
+      "why_it_matters": "Could shift SVK's position on UKR and NATO.",
+      "next_cycle_trigger": "No snap election called as of 21 DEC (not observed in the reviewed reporting); drop if not called by mid-JAN",
+      "source": "European Pravda",
+      "url": "https://www.eurointegration.com.ua/eng/news/2026/10/1/7246677/",
+      "source_tier": 3
+    },
+    {
+      "date": "2027-01-01",
+      "date_end": null,
+      "date_precision": "day",
+      "event": "IRN ban on Hormuz transit for ships calling at Israeli ports takes effect",
+      "countries": [
+        "IRN",
+        "ISR"
+      ],
+      "type": "legal",
+      "status": "scheduled",
+      "linked_area": "MENA-01",
+      "why_it_matters": "Extends Iranian restrictions to any flag, including Allied merchant fleets.",
+      "next_cycle_trigger": "Any enforcement action (seizure, attack, denial of passage) against a vessel.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+      "source_tier": 2
+    },
+    {
+      "date": "2027-01-03",
+      "date_end": null,
+      "date_precision": "day",
+      "event": "Democrats take control of both chambers of the USA Congress",
+      "countries": [
+        "USA"
+      ],
+      "type": "legal",
+      "status": "scheduled",
+      "linked_area": "MENA-01",
+      "why_it_matters": "Possible restrictions on funding of the Iran war; stopgap funding runs to 19 MAR",
+      "next_cycle_trigger": "Any war-powers or funding measure on IRN",
+      "source": "Al Jazeera",
+      "url": "https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade",
+      "source_tier": 2
+    },
+    {
+      "date": "2027-01-06",
+      "date_end": "2027-01-08",
+      "date_precision": "window",
+      "event": "Holiday ceasefire in UKR (Orthodox Christmas window)",
+      "countries": [
+        "UKR",
+        "RUS",
+        "USA"
+      ],
+      "type": "military",
+      "status": "scheduled",
+      "linked_area": "EF-01",
+      "why_it_matters": "Second pause; pattern for any wider ceasefire.",
+      "next_cycle_trigger": "Compliance, violations.",
+      "source": "Reuters (via The Standard)",
+      "url": "https://www.thestandard.com.hk/world/article/351164/Russias-Putin-agrees-to-a-holiday-ceasefire-in-Ukraine",
+      "source_tier": 1
+    },
+    {
+      "date": "2027-01-15",
+      "date_end": "2027-01-31",
+      "date_precision": "window",
+      "event": "Rescheduled European Council meeting on the MFF (replacing the cancelled 17-18 DEC meeting); UKR funding date not set",
+      "countries": [
+        "UKR"
+      ],
+      "type": "summit",
+      "status": "expected",
+      "linked_area": "EF-01",
+      "why_it_matters": "Next EU leaders' decision point on UKR funding for 2027 and beyond.",
+      "next_cycle_trigger": "Exact date; whether UKR funding (EUR 45bn loan) is on the agenda.",
+      "source": "European Pravda",
+      "url": "https://www.eurointegration.com.ua/eng/news/2026/12/10/7251838/",
+      "source_tier": 3
+    },
+    {
+      "date": "2027-01-29",
+      "date_end": null,
+      "date_precision": "day",
+      "event": "UKR martial law and general mobilisation expire unless extended",
+      "countries": [
+        "UKR"
+      ],
+      "type": "deadline",
+      "status": "scheduled",
+      "linked_area": "EF-01",
+      "why_it_matters": "Routine extension expected; non-extension would signal a ceasefire or election path.",
+      "next_cycle_trigger": "Rada vote and duration of extension.",
+      "source": "Ukrainska Pravda",
+      "url": "https://www.pravda.com.ua/eng/news/2026/10/26/8059735/",
+      "source_tier": 3
+    },
+    {
+      "date": "2027-02-12",
+      "date_end": "2027-02-14",
+      "date_precision": "window",
+      "event": "Munich Security Conference",
+      "countries": [
+        "DEU"
+      ],
+      "type": "summit",
+      "status": "expected",
+      "linked_area": "EF-01",
+      "why_it_matters": "Allied positions on guarantees and negotiations; possible venue for USA-European-UKR contacts.",
+      "next_cycle_trigger": "Organiser confirmation of dates; announced participation.",
+      "source": "Vendelux event listing",
+      "url": "https://vendelux.com/app/event/munich-security-conference-2027/31af6735-9d63-4897-b0fa-94c22c9d390d",
+      "source_tier": 3
+    },
+    {
+      "date": "2027-02-28",
+      "date_end": null,
+      "date_precision": "day",
+      "event": "First anniversary of the USA-Israeli war on IRN",
+      "countries": [
+        "IRN",
+        "USA",
+        "ISR"
+      ],
+      "type": "anniversary",
+      "status": "scheduled",
+      "linked_area": "MENA-01",
+      "why_it_matters": "Symbolic date for Iranian or proxy action.",
+      "next_cycle_trigger": "Incidents around the date.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+      "source_tier": 2
+    },
+    {
+      "date": "2027-03",
+      "date_end": null,
+      "date_precision": "month",
+      "event": "IAEA Board of Governors (early MAR, date not set)",
+      "countries": [
+        "IRN"
+      ],
+      "type": "diplomatic",
+      "status": "expected",
+      "linked_area": "MENA-01",
+      "why_it_matters": "Further action on IRN after the OCT referral to the UNSC.",
+      "next_cycle_trigger": "Agenda and any resolution on IRN.",
+      "source": "Arms Control Association",
+      "url": "https://www.armscontrol.org/node/15501",
+      "source_tier": 2
+    },
+    {
+      "date": "2027-03-07",
+      "date_end": null,
+      "date_precision": "day",
+      "event": "EST parliamentary election",
+      "countries": [
+        "EST"
+      ],
+      "type": "election",
+      "status": "scheduled",
+      "linked_area": "EF-02",
+      "why_it_matters": "Frontline Ally election exposed to Russian interference (also HY-01).",
+      "next_cycle_trigger": "Interference reports; campaign incidents.",
+      "source": "Estonian Electoral Office",
+      "url": "https://www.valimised.ee/en/riigikogu-elections-2027",
+      "source_tier": 1
+    },
+    {
+      "date": "2027-04-18",
+      "date_end": null,
+      "date_precision": "day",
+      "event": "FIN parliamentary election (beyond the 90-day horizon)",
+      "countries": [
+        "FIN"
+      ],
+      "type": "election",
+      "status": "scheduled",
+      "linked_area": "EF-02",
+      "why_it_matters": "Frontline Ally election; possible interference.",
+      "next_cycle_trigger": "Campaign interference reports.",
+      "source": "City of Helsinki",
+      "url": "https://www.hel.fi/en/decision-making/get-involved/elections-and-voting/parliamentary-elections-2027",
+      "source_tier": 1
+    }
+  ],
+  "candidate_areas": [
+    {
+      "candidate_id": "CAND-CE",
+      "title": "Central Europe: SVK political crisis",
+      "trigger_events": [
+        "2027-01 possible SVK snap election (not called as of 21 DEC)"
+      ],
+      "entry_criteria": "Election formally called and a credible prospect of a shift in SVK's position on UKR or NATO.",
+      "status": "watch"
+    },
+    {
+      "candidate_id": "CAND-BS",
+      "title": "Black Sea: kinetic spill-over on ROU and BGR waters",
+      "trigger_events": [
+        "2026-12-18 three merchant ships struck by drones in Romanian territorial waters",
+        "2026-12-19 drone intercepted in Romanian airspace"
+      ],
+      "entry_criteria": "Repeated strikes inside Allied territorial waters or airspace attributed to RUS by an Allied government, or an Article 4 request.",
+      "status": "watch"
+    }
+  ],
+  "analyst_amendments": "Phase 2 (21 DEC 2026), analyst decisions: (1) EF-02 kept 'stable' after review of the Kaliningrad build-up and the Lithuanian deployment; the products must state the reasons for the assessment and the dissenting ISW reading; (2) WB-01 set to 'escalating' with likelihood kept at 'Unlikely' (US attribution anonymous and denied by RUS; no Serbian finding) and confidence kept at 'Low'; the products must explain the assessment; (3) EF-03: the products must explain the 'so what' for NATO; (4) remaining proposals accepted: HY-01 'escalating' (from stable), MENA-02 'stable' (from escalating), EF-01 'stable', MENA-01 'escalating' with likelihood 'Possible', CA-01 'stable'; priority order unchanged; CAND-BS added as watch. Register confirmed by the analyst on 21 DEC 2026 (priority order EF-01, MENA-01, HY-01, MENA-02, EF-02, WB-01, EF-03, CA-01). Phase 2 continuation (21 DEC 2026), analyst decisions on the NATO risk matrix: impact scores confirmed; KJ1 replaced in the matrix by R-UKR (RUS-NATO incident by miscalculation, Possible, impact 5); KJ3 kept with its original wording (Highly likely, impact 4); new risk R-P0 (expansion of Phase Zero operations, Possible, impact 4.5); matrix added to M1 and M2. Phase 4 QC (HS-2026-04-QC): PASS, no critical issues; register approved 21 DEC 2026 and products issued as HS-2026-04-M1 and HS-2026-04-M2.",
+  "house_style": "English only; ISO 3166-1 alpha-3 country codes; dates '14 DEC' or '14 December'; corrections marked 'CORRECTION:'.",
+  "nato_risk_matrix": {
+    "scale_note": "Impact on NATO on a 1-5 scale (1 Minimal, 2 Minor, 3 Moderate, 4 Major, 5 Severe); horizon 90 days. KJ1 is not plotted: the war in UKR is the context, not the risk event for NATO; its NATO risk is expressed as R-UKR.",
+    "items": [
+      {
+        "id": "R-UKR",
+        "linked_area": "EF-01",
+        "statement": "Spill-over from the RUS-UKR war: a RUS-NATO military incident by miscalculation (direct engagement between Allied and Russian forces, or a strike or drone causing casualties on Allied territory or in Allied waters).",
+        "likelihood": "Possible",
+        "impact": 5,
+        "confidence": "Moderate",
+        "source_of_likelihood": "Analyst decision (Phase 2 continuation, 21 DEC); basis: drones struck three merchant ships in Romanian territorial waters (18 DEC) and repeated intercepts; no casualty-causing incident or direct engagement to date."
+      },
+      {
+        "id": "R-P0",
+        "linked_area": "HY-01",
+        "statement": "Expansion of Russian Phase Zero operations: Russian sabotage on Allied territory causing casualties or significant damage, or a successful attack on a NATO base or critical infrastructure, publicly attributed to RUS.",
+        "likelihood": "Possible",
+        "impact": 4.5,
+        "confidence": "Moderate",
+        "source_of_likelihood": "Analyst decision (Phase 2 continuation, 21 DEC); basis: foiled plots against the Mihail Kogalniceanu air base and defence industry in ROU (17 DEC); reported GRU role in the Prva Iskra explosion in SRB (not an Ally; unconfirmed)."
+      },
+      {
+        "id": "KJ2",
+        "linked_area": "MENA-01",
+        "statement": "Large-scale USA and/or Israeli strikes on Iranian territory resume.",
+        "likelihood": "Possible",
+        "impact": 4.5,
+        "confidence": "Moderate"
+      },
+      {
+        "id": "KJ3",
+        "linked_area": "HY-01",
+        "statement": "At least one further Russian sabotage or targeted-violence plot against a European Ally is publicly attributed.",
+        "likelihood": "Highly likely",
+        "impact": 4,
+        "confidence": "Moderate"
+      },
+      {
+        "id": "KJ7",
+        "linked_area": "EF-03",
+        "statement": "Russian forces in Transnistria are involved in kinetic escalation.",
+        "likelihood": "Unlikely",
+        "impact": 4,
+        "confidence": "Moderate"
+      },
+      {
+        "id": "KJ6",
+        "linked_area": "WB-01",
+        "statement": "SRB authorities publicly attribute the Baric explosion to a foreign state.",
+        "likelihood": "Unlikely",
+        "impact": 3.5,
+        "confidence": "Low"
+      },
+      {
+        "id": "KJ8",
+        "linked_area": "CA-01",
+        "statement": "Large-scale ARM-AZE hostilities resume.",
+        "likelihood": "Highly unlikely",
+        "impact": 3.5,
+        "confidence": "Moderate"
+      },
+      {
+        "id": "KJ5",
+        "linked_area": "EF-02",
+        "statement": "Further UAV incursions into Baltic or Finnish airspace.",
+        "likelihood": "Almost certain",
+        "impact": 2.5,
+        "confidence": "Moderate"
+      },
+      {
+        "id": "KJ4",
+        "linked_area": "MENA-02",
+        "statement": "An initial ISF contingent deploys in Gaza without achieving Hamas disarmament.",
+        "likelihood": "Likely",
+        "impact": 2,
+        "confidence": "Moderate"
+      }
+    ]
+  }
+}
