@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-xd4J3Zrgd9ijbcf+89GJ4IMaiAuwuP6hbVLYSir1jfU=' 'sha256-nxZACxdlblyEZdwuSm4CqfHuBAIF1o9NBsbeSSboLEU='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://intelg2-htm.goatcounter.com; font-src 'self' data:; connect-src 'self' https://intelg2-htm.goatcounter.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8r9x4z4wXz5bexYSFli50eqSZoF/CNPBbzRn7ghc2Gw=' 'sha256-nxZACxdlblyEZdwuSm4CqfHuBAIF1o9NBsbeSSboLEU='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://intelg2-htm.goatcounter.com; font-src 'self' data:; connect-src 'self' https://intelg2-htm.goatcounter.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0a0e13"><meta name="description" content="Possible and confirmed Russian or Russia-proxy hybrid activity, and long-range strikes in the Russia-Ukraine war. Open-source data.">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Hybrid Monitor">
@@ -58,9 +58,9 @@ button{font:inherit;color:inherit;cursor:pointer}
   #view-hybrid{grid-template-areas:"brief" "filters" "globe" "europe" "balkans" "nafrica" "caucasus" "mideast" "summary" "trend"}
   #view-ukraine{grid-template-areas:"brief" "globe" "rudrones" "rumissiles" "uastrikes" "ruclaims" "trendua"}
 }
-#view-hs{grid-template-areas:"hshead" "globe" "hslist" "hsdetail" "hscal";grid-template-columns:minmax(0,1fr)}
-@media (min-width:721px){#view-hs{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"hshead hshead" "globe globe" "hslist hsdetail" "hscal hscal"}}
-@media (min-width:1101px){#view-hs{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1.1fr);grid-template-areas:"hshead hshead hshead" "hslist globe hsdetail" "hscal hscal hscal"}#view-hs .globe{align-self:start}}
+#view-hs{grid-template-areas:"hshead" "globe" "hslist" "hsdetail" "hsrisk" "hscal";grid-template-columns:minmax(0,1fr)}
+@media (min-width:721px){#view-hs{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"hshead hshead" "globe globe" "hslist hsdetail" "hsrisk hsrisk" "hscal hscal"}}
+@media (min-width:1101px){#view-hs{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1.1fr);grid-template-areas:"hshead hshead hshead" "hslist globe hsdetail" "hsrisk hsrisk hsrisk" "hscal hscal hscal"}#view-hs .globe{align-self:start}}
 body.v-hs #layer,body.v-hs #tf-globe,body.v-hs #jump,body.v-hs .globe-legend,body.v-hs #globe>.note:not(.hs-only),body.v-hs .foot{display:none!important}
 .hs-only{display:none}body.v-hs .hs-only{display:block}
 .hs-head{grid-area:hshead}.hs-list{grid-area:hslist}.hs-detail{grid-area:hsdetail}
@@ -81,6 +81,22 @@ body.v-hs #layer,body.v-hs #tf-globe,body.v-hs #jump,body.v-hs .globe-legend,bod
 .hs-facts{width:100%;border-collapse:collapse;font-size:12.5px}.hs-facts th{font-family:var(--f-mono);font-weight:500;font-size:10.5px;color:var(--muted);text-transform:uppercase;border-bottom:1px solid var(--line2);padding:4px 6px;text-align:left}.hs-facts td{border-bottom:1px solid var(--line);padding:5px 6px;vertical-align:top;line-height:1.4}.hs-facts .c{text-align:center;white-space:nowrap}
 .hs-prev{font-size:12px;color:var(--muted);border:1px dashed var(--line2);border-radius:6px;padding:6px 8px}
 .hs-sel{background:var(--panel2);color:var(--fg);border:1px solid var(--line2);border-radius:6px;padding:3px 6px;font-family:var(--f-mono);font-size:12px}
+.hs-risk{grid-area:hsrisk}
+.hsr-wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}.hsr-plot{max-width:860px;width:100%;margin:0 auto}
+.hsr-plot{position:relative}.hsr-plot svg{display:block;width:100%;height:auto;overflow:visible}
+.hsr-plot text{font-family:var(--f-mono);fill:var(--muted)}
+.hsr-q{font-family:var(--f-display)!important;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.hsr-pt{cursor:pointer}.hsr-pt:focus{outline:none}.hsr-pt:focus-visible .hsr-dot,.hsr-pt.on .hsr-dot{stroke:#fff;stroke-width:2.5}
+.hsr-pt text{font-size:11.5px;font-weight:600;fill:var(--fg);paint-order:stroke;stroke:var(--bg);stroke-width:3px}
+.hsr-pt.low text{fill:#f0a35e}
+.hsr-tip{position:absolute;z-index:5;max-width:300px;background:var(--panel2);border:1px solid var(--line2);border-radius:6px;padding:7px 9px;font-size:12.5px;line-height:1.4;box-shadow:0 6px 20px rgba(0,0,0,.45);pointer-events:none}
+.hsr-tip b{font-family:var(--f-mono)}.hsr-tip .m{font-family:var(--f-mono);font-size:11px;color:var(--muted);margin-top:4px}
+.hsr-list{width:100%;border-collapse:collapse;font-size:12.5px}.hsr-list th{font-family:var(--f-mono);font-weight:500;font-size:10.5px;color:var(--muted);text-transform:uppercase;border-bottom:1px solid var(--line2);padding:4px 6px;text-align:left}
+.hsr-list td{border-bottom:1px solid var(--line);padding:5px 6px;vertical-align:top;line-height:1.4}.hsr-list tr{cursor:pointer}.hsr-list tr.on td{background:var(--panel2)}
+.hsr-list td.id{font-family:var(--f-mono);font-weight:600;white-space:nowrap}.hsr-list td.n{font-family:var(--f-mono);font-size:11px;white-space:nowrap}
+.hsr-list .src{color:var(--muted);font-size:11.5px;margin-top:2px}.hsr-list .low{color:#f0a35e}
+@media (max-width:720px){.hsr-list tr:first-child{display:none}.hsr-list tr{display:grid;grid-template-columns:auto 1fr auto;column-gap:6px;border-bottom:1px solid var(--line);padding:6px 0}.hsr-list td{border:0;padding:2px 4px}.hsr-list td:nth-child(2){grid-column:1/-1;grid-row:2}.hsr-list td:nth-child(5)::after{content:" confidence"}}
+.hsr-area{background:none;border:0;padding:0;color:var(--accent);font:inherit;font-family:var(--f-mono);font-size:11px;cursor:pointer;text-decoration:underline}
 .hs-cal{grid-area:hscal}
 .hsc-key{margin-top:-2px}.hsc-key i.hsc-ev.k,.hsc-key i.hsc-chip.k{margin-right:6px}
 .hsc-ev{position:absolute;width:12px;height:12px;border-radius:50%;border:2px solid var(--accent);background:transparent;padding:0;cursor:pointer;z-index:2}
@@ -585,7 +601,8 @@ body.v-sources #globe{display:none!important}
           <p><b>AIS watch</b> (Baltic tab, added 21 December 2026): at each workday run the dashboard takes the live AIS picture published by the Finnish traffic agency (Fintraffic, digitraffic.fi: Gulf of Finland, including the approaches to Primorsk, Ust-Luga and St Petersburg, the Archipelago Sea and the Gulf of Bothnia) and matches each ship's IMO number against the OpenSanctions maritime list (ships under EU, UK, US and other sanctions and ships tagged as shadow fleet). The box shows how many listed ships are in coverage, which ones, where they say they are going and whether they are moving, with a link to OpenSanctions and to VesselFinder to check the track. A listed ship in coverage is a context indicator, not an event: it enters the Baltic items only when something happens (a boarding, loitering over a cable, an AIS gap, a flag change). AIS is a self-report: it can be switched off or spoofed, and Russian warships and auxiliaries are usually dark or not on these lists. In the <b>Mediterranean</b> and <b>High North</b> tabs, and for Skagerrak, Kattegat and the southern and central Baltic (53.5–59.5° N, 8.5–28° E, which the Finnish feed does not reach), the AIS watch uses Global Fishing Watch, which combines satellite and coastal AIS with about 72 hours' delay: for the last 14 days it lists every non-fishing ship seen at sea that is on the OpenSanctions lists, or flies the Russian flag where that is not routine traffic, in transit or stopped, with its loitering events and likely deliberate AIS switch-offs (at least 12 hours, more than 50 nautical miles from shore). The Mediterranean tab also has an <b>Atlantic route</b> watch: the English Channel, west of Ireland and Scotland, the Bay of Biscay and off Portugal to the Gibraltar approaches, the route the shadow fleet takes between the Baltic and the Mediterranean. The Black Sea is left out of the Mediterranean watch. Commercial AIS sites (MarineTraffic, VesselFinder) are not read automatically: their pages are behind paywalls or block automated access.</p></section>
         <section id="m-hs"><h3>Horizon Scanning</h3>
           <p>Only approved registers are shown, newest first. On the globe, colour shows the change against the previous register and fill strength shows confidence; low-confidence areas are faint with a dashed edge and carry a LOW CONFIDENCE label. Internal working fields are not published. Each area is drawn on the countries listed in the register (register contract v1.2, field <b>countries</b>); for registers that do not list them yet, the dashboard uses its own fixed area-to-country table. An area whose countries have no shape on the globe stays in the list and is named under the header as "Not placed on the globe".</p>
-          <p><b>Forward calendar</b> (register contract v1.1, from HS-2026-03): when a register lists future events, a 90-day timeline appears under the areas. It starts on the register date and has one lane per area in priority order, plus an <b>Other</b> lane for events not linked to an area. A filled marker is <b>scheduled</b>, an outlined one <b>expected</b>, a dashed one <b>possible</b>; a bar covers several days, and a faded span means the date is known only to the week or month. <b>Candidate areas</b>, which may enter a later register, sit in a separate lane at the bottom on the dates of their trigger events. Tap an event for why it matters, the trigger for the next cycle and the source with its tier; tap a candidate for its entry criteria. Each area's detail lists its upcoming events. On a phone the timeline becomes a list grouped by week. Registers without a calendar show no timeline. Dates and events come from the Horizon Scanning register as approved; the dashboard does not change them.</p></section>
+          <p><b>Forward calendar</b> (register contract v1.1, from HS-2026-03): when a register lists future events, a 90-day timeline appears under the areas. It starts on the register date and has one lane per area in priority order, plus an <b>Other</b> lane for events not linked to an area. A filled marker is <b>scheduled</b>, an outlined one <b>expected</b>, a dashed one <b>possible</b>; a bar covers several days, and a faded span means the date is known only to the week or month. <b>Candidate areas</b>, which may enter a later register, sit in a separate lane at the bottom on the dates of their trigger events. Tap an event for why it matters, the trigger for the next cycle and the source with its tier; tap a candidate for its entry criteria. Each area's detail lists its upcoming events. On a phone the timeline becomes a list grouped by week. Registers without a calendar show no timeline. Dates and events come from the Horizon Scanning register as approved; the dashboard does not change them.</p>
+          <p><b>Risk matrix for NATO</b> (register contract v1.3, from HS-2026-04): when a register carries a NATO risk matrix, a four-quadrant chart appears under the areas. Across: likelihood, drawn as a bar over the band of the term (Highly unlikely 0–9%, Unlikely 10–19, Possible 20–34, Probable 35–45, Likely 55–69, Highly likely 70–88, Almost certain 89–100; 46–54% is excluded) with a dot at its centre. Up: impact on NATO from 1 Minimal to 5 Severe (half points allowed). The quadrants split at 50% and impact 3: <b>Priority</b> (likely, high impact), <b>Contingency</b> (unlikely, high impact), <b>Manage</b> (likely, lower impact), <b>Monitor</b> (unlikely, lower impact). The label is the key judgement or risk id; hover or tap a point for the risk event, likelihood, impact and confidence. Amber marks low confidence; points with the same values are slightly staggered. The table beside the chart lists the same risks, with the basis of any likelihood that is not a key judgement of an area and a link to the area. Registers without a matrix (cycles before HS-2026-04) show no chart.</p></section>
         <section id="m-brief"><h3>Briefings</h3>
           <p>The <b>Briefing</b> button builds a PowerPoint and a Word report, for the last 7 or 30 days, either of the tab you are on, of the whole Conventional section (<b>Conventional section</b>, offered in the Conventional tabs: Ukraine deep strikes plus the Mediterranean, High North and Baltic Sea), or of all areas at once (<b>All areas</b>: hybrid activity, the conventional areas, terrorism in Europe and the near abroad and the current Horizon Scanning register, with its human-in-the-loop note), and with a short trend analysis and 30-day outlook in the executive summary and at the end of each section (the trend is computed from the data; the outlook is written from qualified sources or, where there are none, inferred from the data and the historical trend, and is reviewed every week), from the same data and with the same marks and trend rules as the dashboard.</p>
           <p><b>Mediterranean, High North and Baltic Sea in the briefings</b>: each area gets its key developments, an overview by type of activity and kind (hostile activity, allied response, assessment) and the full list of items with source and grade; a single-area briefing keeps the filters set in the tab. These sections have no map or trend yet, because collection started in October 2026.</p>
@@ -607,6 +624,7 @@ body.v-sources #globe{display:none!important}
     <article class="box hs-head" id="hs-head"></article>
     <article class="box hs-list" id="hs-list"></article>
     <article class="box hs-detail" id="hs-detail"></article>
+    <article class="box hs-risk" id="hs-risk" style="display:none"></article>
     <article class="box hs-cal" id="hs-cal" style="display:none"></article>
   </section>
 
@@ -1555,7 +1573,8 @@ function openBriefPanel(){var p=document.getElementById("bpanel");if(!p.hidden){
   p.appendChild(row);p.hidden=false;var r=document.getElementById("brief-btn").getBoundingClientRect();if(r.right<330){p.style.left="0";p.style.right="auto";}else{p.style.left="";p.style.right="";}var pr=p.getBoundingClientRect(),bw=p.parentNode.getBoundingClientRect(),vw=document.documentElement.clientWidth;if(pr.right>vw-8||pr.left<8){p.style.right="auto";p.style.left=Math.max(8,Math.min(vw-8-pr.width,pr.left))-bw.left+"px";}}
 document.getElementById("brief-btn").addEventListener("click",function(e){e.stopPropagation();openBriefPanel();});
 /* "What's new": shown once per release; the viewer can tick "Don't show again" (kept in this browser only) */
-var WHATSNEW={id:"2026-12-21c",date:"21 December 2026",items:[
+var WHATSNEW={id:"2026-12-21d",date:"21 December 2026",items:[
+ ["Risk matrix for NATO in Horizon Scanning","The Horizon Scanning view shows a four-quadrant matrix (Priority, Contingency, Manage, Monitor) of the risk events for NATO in the next 90 days, by likelihood band and impact on NATO, from the register (HS-2026-04 onwards). Hover or tap a point for the details; low confidence in amber."],
  ["AIS watch in the Mediterranean and High North tabs","The Mediterranean and High North tabs now have an AIS watch too, and the Baltic tab a second one for the southern and central Baltic: sanctioned, shadow-fleet and Russian-flag ships that Global Fishing Watch saw at sea in the last 14 days, in transit or stopped, with loitering, AIS switch-offs and links to check them. The Mediterranean tab also follows the Atlantic route from the Channel and Scotland to Gibraltar."],
  ["AIS watch in the Baltic tab","A new box in the Baltic tab lists the sanctioned and shadow-fleet ships broadcasting AIS in the Gulf of Finland and Finnish waters at each workday run, with their destination, speed, last position and links to check them on OpenSanctions and VesselFinder, plus the count per run. Open data: Fintraffic AIS and the OpenSanctions vessel lists."],
  ["War section renamed Conventional; one globe per tab","The War section is now called Conventional. Each tab now has its own globe with only its own events: the Ukraine globe no longer shows the Mediterranean, High North, Baltic, hybrid or terrorism items. Under the globe you choose the tab's sub-topics: strike direction for Ukraine, confirmed or suspected for hybrid, attacks or plots for terrorism."],
@@ -2156,7 +2175,72 @@ function hsRenderCal(R){var box=document.getElementById("hs-cal");if(!box)return
 function hsUpcoming(R,a){var M=hsCalModel(R);if(!M)return null;var its=M.evs.filter(function(x){return x.e.linked_area===a.area_id;}).sort(function(x,y){return x.sp.s-y.sp.s;});if(!its.length)return null;
   var ul=el("ul",{cls:"hsc-up"});its.forEach(function(x){var st=hsStatus(x.e.status);var b=el("button",{type:"button",cls:"hsc-link"},[el("span",{cls:"hsc-lw",text:hsWhen(x.e)}),x.e.event||""]);b.addEventListener("click",function(){HSCAL.sel=x.k;hsRenderCal(R);var c=document.getElementById("hs-cal");if(c)c.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});});ul.appendChild(el("li",null,[el("i",{cls:"hsc-ev "+st+" k"+(x.sp.fz?" fz":"")}),b,el("span",{cls:"hsc-st "+st,text:st})]));});return ul;}
 function hsList(items){var ul=el("ul");items.forEach(function(t){ul.appendChild(el("li",{text:t}));});return ul;}
-function renderHS(){var R=hsReg();var head=document.getElementById("hs-head"),lst=document.getElementById("hs-list"),det=document.getElementById("hs-detail");head.textContent="";lst.textContent="";det.textContent="";if(!R){hsRenderCal(null);return;}
+
+/* ---------- v78: Risk matrix for NATO (HS schema v1.3, nato_risk_matrix) ---------- */
+var HSLB={"Almost certain":[89,100],"Highly likely":[70,88],"Likely":[55,69],"Probable":[35,45],"Possible":[20,34],"Unlikely":[10,19],"Highly unlikely":[0,9],"Remote":[0,9]};
+var HSIMP=["","Minimal","Minor","Moderate","Major","Severe"];
+function hsLband(t){var k=Object.keys(HSLB).find(function(x){return x.toLowerCase()===String(t||"").trim().toLowerCase();});return k?{t:k,b:HSLB[k]}:null;}
+function hsImpTxt(v){var n=Number(v);if(!isFinite(n))return "—";var f=Math.floor(n),lab=n===f?HSIMP[f]:(HSIMP[f]+"–"+HSIMP[f+1]);return n+" ("+(lab||"?")+")";}
+function hsRiskQuad(p,imp){return imp>=3?(p>=50?"Priority":"Contingency"):(p>=50?"Manage":"Monitor");}
+function hsRenderRisk(R){var box=document.getElementById("hs-risk");if(!box)return;box.textContent="";var M=R&&R.nato_risk_matrix;var IT=M&&Array.isArray(M.items)?M.items:[];
+  var pts=[],bad=[];IT.forEach(function(it){var lb=hsLband(it.likelihood),im=Number(it.impact);if(!lb||!isFinite(im)||im<1||im>5){bad.push(it.id||"?");return;}pts.push({it:it,lb:lb,imp:im,c:(lb.b[0]+lb.b[1])/2});});
+  if(!pts.length){box.style.display="none";return;}box.style.display="";
+  box.appendChild(el("div",{cls:"box-h"},[el("div",null,[el("h2",{text:"Risk matrix for NATO"}),el("div",{cls:"sub",text:"Risk events for NATO within 90 days, by likelihood and impact on NATO, as assessed in "+R.cycle_id+". Hover or tap a point."})])]));
+  /* stagger identical likelihood + impact */
+  var byI={};pts.forEach(function(p){(byI[p.imp]=byI[p.imp]||[]).push(p);});
+  Object.keys(byI).forEach(function(k){var a=byI[k].sort(function(x,y){return x.lb.b[0]-y.lb.b[0];}),cl=[],cur=null;a.forEach(function(p){if(cur&&p.lb.b[0]<=cur.end+2){cur.m.push(p);cur.end=Math.max(cur.end,p.lb.b[1]);}else{cur={m:[p],end:p.lb.b[1]};cl.push(cur);}});
+    cl.forEach(function(c){var g=c.m;g.forEach(function(p,i){p.dy=-(i-(g.length-1)/2)*0.22;p.dx=0;});});});
+  var nar=box.clientWidth<600;var W=nar?470:700,H=nar?360:390,L=nar?88:100,Rm=14,T=14,B=58,pw=W-L-Rm,ph=H-T-B;function X(v){return L+v/100*pw;}function Y(v){return T+(5.5-v)/5*ph;}
+  var NS="http://www.w3.org/2000/svg";function S(tag,a,kids){var n=document.createElementNS(NS,tag);for(var k in a)n.setAttribute(k,a[k]);(kids||[]).forEach(function(c){if(c)n.appendChild(typeof c==="string"?document.createTextNode(c):c);});return n;}
+  var svg=S("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":"Risk matrix for NATO: likelihood on the horizontal axis, impact on NATO on the vertical axis"});
+  var defs=S("defs");var pat=S("pattern",{id:"hsr-hatch",width:"6",height:"6",patternUnits:"userSpaceOnUse",patternTransform:"rotate(45)"},[S("rect",{width:"6",height:"6",fill:"rgba(255,255,255,.02)"}),S("line",{x1:"0",y1:"0",x2:"0",y2:"6",stroke:"rgba(255,255,255,.13)","stroke-width":"2"})]);defs.appendChild(pat);svg.appendChild(defs);
+  /* quadrants */
+  [["Contingency",0,50,3,5.5,"rgba(240,163,94,.07)"],["Priority",50,100,3,5.5,"rgba(239,83,80,.13)"],["Monitor",0,50,0.5,3,"rgba(255,255,255,.015)"],["Manage",50,100,0.5,3,"rgba(120,160,200,.07)"]].forEach(function(q){svg.appendChild(S("rect",{x:X(q[1]),y:Y(q[4]),width:X(q[2])-X(q[1]),height:Y(q[3])-Y(q[4]),fill:q[5]}));
+    var lx=q[1]<50?X(q[1])+8:X(q[2])-8;svg.appendChild(S("text",{x:lx,y:q[3]>=3?Y(q[4])+18:Y(q[3])-8,"text-anchor":q[1]<50?"start":"end",class:"hsr-q",fill:q[0]==="Priority"?"#ef8a87":"#8193a6",style:"fill:"+(q[0]==="Priority"?"#ef8a87":"#8193a6")},[q[0]]));});
+  /* excluded band 46-54 */
+  svg.appendChild(S("rect",{x:X(46),y:Y(5.5),width:X(54)-X(46),height:Y(0.5)-Y(5.5),fill:"url(#hsr-hatch)"}));
+  svg.appendChild(S("text",{x:X(50),y:Y(0.5)-6,"text-anchor":"middle","font-size":"9.5"},["46–54% excluded"]));
+  /* grid + axes */
+  for(var i=1;i<=5;i++){svg.appendChild(S("line",{x1:L,x2:L+pw,y1:Y(i),y2:Y(i),stroke:"rgba(255,255,255,.06)"}));svg.appendChild(S("text",{x:L-6,y:Y(i)+4,"text-anchor":"end","font-size":"10.5"},[i+" "+HSIMP[i]]));}
+  svg.appendChild(S("line",{x1:X(50),x2:X(50),y1:Y(5.5),y2:Y(0.5),stroke:"rgba(255,255,255,.35)","stroke-dasharray":"4 3"}));
+  svg.appendChild(S("line",{x1:L,x2:L+pw,y1:Y(3),y2:Y(3),stroke:"rgba(255,255,255,.35)","stroke-dasharray":"4 3"}));
+  svg.appendChild(S("rect",{x:L,y:T,width:pw,height:ph,fill:"none",stroke:"var(--line2)"}));
+  var BT=[["Highly unlikely",0,9],["Unlikely",10,19],["Possible",20,34],["Probable",35,45],["Likely",55,69],["Highly likely",70,88],["Almost certain",89,100]];
+  BT.forEach(function(b,k){var x0=X(b[1]),x1=X(b[2]+(b[2]===100?0:1));svg.appendChild(S("line",{x1:x0,x2:x0,y1:T+ph,y2:T+ph+5,stroke:"var(--line2)"}));var last=k===BT.length-1;var tx=S("text",{x:last?x1:(x0+x1)/2,y:T+ph+(k%2?30:17),"text-anchor":last?"end":"middle","font-size":"9.5"},[b[0]]);svg.appendChild(tx);});
+  svg.appendChild(S("text",{x:L,y:H-4,"font-size":"10.5","text-anchor":"start"},["Likelihood (bar = band of the term, dot = centre) →"]));
+  svg.appendChild(S("text",{x:10,y:T+ph/2,"font-size":"10.5","text-anchor":"middle",transform:"rotate(-90 10 "+(T+ph/2)+")"},["Impact on NATO →"]));
+  /* points */
+  var wrap=el("div",{cls:"hsr-plot"});var tip=el("div",{cls:"hsr-tip",hidden:""});var G={},TR={};var pin=null;
+  function showTip(p,g){tip.textContent="";tip.appendChild(el("div",null,[el("b",{text:p.it.id}),"  "+(p.it.statement||"")]));
+    tip.appendChild(el("div",{cls:"m",text:"Likelihood "+p.lb.t+" ("+p.lb.b[0]+"–"+p.lb.b[1]+"%) · Impact "+hsImpTxt(p.imp)+" · "+(p.it.confidence||"—")+" confidence · "+hsRiskQuad(p.c,p.imp)}));
+    if(p.it.confidence==="Low")tip.appendChild(el("div",{cls:"m",style:"color:#f0a35e",text:"LOW CONFIDENCE"}));tip.hidden=false;
+    var r=wrap.getBoundingClientRect(),gb=g.getBoundingClientRect();var left=gb.left-r.left+gb.width/2-150;left=Math.max(0,Math.min(left,r.width-300));tip.style.left=left+"px";
+    var top=gb.top-r.top-tip.offsetHeight-8;if(top<0)top=gb.bottom-r.top+8;tip.style.top=top+"px";}
+  function mark(id){Object.keys(G).forEach(function(k){G[k].classList.toggle("on",k===id);TR[k]&&TR[k].classList.toggle("on",k===id);});}
+  pts.sort(function(a,b){return b.imp-a.imp;}).forEach(function(p){var low=p.it.confidence==="Low";var col=low?"#f0a35e":"#d9e2ec";var y=Y(p.imp+p.dy);
+    var g=S("g",{class:"hsr-pt"+(low?" low":""),tabindex:"0",role:"button","aria-label":p.it.id+": "+(p.it.statement||"")+" Likelihood "+p.lb.t+", impact "+hsImpTxt(p.imp)+", "+(p.it.confidence||"")+" confidence."});
+    g.appendChild(S("rect",{x:X(p.lb.b[0]),y:y-3,width:Math.max(4,X(p.lb.b[1]+(p.lb.b[1]===100?0:1))-X(p.lb.b[0])),height:6,rx:3,fill:col,"fill-opacity":low?".35":".28",stroke:col,"stroke-opacity":".7","stroke-dasharray":low?"3 2":"none"}));
+    g.appendChild(S("circle",{class:"hsr-dot",cx:X(p.c)+p.dx,cy:y,r:5.5,fill:col}));
+    var x0=X(p.lb.b[0]),x1=X(p.lb.b[1]+(p.lb.b[1]===100?0:1)),lft=x0-L>42;g.appendChild(S("text",{x:lft?x0-5:x1+5,y:y+4,"text-anchor":lft?"end":"start"},[p.it.id]));
+    g.addEventListener("mouseenter",function(){showTip(p,g);mark(p.it.id);});g.addEventListener("mouseleave",function(){if(pin!==p.it.id){tip.hidden=true;mark(pin);}});
+    g.addEventListener("focus",function(){showTip(p,g);mark(p.it.id);});g.addEventListener("blur",function(){if(pin!==p.it.id){tip.hidden=true;mark(pin);}});
+    g.addEventListener("click",function(e){e.stopPropagation();pin=pin===p.it.id?null:p.it.id;if(pin){showTip(p,g);mark(pin);}else{tip.hidden=true;mark(null);}});
+    G[p.it.id]=g;p.g=g;svg.appendChild(g);});
+  svg.addEventListener("click",function(){pin=null;tip.hidden=true;mark(null);});
+  wrap.appendChild(svg);wrap.appendChild(tip);
+  /* list */
+  var tb=el("table",{cls:"hsr-list"});tb.appendChild(el("tr",null,["Id","Risk event for NATO (90 days)","Likelihood","Impact","Conf.","Area"].map(function(t){return el("th",{text:t});})));
+  var byQ={"Priority":0,"Contingency":1,"Manage":2,"Monitor":3};
+  pts.slice().sort(function(a,b){return (byQ[hsRiskQuad(a.c,a.imp)]-byQ[hsRiskQuad(b.c,b.imp)])||(b.imp-a.imp)||(b.c-a.c);}).forEach(function(p){var low=p.it.confidence==="Low";
+    var ab=null;if(p.it.linked_area){ab=el("button",{type:"button",cls:"hsr-area",text:p.it.linked_area,title:"Open the area detail"});ab.addEventListener("click",function(e){e.stopPropagation();hsSelect(p.it.linked_area,true);});}
+    var st=el("td",null,[el("div",{text:p.it.statement||""}),p.it.source_of_likelihood?el("div",{cls:"src",text:"Basis of likelihood: "+p.it.source_of_likelihood}):null,el("div",{cls:"src",text:hsRiskQuad(p.c,p.imp)})]);
+    var tr=el("tr",null,[el("td",{cls:"id"+(low?" low":""),text:p.it.id}),st,el("td",{cls:"n",text:p.lb.t}),el("td",{cls:"n",text:hsImpTxt(p.imp)}),el("td",{cls:"n"+(low?" low":""),text:low?"LOW":(p.it.confidence||"—")}),el("td",null,[ab])]);
+    tr.addEventListener("click",function(){pin=p.it.id;showTip(p,p.g);mark(pin);});TR[p.it.id]=tr;tb.appendChild(tr);});
+  box.appendChild(el("div",{cls:"hsr-wrap"},[wrap,el("div",{cls:"aisscroll"},[tb])]));
+  var notes=[];if(M.scale_note)notes.push(M.scale_note);notes.push("Quadrants split at 50% likelihood and impact 3. Likelihood bands: Highly unlikely 0–9%, Unlikely 10–19, Possible 20–34, Probable 35–45, Likely 55–69, Highly likely 70–88, Almost certain 89–100; 46–54% is not used. Amber = low confidence. Points with the same values are slightly staggered. Impact is assessed for NATO only, by the Horizon Scanning register; the dashboard does not change it.");
+  if(bad.length)notes.push("Not plotted (likelihood term or impact not readable): "+bad.join(", ")+".");
+  notes.forEach(function(t){box.appendChild(el("div",{cls:"lead-sub",text:t}));});}
+function renderHS(){var R=hsReg();var head=document.getElementById("hs-head"),lst=document.getElementById("hs-list"),det=document.getElementById("hs-detail");head.textContent="";lst.textContent="";det.textContent="";if(!R){hsRenderCal(null);hsRenderRisk(null);return;}
   var as=hsAreas();if(!HS.sel||!as.some(function(a){return a.area_id===HS.sel;}))HS.sel=as.length?as[0].area_id:null;
   var hl=el("div",{cls:"box-h"},[el("div",null,[el("h2",{text:R.cycle_id}),el("div",{cls:"sub",text:"Horizon Scanning register: crisis areas ranked by priority, with likelihood and confidence"})])]);
   if(HS.index.length>=2){var sel=el("select",{cls:"hs-sel","aria-label":"Cycle"});HS.index.forEach(function(x){var o=el("option",{value:x.file,text:x.cycle_id+" · as of "+hsDate(x.as_of)});if(x.file===HS.cur)o.selected=true;sel.appendChild(o);});sel.addEventListener("change",function(){HS.cur=sel.value;HS.sel=null;renderHS();});hl.appendChild(el("label",{cls:"hs-meta"},["Cycle ",sel]));}
@@ -2172,7 +2256,7 @@ function renderHS(){var R=hsReg();var head=document.getElementById("hs-head"),ls
     b.appendChild(el("span",{cls:"hs-rank",text:String(a.priority_rank||"–")}));
     b.appendChild(el("div",null,[el("div",{cls:"hs-t",text:a.area_title}),el("div",{cls:"hs-tags"},[el("span",{cls:"hs-iso",text:a.area_id}),hsBadge(a.area_state,true),a.confidence==="Low"?el("span",{cls:"hsb fill",text:"LOW CONFIDENCE",style:"background:#ef5350"}):hsConf(a.confidence)]),el("div",{cls:"hs-lk"},[el("b",{text:(lk.term||"—")+". "}),lk.statement||""])]));
     b.addEventListener("click",function(){hsSelect(a.area_id,true);});lst.appendChild(b);});
-  hsRenderCal(R);
+  hsRenderCal(R);hsRenderRisk(R);
   /* detail */
   var a=as.find(function(x){return x.area_id===HS.sel;});if(!a)return;var lk=a.likelihood||{};
   det.appendChild(el("div",{cls:"box-h"},[el("div",null,[el("h2",{text:a.area_title}),el("div",{cls:"sub",text:a.area_id+" · "+(a.region||"")+" · priority "+(a.priority_rank||"–")})])]));
