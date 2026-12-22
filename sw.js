@@ -1,5 +1,5 @@
 // Network first for the page and data, so updates show at once; cache as offline fallback.
-const C="htm-20261221183326";const CORE=["./","index.html","d3.min.js","pptxgen.bundle.js","jszip.min.js","manifest.webmanifest","icon-192.png","icon-512.png","fonts/fonts.css","count.js"];
+const C="htm-20261222051941";const CORE=["./","index.html","d3.min.js","pptxgen.bundle.js","jszip.min.js","manifest.webmanifest","icon-192.png","icon-512.png","fonts/fonts.css","count.js"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(CORE.map(x=>new Request(x,{cache:"no-cache"})))).then(()=>self.skipWaiting()));});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener("fetch",e=>{const u=new URL(e.request.url);if(e.request.method!=="GET"||u.origin!==location.origin)return;
