@@ -115,11 +115,6 @@
       },
       "confidence": "Moderate",
       "NATO_relevance": "Core driver of Eastern Flank deterrence posture; spill-over of UAVs into Allied airspace (see EF-02); European Allies (FRA, DEU, GBR, ITA, POL) engaged in the negotiation track and Coalition of the Willing.",
-      "mission_status": {
-        "physical_presence": "No NATO mission in UKR; Allied support delivered nationally and via NSATU (not reviewed this cycle).",
-        "legal_political_continuity": "Not observed in the reviewed reporting.",
-        "wider_relevance": "Any post-ceasefire reassurance force (Coalition of the Willing) would have direct implications for Allied force generation."
-      },
       "escalation_pathways": [
         "Further strikes on the Crimean Bridge or Russian energy export hubs prompting Russian retaliation against Kyiv government districts",
         "Collapse of the USA mediation track, followed by renewed Russian offensive in spring 2027",
@@ -222,11 +217,6 @@
       "confidence": "Low",
       "confidence_note": "LOW CONFIDENCE: all confirmed facts derive from a single tier-3 news roundup (Arab American News, 27 NOV 2026) relaying AFP, Reuters, Axios and Washington Post reporting; no tier-1/2 primary source was read directly. Iranian denial of the KWT attack is unresolved. Facts should be read as reported, not corroborated; likelihood judgements carry correspondingly wider uncertainty.",
       "NATO_relevance": "Fatalities among Italian personnel deployed in KWT; threat to Allied forces and energy security in the Gulf; Southern Neighbourhood stability.",
-      "mission_status": {
-        "physical_presence": "Italian air-defence technicians deployed in KWT (framework of deployment not observed in the reviewed reporting); USA forces in BHR.",
-        "legal_political_continuity": "Not observed in the reviewed reporting.",
-        "wider_relevance": "Casualties among an Ally's personnel raise the political salience of the Gulf for the Alliance irrespective of mission framework."
-      },
       "escalation_pathways": [
         "Mass-casualty incident among USA or Allied personnel prompting USA retaliation on IRN",
         "Israeli unilateral strike on Iranian nuclear or missile sites",
@@ -320,11 +310,6 @@
       },
       "confidence": "Moderate",
       "NATO_relevance": "Sub-threshold attacks on Allied territory; protection of the defence-industrial base; resilience and counter-hybrid support.",
-      "mission_status": {
-        "physical_presence": "Not applicable.",
-        "legal_political_continuity": "Not applicable.",
-        "wider_relevance": "Allied counter-hybrid cooperation and critical infrastructure protection."
-      },
       "escalation_pathways": [
         "Successful assassination of a defence-industry figure on Allied soil",
         "Mass-casualty sabotage against transport infrastructure",
@@ -417,11 +402,6 @@
       },
       "confidence": "Moderate",
       "NATO_relevance": "Direct violation of Allied airspace; test of NATO air and missile defence and Eastern Sentry/Baltic Air Policing; enhanced Forward Land Forces host nations.",
-      "mission_status": {
-        "physical_presence": "NATO Baltic Air Policing active (scrambles confirmed 11 and 27 NOV).",
-        "legal_political_continuity": "Not observed in the reviewed reporting.",
-        "wider_relevance": "Credibility of Allied air defence on the Eastern Flank."
-      },
       "escalation_pathways": [
         "Drone causing casualties in a Baltic city",
         "Deliberate Russian incursion masked as stray UAV",
@@ -514,11 +494,6 @@
       "confidence": "Low",
       "confidence_note": "LOW CONFIDENCE: all confirmed facts derive from a single tier-3 news roundup (Arab American News, 27 NOV 2026) relaying UN OCHA, AFP, Reuters and Axios reporting; casualty figures originate from the Gaza Health Ministry via the UN. No tier-1/2 primary source was read directly; SYR and LBY not covered. Facts should be read as reported, not corroborated.",
       "NATO_relevance": "Southern Neighbourhood stability; Allied contributors to UNIFIL; linkage to MENA-01.",
-      "mission_status": {
-        "physical_presence": "UNIFIL status in the window: not observed in the reviewed reporting.",
-        "legal_political_continuity": "Not observed in the reviewed reporting (UNIFIL mandate end-date to be verified).",
-        "wider_relevance": "Allied interest in Lebanese Armed Forces capacity-building and southern LBN stability."
-      },
       "escalation_pathways": [
         "Renewed ISR-IRN hostilities triggering Hezbollah involvement",
         "Major Hezbollah rocket attack provoking a large Israeli ground operation"
@@ -608,11 +583,6 @@
       },
       "confidence": "Moderate",
       "NATO_relevance": "Partner adjacent to ROU and UKR; Russian forces on Moldovan soil; MDA's neutrality is constitutional but subject to Russian pressure in negotiations.",
-      "mission_status": {
-        "physical_presence": "No NATO presence; Russian contingent (approx. 1,500) in Transnistria.",
-        "legal_political_continuity": "Not observed in the reviewed reporting.",
-        "wider_relevance": "Black Sea and Eastern Flank stability; outcome linked to UKR negotiations."
-      },
       "escalation_pathways": [
         "Moscow-backed candidate in Transnistrian elections adopting a confrontational line",
         "Inclusion of Moldovan federalisation in a USA-RUS framework",
@@ -729,11 +699,6 @@
       },
       "confidence": "Moderate",
       "NATO_relevance": "Partners ARM, AZE and GEO; erosion of Russian influence; GEO's Euro-Atlantic aspiration under strain; Black Sea connectivity.",
-      "mission_status": {
-        "physical_presence": "EU Mission in Armenia (EUMA) status in the window: not observed in the reviewed reporting.",
-        "legal_political_continuity": "Not observed in the reviewed reporting.",
-        "wider_relevance": "USA-led TRIPP creates a Western-anchored connectivity corridor bypassing RUS and IRN."
-      },
       "escalation_pathways": [
         "Russian economic escalation against ARM after the 3 DEC Pashinyan-Putin meeting",
         "Ban of Georgian opposition parties triggering mass protests and crackdown",

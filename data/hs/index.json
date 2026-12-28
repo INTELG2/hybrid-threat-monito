@@ -1,25 +1,31 @@
 [
   {
+    "cycle_id": "HS-2026-05",
+    "as_of": "2026-12-28",
+    "approved_on": "2026-12-28",
+    "file": "20261228_HS-2026-05-REG_approved.json"
+  },
+  {
     "cycle_id": "HS-2026-04",
     "as_of": "2026-12-21",
     "approved_on": "2026-12-21",
-    "file": "20261221_MNDS_G2_HS-2026-04-REG_approved.json"
+    "file": "20261221_HS-2026-04-REG_approved.json"
   },
   {
     "cycle_id": "HS-2026-03",
     "as_of": "2026-12-14",
     "approved_on": "2026-12-14",
-    "file": "20261214_MNDS_G2_HS-2026-03-R1-REG_approved.json"
+    "file": "20261214_HS-2026-03-R1-REG_approved.json"
   },
   {
     "cycle_id": "HS-2026-02",
     "as_of": "2026-12-07",
     "approved_on": "2026-12-07",
-    "file": "20261208_MNDS_G2_HS-2026-02-R2-REG_approved.json"
+    "file": "20261208_HS-2026-02-R2-REG_approved.json"
   },
   {
     "cycle_id": "HS-2026-01",
     "as_of": "2026-11-29",
-    "file": "20261130_MNDS_G2_HS-2026-01-REG_approved.json"
+    "file": "20261130_HS-2026-01-REG_approved.json"
   }
 ]

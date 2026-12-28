@@ -3,26 +3,26 @@
   "cycle_id": "HS-2026-03",
   "as_of": "2026-12-14",
   "baseline_reference": "2026-12-07",
-  "baseline_note": "Baseline: 20261208_MNDS_G2_HS-2026-02-R2-REG_approved.json (as_of 2026-12-07). Reporting window 7 DEC - 14 DEC 2026. First register carrying the schema v1.1 fields forward_calendar and candidate_areas.",
+  "baseline_note": "Baseline: 20261208_HS-2026-02-R2-REG_approved.json (as_of 2026-12-07). Reporting window 7 DEC - 14 DEC 2026. First register carrying the schema v1.1 fields forward_calendar and candidate_areas.",
   "validation_status": "approved",
   "confirmed_on": "2026-12-14",
   "approved_on": "2026-12-14",
   "edition_codes": {
-    "register": "HS-2026-03-R1-REG",
-    "leadership_brief": "HS-2026-03-M1-R1",
-    "full_report": "HS-2026-03-M2-R1",
-    "quality_check": "HS-2026-03-QC-R1"
+    "register": "HS-2026-03-REG",
+    "leadership_brief": "HS-2026-03-M1",
+    "full_report": "HS-2026-03-M2",
+    "quality_check": "HS-2026-03-QC"
   },
   "areas": [
     {
       "area_id": "EF-01",
       "area_title": "RUS-UKR War",
       "region": "Eastern Front",
-      "area_state": "stable",
+      "area_state": "escalating",
       "priority_rank": 1,
       "status": "Ground war stalled for Russia. ISW confirmed one Russian gain in the window (southern Vovchansk, footage of 9 DEC) and no other Russian advance; ISW assesses Russia has seized only 83.20 sq km in 2026, against Putin's claim of up to 8,100. Ukrainian forces advanced north-east of Kostiantynivka, cleared Pyskunivka (Sloviansk) and Orikhiv, and hold settlements Russia claims around Oleksandrivka. Russia compensates with stand-off fire on Zaporizhzhia (glide bombs more than doubled; bus strikes on 11 DEC) and energy targets, and a car bomb killed a Ukrainian general in Kyiv. Political track: Trump and Putin agreed holiday ceasefires (31 DEC-2 JAN and 6-8 JAN) and a 3,404-person prisoner exchange on 11 DEC; Putin's Direct Line set no end date; the 17-18 DEC European Council was cancelled.",
-      "change_vs_previous": "stable",
-      "change_rationale": "State set to 'stable' by the analyst (14 DEC 2026, revision R1; previously 'escalating', unchanged from the HS-2026-02 baseline): the ground war is static or moving in UKR's favour, and the shift of the Russian strike campaign to Zaporizhzhia, energy and senior officers is recorded as new elements without change of state. Escalation driver remains the Russian strike campaign, now concentrated on Zaporizhzhia (294 glide bombs on 3-9 DEC against a prior weekly average of 120-170; FPV and drone strikes on buses on 11 DEC) and on energy and heating in the south, plus targeted killing of senior Ukrainian officers (Kyiv car bomb, 11 DEC). Ground: no major shift; the only ISW-confirmed Russian gain in the window was in southern Vovchansk (9 DEC); Russian MoD and Gerasimov claims on Orikhiv, Odarivka, Blakytne, Tavriiske, Zelena Dolyna and Tykhyi Bir are assessed by ISW as false or unconfirmed. Political track: Trump-Putin call (11 DEC) produced holiday ceasefires (31 DEC-2 JAN, 6-8 JAN) and finalised a 3,404-person prisoner exchange agreed in Abu Dhabi negotiations; Moscow confirmed; ISW assesses Putin is unlikely to negotiate meaningfully before spring 2027. European Council of 17-18 DEC cancelled (10 DEC).",
+      "change_vs_previous": "escalating",
+      "change_rationale": "Escalation driver remains the Russian strike campaign, now concentrated on Zaporizhzhia (294 glide bombs on 3-9 DEC against a prior weekly average of 120-170; FPV and drone strikes on buses on 11 DEC) and on energy and heating in the south, plus targeted killing of senior Ukrainian officers (Kyiv car bomb, 11 DEC). Ground: no major shift; the only ISW-confirmed Russian gain in the window was in southern Vovchansk (9 DEC); Russian MoD and Gerasimov claims on Orikhiv, Odarivka, Blakytne, Tavriiske, Zelena Dolyna and Tykhyi Bir are assessed by ISW as false or unconfirmed. Political track: Trump-Putin call (11 DEC) produced holiday ceasefires (31 DEC-2 JAN, 6-8 JAN) and finalised a 3,404-person prisoner exchange agreed in Abu Dhabi negotiations; Moscow confirmed; ISW assesses Putin is unlikely to negotiate meaningfully before spring 2027. European Council of 17-18 DEC cancelled (10 DEC).",
       "researched_this_cycle": true,
       "why_included": "Principal conventional war in Europe; direct driver of NATO Eastern Flank posture, of spill-over into Allied airspace and of the Russian hybrid campaign in Europe.",
       "crisis_elements": [
@@ -190,11 +190,6 @@
       "confidence": "Moderate",
       "confidence_note": "Axis-level assessments rest on ISW daily reports (tier 2); mass-casualty figures and the Kyiv car-bomb attribution come from Ukrainian officials relayed by AP (tier 1); casualty figures diverge between sources. Political items rest on tier 2-3 media.",
       "NATO_relevance": "Core driver of Eastern Flank deterrence posture; air-defence supply competes with Allied stocks; EU funding decisions for UKR delayed; Russian signalling over Kaliningrad (see EF-02) is linked to the war narrative.",
-      "mission_status": {
-        "physical_presence": "No NATO mission in UKR; Allied support delivered nationally and via NSATU (not reviewed this cycle). Allied embassies in Kyiv remain exposed to strikes.",
-        "legal_political_continuity": "Not observed in the reviewed reporting.",
-        "wider_relevance": "Coalition of the Willing commitment to post-ceasefire guarantees has direct implications for Allied force generation."
-      },
       "escalation_pathways": [
         "Russian assault on Zaporizhzhia City from the Hulyaipole and Orikhiv directions under intensified glide-bomb cover",
         "Further targeted killings of senior Ukrainian commanders, including in Kyiv",
@@ -330,11 +325,6 @@
       "confidence": "Moderate",
       "confidence_note": "Political facts rest on AP and Al Jazeera (tier 1-2); maritime incidents rest on UKMTO and CENTCOM data relayed by specialist maritime media (tier 3) and CTP-ISW (tier 2). Iranian domestic items not established from reliable sources this cycle.",
       "NATO_relevance": "Fatalities among Italian personnel deployed in KWT (HS-2026-01); threat to Allied forces and to energy and maritime security; Southern Neighbourhood stability; Allied-flagged and Allied-owned merchant shipping exposed.",
-      "mission_status": {
-        "physical_presence": "Italian air-defence technicians in KWT (framework not observed in the reviewed reporting); USA forces in BHR and KWT and enforcing the blockade.",
-        "legal_political_continuity": "Not observed in the reviewed reporting.",
-        "wider_relevance": "Hormuz freedom of navigation is a UNSC-level issue; the IRN ban on ships calling at Israeli ports affects Allied merchant fleets from 1 JAN 2027."
-      },
       "escalation_pathways": [
         "Joint USA-Israeli strike campaign on IRN after the new Israeli government settles in",
         "Mass-casualty attack on a tanker or on a USA/Allied base prompting a USA strike campaign",
@@ -448,11 +438,6 @@
       "confidence": "Moderate",
       "confidence_note": "Network exposure rests on Ukrainian and Polish official statements relayed by tier 3 media; narrative items on ISW (tier 2) and Kyiv Independent (tier 3).",
       "NATO_relevance": "Sub-threshold attacks on Allied territory; protection of the defence-industrial base; cohesion of Allied messaging on UKR negotiations and on Kaliningrad.",
-      "mission_status": {
-        "physical_presence": "Not applicable.",
-        "legal_political_continuity": "Not applicable.",
-        "wider_relevance": "Allied counter-hybrid, counter-intelligence and counter-disinformation cooperation (UKR-POL joint operation is an example)."
-      },
       "escalation_pathways": [
         "Proxy-network attack causing casualties on Allied soil",
         "Successful assassination of a defence-industry figure on Allied soil",
@@ -579,11 +564,6 @@
       "confidence": "Moderate",
       "confidence_note": "Gaza and LBN facts now rest on several tier 1-2 sources (Reuters, AFP, AP, Al Jazeera); the 26 JUN framework date rests on a single tier 3 source; ISF contributor lists differ between sources.",
       "NATO_relevance": "Southern Neighbourhood stability; ALB (Ally) and Kosovo (KFOR host) contributing to the ISF; Allied contributors to UNIFIL affected by the end of mandate; linkage to MENA-01.",
-      "mission_status": {
-        "physical_presence": "ISF not yet deployed (up to 500 within 60 days of 3 DEC; temporary base in Rafah). UNIFIL mandate ends 31 DEC 2026, withdrawal within one year.",
-        "legal_political_continuity": "ISF framed by the 2025 UNSC resolution and a Status of Forces Agreement signed by ISR (29 NOV); Israeli-approved mandate narrower (disarmament). UNIFIL: UNSC Resolution 2790 is final.",
-        "wider_relevance": "UNIFIL withdrawal coincides with a Hezbollah-state confrontation and continued Israeli occupation in the south; reduction of UN presence does not reduce Allied interest in LAF capacity-building."
-      },
       "escalation_pathways": [
         "Armed clash between Hezbollah supporters and the Lebanese army, or Hezbollah use of force against the state",
         "Security vacuum in south LBN after the end of the UNIFIL mandate, with expanded Israeli operations",
@@ -679,11 +659,6 @@
       "confidence": "Moderate",
       "confidence_note": "Kaliningrad airlift figures rest on OSINT flight tracking relayed by ISW (tier 2) and tier 3 media; the 40,000 figure is a Ukrainian claim.",
       "NATO_relevance": "Russian build-up adjacent to LTU and POL and the Suwalki corridor; direct violation of Allied airspace (baseline); test of NATO air policing and quick-reaction capability; enhanced Forward Land Forces host nations.",
-      "mission_status": {
-        "physical_presence": "NATO Baltic Air Policing active (quick-reaction intercepts of Russian transports on 9 DEC; scrambles on 11 and 27 NOV); Italian and Turkish detachments among rotating forces.",
-        "legal_political_continuity": "Not observed in the reviewed reporting.",
-        "wider_relevance": "Credibility of Allied deterrence around Kaliningrad and of air defence on the Eastern Flank."
-      },
       "escalation_pathways": [
         "Russian provocation on the LTU-Kaliningrad border exploited by the 'seizure' narrative",
         "Deployment of nuclear-capable or additional ground forces to Kaliningrad",
@@ -813,11 +788,6 @@
       "confidence": "Low",
       "confidence_note": "LOW CONFIDENCE: event facts rest on AP, Reuters, Al Jazeera and ABC (tier 1-2), but the cause is undetermined, the investigation is at an early stage, and the supply-chain link to UKR rests on tier 3 relays of The Insider and the Wall Street Journal. Death toll still moving.",
       "NATO_relevance": "Possible degradation of explosives supply for ammunition reaching UKR through Allied intermediaries (CZE, POL, BGR reported); Russian sabotage logistics transiting a partner state into Allied territory; stability of SRB during transition, with implications for KFOR and Kosovo.",
-      "mission_status": {
-        "physical_presence": "No NATO presence in SRB; KFOR in Kosovo (not reviewed this cycle).",
-        "legal_political_continuity": "Not observed in the reviewed reporting.",
-        "wider_relevance": "SRB is a NATO partner (PfP) with military neutrality; EU offered assistance after the blast."
-      },
       "escalation_pathways": [
         "Evidence of foreign sabotage at Baric triggering a crisis in SRB-RUS relations or retaliation",
         "Contested investigation politicised around the 27 DEC presidential election, leading to unrest or institutional deadlock",
@@ -915,11 +885,6 @@
       "confidence": "Moderate",
       "confidence_note": "Election figures are preliminary and come from Transnistrian authorities relayed by Russian and regional media (tier 3); they reconcile with each other. Moscow's reaction not located.",
       "NATO_relevance": "Partner adjacent to ROU and UKR; Russian forces on Moldovan soil; MDA's neutrality subject to Russian pressure in negotiations.",
-      "mission_status": {
-        "physical_presence": "No NATO presence; Russian contingent (approx. 1,500) in Transnistria.",
-        "legal_political_continuity": "Not observed in the reviewed reporting.",
-        "wider_relevance": "Black Sea and Eastern Flank stability; outcome linked to UKR negotiations."
-      },
       "escalation_pathways": [
         "New Tiraspol leader adopting a confrontational line with Chisinau",
         "Inclusion of Moldovan federalisation in a USA-RUS framework",
@@ -1022,11 +987,6 @@
       "confidence": "Moderate",
       "confidence_note": "ARM items rest on Armenpress and Euronews (tier 2); GEO items on Georgia Today and JAMnews (tier 3).",
       "NATO_relevance": "Partners ARM, AZE and GEO; erosion of Russian military presence in the South Caucasus; GEO's Euro-Atlantic aspiration under strain; Black Sea connectivity.",
-      "mission_status": {
-        "physical_presence": "EU Monitoring Mission in GEO extended for two years (4 DEC). EU Mission in Armenia (EUMA) status in the window: not observed in the reviewed reporting. FSB border guards to withdraw from ARM by 2029.",
-        "legal_political_continuity": "EUMM GEO mandate renewed for two years.",
-        "wider_relevance": "USA-led TRIPP and Aliyev-Trump contacts reinforce a Western-anchored corridor bypassing RUS and IRN."
-      },
       "escalation_pathways": [
         "EAEU suspension of ARM followed by wider Russian trade or energy coercion",
         "Russian pressure on the 102nd base question",
@@ -1375,6 +1335,6 @@
       "status": "watch"
     }
   ],
-  "analyst_amendments": "Phase 2 (14 DEC 2026), analyst requests: (1) add the Western Balkans with the latest SRB events and an assessment of all possible readings of the Baric explosives-plant explosion - area WB-01 created from CAND-WB, priority 6 proposed; (2) add to EF-01 the tactical picture axis by axis from north to south (ISW layout) - crisis_elements rebuilt as 14 numbered axes plus strike, deep-strike and political lines; ISW reports of 7-13 DEC added. (3) MENA-01 likelihood kept at 'Possible' by the analyst; (4) EF-02 kept 'stable' by the analyst (Kaliningrad signalling recorded as a new element without change of state). Register confirmed by the analyst on 14 DEC 2026 (priority order EF-01, MENA-01, HY-01, MENA-02, EF-02, WB-01, EF-03, CA-01). Phase 4 QC (HS-2026-03-QC): PASS, no critical issues; register approved 14 DEC 2026 and products issued as HS-2026-03-M1 and HS-2026-03-M2. Revision R1 (14 DEC 2026, after release of HS-2026-03-REG): EF-01 area_state and change_vs_previous changed from 'escalating' to 'stable' by the analyst; products reissued as HS-2026-03-M1-R1 and HS-2026-03-M2-R1; QC-R1 PASS; register re-approved 14 DEC 2026.",
+  "analyst_amendments": "Phase 2 (14 DEC 2026), analyst requests: (1) add the Western Balkans with the latest SRB events and an assessment of all possible readings of the Baric explosives-plant explosion - area WB-01 created from CAND-WB, priority 6 proposed; (2) add to EF-01 the tactical picture axis by axis from north to south (ISW layout) - crisis_elements rebuilt as 14 numbered axes plus strike, deep-strike and political lines; ISW reports of 7-13 DEC added. (3) MENA-01 likelihood kept at 'Possible' by the analyst; (4) EF-02 kept 'stable' by the analyst (Kaliningrad signalling recorded as a new element without change of state). Register confirmed by the analyst on 14 DEC 2026 (priority order EF-01, MENA-01, HY-01, MENA-02, EF-02, WB-01, EF-03, CA-01). Phase 4 QC (HS-2026-03-QC): PASS, no critical issues; register approved 14 DEC 2026 and products issued as HS-2026-03-M1 and HS-2026-03-M2.",
   "house_style": "English only; ISO 3166-1 alpha-3 country codes; dates '14 DEC' or '14 December'; corrections marked 'CORRECTION:'."
 }

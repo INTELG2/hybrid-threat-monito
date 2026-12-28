@@ -4,7 +4,6 @@
   "as_of": "2026-12-07",
   "baseline_reference": "2026-11-29",
   "validation_status": "approved",
-  "confirmed_on": "2026-12-07",
   "areas": [
     {
       "area_id": "EF-01",
@@ -14,7 +13,7 @@
       "priority_rank": 1,
       "status": "Ground war stalemated: ISW observed no confirmed Russian advance on any axis between 2 and 5 DEC, while Ukrainian forces cleared infiltrators and made local gains (Kharkiv north, Borova, Kramatorsk SE, Kostiantynivka NE, Dobropillia). Russia's Fortress Belt offensive (Sloviansk-Kramatorsk-Druzhkivka-Kostiantynivka) has stalled but has not been formally abandoned. Escalation is in the air domain: daytime strikes on Kyiv, threats to diplomatic missions and a winter campaign that ISW assesses is now Moscow's theory of victory.",
       "change_vs_previous": "escalating",
-      "change_rationale": "Ground situation: no major shift; Russian pressure on the Fortress Belt, Lyman and Dobropillia continues at reduced tempo (Dobropillia attacks fell from ~30/day in OCT to ~17/day in NOV; three attacks on 2 DEC, the lowest since AUG) with Ukrainian counterattacks on most axes. Escalation driver is the strike campaign: three consecutive daytime strikes on Kyiv (1-3 DEC), German embassy damaged, Zakharova urging foreign missions to evacuate, 25 Kh-101 plus ballistic missiles on 4-5 DEC (Kaniv hydroelectric plant hit). CORRECTION: the Berlin Coalition of the Willing meeting listed as forthcoming in HS-2026-01 took place on 19 NOV.",
+      "change_rationale": "Ground situation: no major shift; Russian pressure on the Fortress Belt, Lyman and Dobropillia continues at reduced tempo (Dobropillia attacks fell from ~30/day in OCT to ~17/day in NOV; three attacks on 2 DEC, the lowest since AUG) with Ukrainian counterattacks on most axes. Escalation driver is the strike campaign: three consecutive daytime strikes on Kyiv (1-3 DEC), German embassy damaged, Zakharova urging foreign missions to evacuate, 25 Kh-101 plus ballistic missiles on 4-5 DEC (Kaniv hydroelectric plant hit). CORREZIONE: the Berlin Coalition of the Willing meeting listed as forthcoming in HS-2026-01 took place on 19 NOV.",
       "researched_this_cycle": true,
       "why_included": "Principal conventional war in Europe; direct driver of NATO Eastern Flank posture, of spill-over into Allied airspace and of the Russian hybrid campaign in Europe.",
       "crisis_elements": [
@@ -37,11 +36,11 @@
         "economic": "Russian 2027-2029 budget reportedly allocates ~35% of GDP to the military (ISW, figure hard to verify); Ukrainian strikes causing fuel shortages in RUS; EU EUR 1.79bn loan for SAMP/T NG and Piorun.",
         "social": "Civilian casualties in Kyiv (at least 15 killed, 90+ injured, 1-3 DEC); grid degradation as winter deepens.",
         "technological": "Russian jet-powered and optically guided drones; glide bombs replacing ground assaults against Kramatorsk-Sloviansk; Russian MoD fielding tunnelling equipment (84th Motorised Rifle Division); Ukrainian strikes ~1,000 km deep.",
-        "military": "ISW, NOV 2026: Russia secured no operationally significant objective; Russian gross gain 196.51 sq km excluding infiltration areas (232.25 sq km including them) against 214.21 sq km cleared or liberated by Ukrainian forces; ISW states a net Russian gain of 19.89 sq km without showing the calculation, and the published figures do not reconcile; ~36% of Russian gains were consolidation of earlier infiltration zones. Ukrainian General Staff reports ~68,104 Russian casualties in NOV (highest of the war, not ISW-verified), ~3,424 casualties per sq km seized. ISW assesses the Fortress Belt plan was operationally defeated by Operation Vivaldi but not formally abandoned."
+        "military": "ISW, NOV 2026: Russia secured no operationally significant objective; net Russian gain 19.89 sq km (196.51 gross) against 214.21 sq km of Ukrainian gains; ~36% of Russian gains were consolidation of earlier infiltration zones. Ukrainian General Staff reports ~68,104 Russian casualties in NOV (highest of the war, not ISW-verified), ~3,424 casualties per sq km seized. ISW assesses the Fortress Belt plan was operationally defeated by Operation Vivaldi but not formally abandoned."
       },
       "confirmed_facts": [
         {
-          "fact": "ISW assessed Russia failed to secure any operationally significant objective in NOV 2026: Russian gross gain 196.51 sq km excluding infiltration areas (232.25 sq km including them) against 214.21 sq km cleared or liberated by Ukrainian forces; ISW states a net Russian gain of 19.89 sq km without showing the calculation, and the published figures do not reconcile; Russia did not complete the seizure of Kostiantynivka, did not advance NE of Sloviansk and did not cut the T-0514 highway near Dobropillia.",
+          "fact": "ISW assessed Russia failed to secure any operationally significant objective in NOV 2026: net Russian gain 19.89 sq km (196.51 gross) against 214.21 sq km of Ukrainian gains; Russia did not complete the seizure of Kostiantynivka, did not advance NE of Sloviansk and did not cut the T-0514 highway near Dobropillia.",
           "who": "ISW",
           "when": "2026-12-01",
           "source": "ISW Russian Offensive Campaign Assessment, 1 DEC 2026",
@@ -178,11 +177,6 @@
       "confidence": "Moderate",
       "confidence_note": "Axis-level assessments rest on ISW daily reports (tier 2) based on geolocated footage, official statements and milblogger claims; casualty and liberated-area figures are Ukrainian claims not independently verified. Siversk and Pokrovsk city are not covered in the reviewed ISW reports.",
       "NATO_relevance": "Core driver of Eastern Flank deterrence posture; air-defence supply (Patriot, SAMP/T NG) competes with Allied stocks; strikes endangering Allied diplomatic missions in Kyiv (DEU embassy damaged); European Allies engaged in post-ceasefire guarantees.",
-      "mission_status": {
-        "physical_presence": "No NATO mission in UKR; Allied support delivered nationally and via NSATU (not reviewed this cycle). Allied embassies in Kyiv exposed to strikes.",
-        "legal_political_continuity": "Not observed in the reviewed reporting.",
-        "wider_relevance": "Coalition of the Willing commitment to post-ceasefire guarantees has direct implications for Allied force generation."
-      },
       "escalation_pathways": [
         "Strike causing fatalities at a foreign diplomatic mission in Kyiv",
         "Ukrainian air-defence interceptor exhaustion allowing a step change in damage to the grid and to Kyiv",
@@ -202,8 +196,7 @@
         "Siversk and Pokrovsk city: not covered in the reviewed ISW reports",
         "Independent verification of Ukrainian casualty claims (68,104 in NOV) and of Operation Whale and Bear Trap figures",
         "Russian force-generation and reserve levels for a spring 2027 offensive: not observed in the reviewed reporting",
-        "Content of the USA draft framework under discussion: no reliable reporting located in the reviewed source set",
-        "Reconciliation of ISW NOV 2026 territorial figures (196.51 / 232.25 gross Russian, 214.21 Ukrainian, 19.89 stated net): calculation not published; ISW changed its method for Ukrainian control on 1 DEC"
+        "Content of the USA draft framework under discussion: no reliable reporting located in the reviewed source set"
       ]
     },
     {
@@ -214,7 +207,7 @@
       "status": "Continuing low-intensity USA-IRN hostilities ten months after the war began (28 FEB 2026): USA naval blockade and escorted transits in the Strait of Hormuz, recurrent Iranian attacks on tankers and Gulf bases; USA restraining ISR from renewed strikes; escalating Houthi campaign against KSA with YEM civil war reignited.",
       "priority_rank": 2,
       "change_vs_previous": "escalating",
-      "change_rationale": "CORRECTION: HS-2026-01 described the area as 'armed tension' and listed the status of the 2026 IRN war as a gap. Reporting located this cycle shows an ongoing USA-IRN conflict since 28 FEB 2026 with a USA naval blockade in Hormuz and direct exchanges (USA strike on Qeshm Island and Iranian fire on Ali Al Salem air base, KWT, 17-18 NOV). In the window: UNSC meeting on Hormuz (3 DEC), LNG tanker MT Glasgow struck (2 DEC), President Trump told ISR to hold off on new strikes until a new Israeli government forms (30 NOV), Houthi missile debris injured four in Riyadh (3 DEC) and a Houthi strike reportedly killed 60 Yemeni government troops on Saudi territory (30 NOV). Sourcing improved to tier 1-2 for Gulf kinetic events.",
+      "change_rationale": "CORREZIONE: HS-2026-01 described the area as 'armed tension' and listed the status of the 2026 IRN war as a gap. Reporting located this cycle shows an ongoing USA-IRN conflict since 28 FEB 2026 with a USA naval blockade in Hormuz and direct exchanges (USA strike on Qeshm Island and Iranian fire on Ali Al Salem air base, KWT, 17-18 NOV). In the window: UNSC meeting on Hormuz (3 DEC), LNG tanker MT Glasgow struck (2 DEC), President Trump told ISR to hold off on new strikes until a new Israeli government forms (30 NOV), Houthi missile debris injured four in Riyadh (3 DEC) and a Houthi strike reportedly killed 60 Yemeni government troops on Saudi territory (30 NOV). Sourcing improved to tier 1-2 for Gulf kinetic events.",
       "researched_this_cycle": true,
       "why_included": "Fatalities among personnel of a NATO Ally (ITA, 26 NOV); attacks on USA forces in the Gulf; disruption of Gulf energy and global shipping through Hormuz.",
       "crisis_elements": [
@@ -300,11 +293,6 @@
       "confidence": "Moderate",
       "confidence_note": "Gulf kinetic events (17-18 NOV, 3 DEC) rest on tier 1-2 sources (AP, Al Jazeera, AFP). Iranian domestic, Hormuz-incident and USA-ISR policy items rely on Iran International (tier 3, editorially opposed to the Iranian government) relaying Reuters, Axios and UN proceedings; these are reported, not corroborated. Italian KWT incident (26 NOV) remains single-sourced from HS-2026-01.",
       "NATO_relevance": "Fatalities among Italian personnel deployed in KWT (HS-2026-01); threat to Allied forces and to energy and maritime security; Southern Neighbourhood stability.",
-      "mission_status": {
-        "physical_presence": "Italian air-defence technicians in KWT (framework not observed in the reviewed reporting); USA forces in BHR and KWT (Ali Al Salem).",
-        "legal_political_continuity": "Not observed in the reviewed reporting.",
-        "wider_relevance": "Hormuz freedom of navigation is now a UNSC-level issue; Allied naval contributions not observed in the reviewed reporting."
-      },
       "escalation_pathways": [
         "Mass-casualty attack on a tanker or USA/Allied base prompting a USA strike campaign",
         "Formation of a new Israeli government followed by Israeli strikes on IRN",
@@ -373,11 +361,6 @@
       },
       "confidence": "Moderate",
       "NATO_relevance": "Sub-threshold attacks on Allied territory; protection of the defence-industrial base; cohesion of Allied messaging on UKR negotiations.",
-      "mission_status": {
-        "physical_presence": "Not applicable.",
-        "legal_political_continuity": "Not applicable.",
-        "wider_relevance": "Allied counter-hybrid and counter-disinformation cooperation."
-      },
       "escalation_pathways": [
         "Successful assassination of a defence-industry figure on Allied soil",
         "Mass-casualty sabotage against transport infrastructure",
@@ -396,14 +379,79 @@
       ]
     },
     {
+      "area_id": "EF-02",
+      "area_title": "Baltic States and FIN: Airspace and Maritime Spill-over",
+      "region": "Eastern Front",
+      "area_state": "stable",
+      "status": "Recurrent UAV incursions into Baltic airspace linked to the UKR-RUS strike exchange over north-west RUS; no new incursion observed in the window.",
+      "priority_rank": 4,
+      "change_vs_previous": "stable",
+      "change_rationale": "No new incursion into Baltic or Finnish airspace located in the window. CORREZIONE: the 10-11 NOV drones were first detected in BLR airspace moving north; one crossed from BLR into LTU, briefly entered POL airspace and then crossed into LVA (baseline recorded origin as 'not confirmed' and did not note the BLR vector or POL entry).",
+      "researched_this_cycle": true,
+      "why_included": "Recurring violations of Allied airspace on the Eastern Flank; demonstrated gaps in counter-UAS capability.",
+      "crisis_elements": [
+        "At least four drones entered Baltic airspace on 10-11 NOV via BLR; one briefly entered POL airspace; two failed NATO shoot-down attempts over northern LTU (Biržai)",
+        "Drone overflight of LVA near the Russian border, NATO jets scrambled and interceptor drone deployed (26-27 NOV)",
+        "Latvian reinforcement of air defence along the eastern border"
+      ],
+      "PESTM_drivers": {
+        "political": "RUS frames incursions as Ukrainian use of NATO airspace; domestic pressure on Baltic governments.",
+        "economic": "Disruption risk to Baltic ports; Ust-Luga and NW RUS energy assets targeted by UKR.",
+        "social": "Civil-defence alerts in border municipalities (Ludza, Balvi).",
+        "technological": "Russian EW diverting UAVs; limits of fighter-based counter-UAS; national interceptor drones.",
+        "military": "NATO Baltic Air Policing scrambles; BLR airspace used as a transit vector."
+      },
+      "confirmed_facts": [
+        {
+          "fact": "Three drones were first detected in Belarusian airspace moving north towards LVA; a fourth crossed from BLR into LTU at about 01:20, briefly entered Polish airspace, returned to LTU, and NATO jets twice failed to shoot it down near Biržai before it crossed into LVA.",
+          "who": "Lithuanian and Latvian armed forces; NATO Baltic Air Policing",
+          "when": "2026-11-11",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/11/11/a-restless-and-difficult-night-in-the-baltics-as-nato-fighter-jets-fail-to-shoot-down-dron",
+          "source_tier": 2
+        },
+        {
+          "fact": "LVA scrambled NATO fighter jets and deployed an interceptor drone after an unidentified drone briefly entered its airspace near the Russian border; LVA reinforced air defence on its eastern border; EST issued a possible aerial-threat warning. (Carried from baseline.)",
+          "who": "Latvian National Armed Forces; Estonian authorities",
+          "when": "2026-11-27",
+          "source": "LRT (BNS)",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3127097/latvia-estonia-issue-drone-warnings-overnight-amid-reported-attacks-near-st-petersburg",
+          "source_tier": 2
+        }
+      ],
+      "analytic_inference": "Incursions remain a by-product of Ukrainian strikes on north-west RUS amplified by Russian EW; the BLR transit vector and the brief entry into POL airspace widen the set of Allies exposed to each strike wave. The lull in the window most likely reflects the tempo of Ukrainian strikes in the Baltic direction rather than any improvement in defences.",
+      "likelihood": {
+        "term": "Almost certain",
+        "statement": "Further UAV incursions into Baltic or Finnish airspace within the horizon while Ukrainian strikes on north-west RUS continue.",
+        "horizon_days": 90
+      },
+      "confidence": "Moderate",
+      "NATO_relevance": "Direct violation of Allied airspace; test of NATO air and missile defence and Baltic Air Policing; enhanced Forward Land Forces host nations.",
+      "escalation_pathways": [
+        "Drone causing casualties in a Baltic city",
+        "Deliberate Russian or Belarusian incursion masked as stray UAV",
+        "Incident with Russian shadow-fleet vessels or undersea infrastructure in the Gulf of Finland"
+      ],
+      "what_to_monitor": [
+        "Ukrainian strike tempo on NW RUS (Leningrad Oblast ports)",
+        "Use of BLR airspace as a drone vector",
+        "Baltic counter-UAS procurement and NATO reinforcement decisions"
+      ],
+      "intelligence_gaps": [
+        "Attribution of drone origin in the 11 and 27 NOV incidents",
+        "Undersea cable or shadow-fleet incidents in the window: not observed in the reviewed reporting",
+        "BLR balloon and migration pressure on LTU/LVA in the window: not observed in the reviewed reporting"
+      ]
+    },
+    {
       "area_id": "MENA-02",
       "area_title": "ISR-Gaza-LBN",
       "region": "Southern Front",
       "area_state": "stable",
       "status": "Gaza ceasefire (since OCT 2025) holding in form with continued Israeli strikes; ISR approved an initial pilot deployment of the International Stabilisation Force (ISF) with a disarmament-only mission; LBN ceasefire under strain with UNIFIL drawdown.",
-      "priority_rank": 4,
+      "priority_rank": 5,
       "change_vs_previous": "stable",
-      "change_rationale": "ISR approved an 'initial pilot' ISF deployment (29 NOV); Reuters sources expect foreign peacekeepers in Gaza as soon as JAN, with formal agreements reached with MAR, Kosovo and ALB. Hamas reaffirmed the ceasefire but rejects disarmament. Gaza deaths since the ceasefire passed 1,700. LBN: no dated facts located in the window. Priority raised from fifth to fourth by the analyst: the ISF approval is the first concrete step beyond phase one of the Gaza plan and involves Allies and partners.",
+      "change_rationale": "ISR approved an 'initial pilot' ISF deployment (29 NOV); Reuters sources expect foreign peacekeepers in Gaza as soon as JAN, with formal agreements reached with MAR, Kosovo and ALB. Hamas reaffirmed the ceasefire but rejects disarmament. Gaza deaths since the ceasefire passed 1,700. LBN: no dated facts located in the window.",
       "researched_this_cycle": true,
       "why_included": "Persistent risk of ceasefire collapse on two fronts; ISF and UNIFIL include or involve NATO Allies and partners (ALB, Kosovo).",
       "crisis_elements": [
@@ -464,11 +512,6 @@
       "confidence": "Low",
       "confidence_note": "LOW CONFIDENCE: Gaza facts rest on a single Reuters report (tier 1) relayed by Khaleej Times; casualty figures from the Gaza Health Ministry. No dated LBN facts in the window were located; SYR and LBY not covered. Deployment timing was described by sources as not finalised.",
       "NATO_relevance": "Southern Neighbourhood stability; NATO partners/aspirants (ALB is an Ally; Kosovo hosts KFOR) contributing to the ISF; Allied contributors to UNIFIL; linkage to MENA-01.",
-      "mission_status": {
-        "physical_presence": "ISF not yet deployed; planned temporary base in Rafah. UNIFIL reducing personnel south of the Litani ahead of a full withdrawal scheduled by end-2026 (per Lebanese army commander, Arab News, DEC 2025).",
-        "legal_political_continuity": "ISF framed by the 2025 UNSC resolution, but Israeli-approved mandate is narrower; UNIFIL mandate ending end-2026 (to be verified against UNSC text).",
-        "wider_relevance": "UNIFIL withdrawal leaves a security gap in south LBN; Allied interest in LAF capacity-building."
-      },
       "escalation_pathways": [
         "Armed clash between ISF or IDF and Hamas during weapons collection",
         "Renewed ISR-IRN hostilities triggering Hezbollah involvement",
@@ -484,76 +527,6 @@
         "LBN: no dated facts in the window located in the reviewed source set",
         "UNIFIL mandate end-date: to be verified against the UNSC resolution text",
         "SYR and LBY: not researched this cycle"
-      ]
-    },
-    {
-      "area_id": "EF-02",
-      "area_title": "Baltic States and FIN: Airspace and Maritime Spill-over",
-      "region": "Eastern Front",
-      "area_state": "stable",
-      "status": "Recurrent UAV incursions into Baltic airspace linked to the UKR-RUS strike exchange over north-west RUS; no new incursion observed in the window.",
-      "priority_rank": 5,
-      "change_vs_previous": "stable",
-      "change_rationale": "No new incursion into Baltic or Finnish airspace located in the window. CORRECTION: the 10-11 NOV drones were first detected in BLR airspace moving north; one crossed from BLR into LTU, briefly entered POL airspace and then crossed into LVA (baseline recorded origin as 'not confirmed' and did not note the BLR vector or POL entry). Priority lowered from fourth to fifth by the analyst: no incursion observed in the window.",
-      "researched_this_cycle": true,
-      "why_included": "Recurring violations of Allied airspace on the Eastern Flank; demonstrated gaps in counter-UAS capability.",
-      "crisis_elements": [
-        "At least four drones entered Baltic airspace on 10-11 NOV via BLR; one briefly entered POL airspace; two failed NATO shoot-down attempts over northern LTU (Biržai)",
-        "Drone overflight of LVA near the Russian border, NATO jets scrambled and interceptor drone deployed (26-27 NOV)",
-        "Latvian reinforcement of air defence along the eastern border"
-      ],
-      "PESTM_drivers": {
-        "political": "RUS frames incursions as Ukrainian use of NATO airspace; domestic pressure on Baltic governments.",
-        "economic": "Disruption risk to Baltic ports; Ust-Luga and NW RUS energy assets targeted by UKR.",
-        "social": "Civil-defence alerts in border municipalities (Ludza, Balvi).",
-        "technological": "Russian EW diverting UAVs; limits of fighter-based counter-UAS; national interceptor drones.",
-        "military": "NATO Baltic Air Policing scrambles; BLR airspace used as a transit vector."
-      },
-      "confirmed_facts": [
-        {
-          "fact": "Three drones were first detected in Belarusian airspace moving north towards LVA; a fourth crossed from BLR into LTU at about 01:20, briefly entered Polish airspace, returned to LTU, and NATO jets twice failed to shoot it down near Biržai before it crossed into LVA.",
-          "who": "Lithuanian and Latvian armed forces; NATO Baltic Air Policing",
-          "when": "2026-11-11",
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/11/11/a-restless-and-difficult-night-in-the-baltics-as-nato-fighter-jets-fail-to-shoot-down-dron",
-          "source_tier": 2
-        },
-        {
-          "fact": "LVA scrambled NATO fighter jets and deployed an interceptor drone after an unidentified drone briefly entered its airspace near the Russian border; LVA reinforced air defence on its eastern border; EST issued a possible aerial-threat warning. (Carried from baseline.)",
-          "who": "Latvian National Armed Forces; Estonian authorities",
-          "when": "2026-11-27",
-          "source": "LRT (BNS)",
-          "url": "https://www.lrt.lt/en/news-in-english/19/3127097/latvia-estonia-issue-drone-warnings-overnight-amid-reported-attacks-near-st-petersburg",
-          "source_tier": 2
-        }
-      ],
-      "analytic_inference": "Incursions remain a by-product of Ukrainian strikes on north-west RUS amplified by Russian EW; the BLR transit vector and the brief entry into POL airspace widen the set of Allies exposed to each strike wave. The lull in the window most likely reflects the tempo of Ukrainian strikes in the Baltic direction rather than any improvement in defences.",
-      "likelihood": {
-        "term": "Almost certain",
-        "statement": "Further UAV incursions into Baltic or Finnish airspace within the horizon while Ukrainian strikes on north-west RUS continue.",
-        "horizon_days": 90
-      },
-      "confidence": "Moderate",
-      "NATO_relevance": "Direct violation of Allied airspace; test of NATO air and missile defence and Baltic Air Policing; enhanced Forward Land Forces host nations.",
-      "mission_status": {
-        "physical_presence": "NATO Baltic Air Policing active (scrambles 11 and 27 NOV); Italian and Turkish detachments among rotating forces.",
-        "legal_political_continuity": "Not observed in the reviewed reporting.",
-        "wider_relevance": "Credibility of Allied air defence on the Eastern Flank."
-      },
-      "escalation_pathways": [
-        "Drone causing casualties in a Baltic city",
-        "Deliberate Russian or Belarusian incursion masked as stray UAV",
-        "Incident with Russian shadow-fleet vessels or undersea infrastructure in the Gulf of Finland"
-      ],
-      "what_to_monitor": [
-        "Ukrainian strike tempo on NW RUS (Leningrad Oblast ports)",
-        "Use of BLR airspace as a drone vector",
-        "Baltic counter-UAS procurement and NATO reinforcement decisions"
-      ],
-      "intelligence_gaps": [
-        "Attribution of drone origin in the 11 and 27 NOV incidents",
-        "Undersea cable or shadow-fleet incidents in the window: not observed in the reviewed reporting",
-        "BLR balloon and migration pressure on LTU/LVA in the window: not observed in the reviewed reporting"
       ]
     },
     {
@@ -606,11 +579,6 @@
       },
       "confidence": "Moderate",
       "NATO_relevance": "Partner adjacent to ROU and UKR; Russian forces on Moldovan soil; MDA's neutrality subject to Russian pressure in negotiations.",
-      "mission_status": {
-        "physical_presence": "No NATO presence; Russian contingent (approx. 1,500) in Transnistria.",
-        "legal_political_continuity": "Not observed in the reviewed reporting.",
-        "wider_relevance": "Black Sea and Eastern Flank stability; outcome linked to UKR negotiations."
-      },
       "escalation_pathways": [
         "New Tiraspol leader adopting a confrontational line with Chisinau",
         "Inclusion of Moldovan federalisation in a USA-RUS framework",
@@ -635,7 +603,7 @@
       "status": "ARM formalising its exit from Russian security arrangements (FSB border guards to leave by 2029) under Russian pressure to choose between EU and EAEU; ARM-AZE normalisation continuing; GEO's authoritarian drift and sustained pro-EU protest.",
       "priority_rank": 7,
       "change_vs_previous": "escalating",
-      "change_rationale": "Pashinyan-Putin meeting held in Moscow on 2 DEC (CORRECTION: HS-2026-01 recorded 3 DEC). Putin declared EU and EAEU membership incompatible; Pashinyan announced FSB border guards will leave ARM by 1 JAN 2029; EAEU to discuss suspending ARM in DEC; Pashinyan considering a referendum on leaving the EAEU. GEO: tens of thousands marched in Tbilisi (28 NOV); Constitutional Court hearings resumed 30 NOV. CORRECTION: the court's ruling on the party-ban case is due by 24 JUN 2027; 30 NOV was a hearing date, not a ruling.",
+      "change_rationale": "Pashinyan-Putin meeting held in Moscow on 2 DEC (CORREZIONE: HS-2026-01 recorded 3 DEC). Putin declared EU and EAEU membership incompatible; Pashinyan announced FSB border guards will leave ARM by 1 JAN 2029; EAEU to discuss suspending ARM in DEC; Pashinyan considering a referendum on leaving the EAEU. GEO: tens of thousands marched in Tbilisi (28 NOV); Constitutional Court hearings resumed 30 NOV. CORREZIONE: the court's ruling on the party-ban case is due by 24 JUN 2027; 30 NOV was a hearing date, not a ruling.",
       "researched_this_cycle": true,
       "why_included": "Shift of the regional order away from RUS; USA-backed connectivity corridor (TRIPP); GEO's trajectory affecting a NATO aspirant partner.",
       "crisis_elements": [
@@ -711,11 +679,6 @@
       },
       "confidence": "Moderate",
       "NATO_relevance": "Partners ARM, AZE and GEO; erosion of Russian military presence in the South Caucasus; GEO's Euro-Atlantic aspiration under strain; Black Sea connectivity.",
-      "mission_status": {
-        "physical_presence": "EU Mission in Armenia (EUMA) status in the window: not observed in the reviewed reporting. FSB border guards to withdraw by 2029.",
-        "legal_political_continuity": "Not observed in the reviewed reporting.",
-        "wider_relevance": "USA-led TRIPP and Aliyev-Trump contacts reinforce a Western-anchored corridor bypassing RUS and IRN."
-      },
       "escalation_pathways": [
         "EAEU suspension of ARM followed by wider Russian trade or energy coercion",
         "Russian pressure on the 102nd base question",
@@ -735,11 +698,7 @@
     }
   ],
   "edition_codes": {
-    "register": "HS-2026-02-R2-REG",
-    "leadership_brief": "HS-2026-02-M1-R1",
-    "full_report": "HS-2026-02-M2-R1",
-    "quality_check": "HS-2026-02-QC-R1"
+    "register": "HS-2026-02-REG"
   },
-  "approved_on": "2026-12-07",
-  "analyst_amendments": "R1 (8 DEC 2026). Formal corrections: Italian label replaced by 'CORRECTION' (5 occurrences, house style: English only); confirmed_on added (7 DEC, same day as approval: no separate Phase 2 confirmation was recorded); edition_codes completed. Factual correction (EF-01, analyst-approved): ISW NOV 2026 territorial figures restated (196.51 sq km Russian gross excluding infiltration, 232.25 including it, 214.21 Ukrainian, 19.89 net as stated by ISW) and flagged as not reconciling; added to intelligence_gaps. Original published as 20261207_MNDS_G2_HS-2026-02-REG_approved.json. R2 (8 DEC 2026): priority_rank aligned with the analyst's decision already reflected in the products (MENA-02 raised to 4, EF-02 lowered to 5; areas reordered); edition_codes updated to the revised products M1-R1, M2-R1 and QC-R1. No other change."
+  "approved_on": "2026-12-07"
 }
